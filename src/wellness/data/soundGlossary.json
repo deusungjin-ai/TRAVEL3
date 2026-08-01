@@ -1,0 +1,65 @@
+[
+  {
+    "id": "landing-gear-door",
+    "title": "쿵! 하는 둔탁한 진동음과 기체 아래쪽 쿵 소리",
+    "category": "mechanical",
+    "cause": "랜딩기어 (바퀴) 수납 및 문 닫힘",
+    "explanation": "이륙 직후 또는 착륙 준비 시 기체 하부의 바퀴를 접어 넣거나 내릴 때 바퀴 덮개 문이 닫히며 발생하는 소리입니다. 기체 공기 저항을 줄이기 위한 아주 강력하고 안전한 유압 작동 과정입니다.",
+    "isNormal": true,
+    "icon": "Disc"
+  },
+  {
+    "id": "flap-motor",
+    "title": "위잉~ 하며 날개 쪽에서 지속되는 고주파 기계음",
+    "category": "mechanical",
+    "cause": "날개 양력 보조 장치 (플랩 / 슬랫) 작동",
+    "explanation": "이륙 시 양력을 높이거나 착륙 시 속도를 줄이기 위해 날개 뒷부분의 플랩 모터가 길어지거나 접힐 때 나는 전기 유압 모터 소리입니다. 날개의 형태를 정밀하게 변형시키는 핵심 기계 장치입니다.",
+    "isNormal": true,
+    "icon": "Cog"
+  },
+  {
+    "id": "chime-ding-dong",
+    "title": "띵~ 또는 띵-동~ 하는 청아한 차임벨 소리",
+    "category": "cabin",
+    "cause": "기내 통신 및 좌석 벨트 신호음",
+    "explanation": "승무원 간의 인터콤 호출, 조종실의 지시 사항, 또는 '좌석 벨트 착용' 표시등이 켜지거나 꺼질 때 기내 전체에 울리는 알림음입니다. 위험 상황이 아닌 일상적인 승무원 커뮤니케이션입니다.",
+    "isNormal": true,
+    "icon": "Bell"
+  },
+  {
+    "id": "engine-spool-down",
+    "title": "비행 중 갑자기 엔진 소리가 조용해지거나 줄어드는 느낌",
+    "category": "engine",
+    "cause": "순항 고도 도착 또는 하강 감속 (오토스로틀)",
+    "explanation": "비행기가 목표 고도에 도착하면 이륙 시 쓰던 높은 출력이 필요 없어지므로 오토컴퓨터가 자동으로 엔진 힘을 내립니다. 엔진이 꺼진 것이 아니라 가장 효율적인 연비 상태로 출력을 낮춘 것입니다.",
+    "isNormal": true,
+    "icon": "Gauge"
+  },
+  {
+    "id": "turbulence-rattle",
+    "title": "기체가 가볍게 떨리고 덜컹거리며 드르륵 하는 소리",
+    "category": "atmosphere",
+    "cause": "기류 변화 (터뷸런스 / 난기류)",
+    "explanation": "상공의 바람 방향이나 온도 차이로 공기 밀도가 달라질 때 비행기가 물 위에 떠 있는 배처럼 자연스럽게 흔들리는 현상입니다. 현대 항공기 날개는 부러지지 않고 유연하게 충격을 흡수하도록 유선형 설계되어 있어 완벽히 안전합니다.",
+    "isNormal": true,
+    "icon": "Wind"
+  },
+  {
+    "id": "thrust-reverser",
+    "title": "착륙 직후 웅~~ 하며 아주 거세지는 엔진 소리",
+    "category": "engine",
+    "cause": "역추진 장치 (Thrust Reverser) 및 유압 브레이크",
+    "explanation": "바퀴가 활주로에 닿은 직후 엔진 바람 방향을 앞쪽으로 바꿔 기체를 강력하게 세우는 역추진 작동 소리입니다. 브레이크 과열 없이 수초 내에 긴 활주로 위에서 안전하게 정지시켜 줍니다.",
+    "isNormal": true,
+    "icon": "Zap"
+  },
+  {
+    "id": "air-conditioning-roar",
+    "title": "좌석 위쪽에서 쉭~ 웅~ 하고 지속되는 바람 소리",
+    "category": "cabin",
+    "cause": "PACK 에어컨 및 기압 유압 환기 장치",
+    "explanation": "외부의 희박한 공기를 고온 고압으로 정화하여 기내로 끊임없이 따뜻하고 깨끗한 산소를 공급하는 고성능 공기 순환 펌프 소리입니다. 기내 압력을 지상 수준으로 쾌적하게 유지해 줍니다.",
+    "isNormal": true,
+    "icon": "Fan"
+  }
+]

@@ -1,0 +1,66 @@
+{
+  "name": "skymode",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "test": "jest",
+    "test:game": "jest --testPathPattern=src/game/__tests__",
+    "test:ble": "jest --testPathPattern=src/ble/__tests__",
+    "lint": "eslint . --ext .ts,.tsx",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-native": "0.76.6",
+    "@react-navigation/native": "^7.0.0",
+    "@react-navigation/native-stack": "^7.0.0",
+    "react-native-screens": "^4.4.0",
+    "react-native-safe-area-context": "^5.0.0",
+    "react-native-reanimated": "^3.16.0",
+    "react-native-gesture-handler": "^2.21.0",
+    "react-native-ble-plx": "^3.5.1",
+    "react-native-multi-ble-peripheral": "^1.0.0",
+    "react-native-haptic-feedback": "^2.3.3",
+    "react-native-linear-gradient": "^2.8.3",
+    "zustand": "^5.0.0",
+    "buffer": "^6.0.3",
+    "events": "^3.3.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@babel/preset-env": "^7.26.0",
+    "@babel/runtime": "^7.26.0",
+    "@react-native/babel-preset": "0.76.6",
+    "@react-native/eslint-config": "0.76.6",
+    "@react-native/metro-config": "0.76.6",
+    "@react-native/typescript-config": "0.76.6",
+    "@types/react": "^18.3.0",
+    "@types/react-test-renderer": "^18.3.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.0",
+    "typescript": "^5.6.0",
+    "react-test-renderer": "18.3.1",
+    "@testing-library/react-native": "^12.0.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.4.0"
+  },
+  "jest": {
+    "preset": "react-native",
+    "transform": {
+      "^.+\\.tsx?$": [
+        "ts-jest",
+        {
+          "tsconfig": "tsconfig.json"
+        }
+      ]
+    },
+    "moduleFileExtensions": ["ts", "tsx", "js", "jsx", "json"],
+    "testPathIgnorePatterns": ["/node_modules/", "/android/", "/ios/"],
+    "transformIgnorePatterns": [
+      "node_modules/(?!(react-native|@react-native|@react-navigation|react-native-reanimated|react-native-gesture-handler|react-native-screens|react-native-safe-area-context|react-native-linear-gradient)/)"
+    ]
+  }
+}

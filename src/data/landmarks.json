@@ -1,0 +1,3772 @@
+[
+  {
+    "id": "seoraksan",
+    "name": "설악산 대청봉",
+    "nameEn": "Seoraksan",
+    "country": "대한민국",
+    "lat": 38.1194,
+    "lng": 128.4656,
+    "category": "nature",
+    "description": "대한민국 제3의 고봉(1,708m)이자 수려한 가을 단풍과 울산바위로 유명한 명산입니다."
+  },
+  {
+    "id": "dokdo",
+    "name": "독도",
+    "nameEn": "Dokdo Island",
+    "country": "대한민국",
+    "lat": 37.2429,
+    "lng": 131.8683,
+    "category": "nature",
+    "description": "동해에 위치한 천연기념물 제336호 섬으로 동도와 서도로 구성된 대한민국 영토입니다."
+  },
+  {
+    "id": "hallasan",
+    "name": "한라산 국립공원",
+    "nameEn": "Hallasan",
+    "country": "대한민국",
+    "lat": 33.3617,
+    "lng": 126.5292,
+    "category": "nature",
+    "description": "제주도 중앙의 높이 1,947m 대한민국 최고봉으로 유네스코 세계자연유산입니다."
+  },
+  {
+    "id": "jirisan",
+    "name": "지리산 천왕봉",
+    "nameEn": "Jirisan",
+    "country": "대한민국",
+    "lat": 35.3371,
+    "lng": 128.2831,
+    "category": "nature",
+    "description": "높이 1,915m의 국립공원 1호 명산으로 거대한 백두대간의 종점입니다."
+  },
+  {
+    "id": "taebaeksan",
+    "name": "태백산 장군봉",
+    "nameEn": "Taebaeksan",
+    "country": "대한민국",
+    "lat": 37.0984,
+    "lng": 128.9167,
+    "category": "nature",
+    "description": "민족의 영산이자 겨울 눈꽃 산행으로 유명한 백두대간의 중심산입니다."
+  },
+  {
+    "id": "songnisan",
+    "name": "속리산 문장대",
+    "nameEn": "Songnisan",
+    "country": "대한민국",
+    "lat": 36.5333,
+    "lng": 127.8333,
+    "category": "nature",
+    "description": "법주사와 기암괴석이 장관을 이루는 8경 중 하나입니다."
+  },
+  {
+    "id": "naejangsan",
+    "name": "내장산 국립공원",
+    "nameEn": "Naejangsan",
+    "country": "대한민국",
+    "lat": 35.4744,
+    "lng": 126.8928,
+    "category": "nature",
+    "description": "호남 5대의 명산이자 단풍터널이 유려한 가을 명소입니다."
+  },
+  {
+    "id": "bukhansan",
+    "name": "북한산 백운대",
+    "nameEn": "Bukhansan",
+    "country": "대한민국",
+    "lat": 37.6586,
+    "lng": 126.9778,
+    "category": "nature",
+    "description": "서울 도심 북쪽에 솟아 있는 거대한 화강암 인수봉과 백운대의 명산입니다."
+  },
+  {
+    "id": "odeasan",
+    "name": "오대산 월정사 전나무숲",
+    "nameEn": "Odaesan",
+    "country": "대한민국",
+    "lat": 37.7314,
+    "lng": 128.5947,
+    "category": "nature",
+    "description": "울창한 전나무 숲길과 삼국시대 고찰 월정사가 위치한 국립공원입니다."
+  },
+  {
+    "id": "danyang_dodamsambong",
+    "name": "단양 도담삼봉",
+    "nameEn": "Dodamsambong",
+    "country": "대한민국",
+    "lat": 36.9904,
+    "lng": 128.3704,
+    "category": "nature",
+    "description": "남한강 한가운데 솟은 세 개의 기암 봉우리로 단양팔경 중 으뜸입니다."
+  },
+  {
+    "id": "ulleungdo",
+    "name": "울릉도 성인봉",
+    "nameEn": "Ulleungdo",
+    "country": "대한민국",
+    "lat": 37.5028,
+    "lng": 130.8653,
+    "category": "nature",
+    "description": "동해의 신비로운 화산섬이자 울창한 원시림이 우거진 청정 섬입니다."
+  },
+  {
+    "id": "nami_island",
+    "name": "춘천 남이섬",
+    "nameEn": "Nami Island",
+    "country": "대한민국",
+    "lat": 37.7914,
+    "lng": 127.5256,
+    "category": "landmark",
+    "description": "메타세쿼이아 가로수길과 아름다운 자연정원이 조성된 대표 휴양지입니다."
+  },
+  {
+    "id": "bulguksa",
+    "name": "경주 불국사 & 석굴암",
+    "nameEn": "Bulguksa Temple",
+    "country": "대한민국",
+    "lat": 35.7901,
+    "lng": 129.332,
+    "category": "heritage",
+    "description": "신라 불교 문화와 석조 건축 예술의 정수를 보여주는 유네스코 세계문화유산입니다."
+  },
+  {
+    "id": "cheomseongdae",
+    "name": "경주 첨성대",
+    "nameEn": "Cheomseongdae",
+    "country": "대한민국",
+    "lat": 35.8347,
+    "lng": 129.219,
+    "category": "heritage",
+    "description": "동양에서 가장 오래된 신라 시대의 천문관측대입니다."
+  },
+  {
+    "id": "anapji",
+    "name": "경주 동궁과 월지 (안압지)",
+    "nameEn": "Donggung and Wolji",
+    "country": "대한민국",
+    "lat": 35.8342,
+    "lng": 129.2266,
+    "category": "heritage",
+    "description": "신라 태자가 거주하던 궁궐터이자 환상적인 야경으로 terkenal한 사적입니다."
+  },
+  {
+    "id": "haeinsa",
+    "name": "합천 해인사 팔만대장경",
+    "nameEn": "Haeinsa Temple",
+    "country": "대한민국",
+    "lat": 35.8016,
+    "lng": 128.0984,
+    "category": "heritage",
+    "description": "고려시대 조성된 팔만대장경판을 소장한 유네스코 세계기록유산 고찰입니다."
+  },
+  {
+    "id": "buseoksa",
+    "name": "영주 부석사 무량수전",
+    "nameEn": "Buseoksa Temple",
+    "country": "대한민국",
+    "lat": 36.9972,
+    "lng": 128.6872,
+    "category": "heritage",
+    "description": "대한민국에서 가장 오래된 배흘림기둥 목조건축물 무량수전의 유네스코 사찰입니다."
+  },
+  {
+    "id": "andong_hahoe",
+    "name": "안동 하회마을",
+    "nameEn": "Hahoe Folk Village",
+    "country": "대한민국",
+    "lat": 36.5385,
+    "lng": 128.5161,
+    "category": "heritage",
+    "description": "풍산 류씨 가문의 고택과 전통 유교 문화가 살아있는 유네스코 역사마을입니다."
+  },
+  {
+    "id": "gyeongbokgung",
+    "name": "경복궁 근정전",
+    "nameEn": "Gyeongbokgung Palace",
+    "country": "대한민국",
+    "lat": 37.5796,
+    "lng": 126.977,
+    "category": "heritage",
+    "description": "조선 왕조의 으뜸 궁궐이자 정궁으로 북악산 아래 장엄하게 펼쳐져 있습니다."
+  },
+  {
+    "id": "changdeokgung",
+    "name": "창덕궁 후원 (비원)",
+    "nameEn": "Changdeokgung Palace",
+    "country": "대한민국",
+    "lat": 37.5794,
+    "lng": 126.991,
+    "category": "heritage",
+    "description": "자연 지형을 살려 배치된 왕실 정원이 아름다운 유네스코 세계문화유산 궁궐입니다."
+  },
+  {
+    "id": "jongmyo",
+    "name": "종묘",
+    "nameEn": "Jongmyo Shrine",
+    "country": "대한민국",
+    "lat": 37.5747,
+    "lng": 126.994,
+    "category": "heritage",
+    "description": "조선시대 왕과 왕비의 신위를 모시고 제사를 지내던 유네스코 유산입니다."
+  },
+  {
+    "id": "suwon_hwaseong",
+    "name": "수원 화성",
+    "nameEn": "Suwon Hwaseong Fortress",
+    "country": "대한민국",
+    "lat": 37.2858,
+    "lng": 127.0141,
+    "category": "heritage",
+    "description": "조선 정조 대왕의 효심과 군사적 과학 건축의 정수 유네스코 유산입니다."
+  },
+  {
+    "id": "lottetower",
+    "name": "롯데월드타워",
+    "nameEn": "Lotte World Tower",
+    "country": "대한민국",
+    "lat": 37.5126,
+    "lng": 127.1025,
+    "category": "landmark",
+    "description": "높이 555m 123층의 대한민국 최고층 마천루입니다."
+  },
+  {
+    "id": "nseoultower",
+    "name": "N서울타워 (남산타워)",
+    "nameEn": "N Seoul Tower",
+    "country": "대한민국",
+    "lat": 37.5512,
+    "lng": 126.9882,
+    "category": "landmark",
+    "description": "서울 중심 남산 정상에 위치한 도심 상징 전망대입니다."
+  },
+  {
+    "id": "incheon_bridge",
+    "name": "인천대교",
+    "nameEn": "Incheon Bridge",
+    "country": "대한민국",
+    "lat": 37.4147,
+    "lng": 126.5458,
+    "category": "landmark",
+    "description": "대한민국에서 가장 길고 거대한 사장교(총연장 21.38km)입니다."
+  },
+  {
+    "id": "haeundae",
+    "name": "부산 해운대 & 엘시티",
+    "nameEn": "Haeundae Beach",
+    "country": "대한민국",
+    "lat": 35.1587,
+    "lng": 129.1604,
+    "category": "landmark",
+    "description": "대한민국 대표 해수욕장이자 초고층 마천루가 어우러진 해양 도시입니다."
+  },
+  {
+    "id": "gwangandaegyo",
+    "name": "부산 광안대교",
+    "nameEn": "Gwangan Bridge",
+    "country": "대한민국",
+    "lat": 35.1453,
+    "lng": 129.1245,
+    "category": "landmark",
+    "description": "부산 바다 위를 가로지르는 7.42km의 거대한 다이아몬드 야경 복층 현수교입니다."
+  },
+  {
+    "id": "seongsan_ilchulbong",
+    "name": "제주 성산일출봉",
+    "nameEn": "Seongsan Ilchulbong",
+    "country": "대한민국",
+    "lat": 33.4586,
+    "lng": 126.9424,
+    "category": "nature",
+    "description": "바다 위로 솟아오른 왕관 모양의 성산 수중 화산 분화구입니다."
+  },
+  {
+    "id": "jeju_manjanggul",
+    "name": "제주 만장굴",
+    "nameEn": "Manjanggul Cave",
+    "country": "대한민국",
+    "lat": 33.5284,
+    "lng": 126.7716,
+    "category": "nature",
+    "description": "세계적인 규모를 자랑하는 제주 거대 용암동굴 유네스코 자연유산입니다."
+  },
+  {
+    "id": "suncheonman",
+    "name": "순천만 습지 & 국가정원",
+    "nameEn": "Suncheonman Bay",
+    "country": "대한민국",
+    "lat": 34.8872,
+    "lng": 127.5083,
+    "category": "nature",
+    "description": "넓게 펼쳐진 흑두루미 도래지이자 세계 유네스코 자연유산 갯벌 습지입니다."
+  },
+  {
+    "id": "boseong_greentea",
+    "name": "보성 대다원 녹차밭",
+    "nameEn": "Boseong Green Tea Fields",
+    "country": "대한민국",
+    "lat": 34.7153,
+    "lng": 127.0808,
+    "category": "nature",
+    "description": "초록빛 삼나무 숲과 계단식 녹차밭이 장관을 이루는 힐링 명소입니다."
+  },
+  {
+    "id": "fuji",
+    "name": "후지산",
+    "nameEn": "Mount Fuji",
+    "country": "일본",
+    "lat": 35.3606,
+    "lng": 138.7278,
+    "category": "nature",
+    "description": "높이 3,776m의 일본 최고봉 성층 화산으로 유네스코 세계유산입니다."
+  },
+  {
+    "id": "osakacastle",
+    "name": "오사카성",
+    "nameEn": "Osaka Castle",
+    "country": "일본",
+    "lat": 34.6873,
+    "lng": 135.5262,
+    "category": "heritage",
+    "description": "도요토미 히데요시가 건립한 성곽으로 웅장한 천수각이 상징입니다."
+  },
+  {
+    "id": "dotonbori",
+    "name": "오사카 도톤보리 & 글리코상",
+    "nameEn": "Dotonbori",
+    "country": "일본",
+    "lat": 34.6687,
+    "lng": 135.5013,
+    "category": "landmark",
+    "description": "화려한 네온사인과 글리코 러너 간판이 상징적인 오사카 대표 번화가입니다."
+  },
+  {
+    "id": "kinkakuji",
+    "name": "교토 금각사 (로쿠온지)",
+    "nameEn": "Kinkaku-ji",
+    "country": "일본",
+    "lat": 35.0394,
+    "lng": 135.7292,
+    "category": "heritage",
+    "description": "연못 위에 빛나는 3층 금박 사찰 구조물의 선종 사원입니다."
+  },
+  {
+    "id": "ginkakuji",
+    "name": "교토 은각사 (지쇼지)",
+    "nameEn": "Ginkaku-ji",
+    "country": "일본",
+    "lat": 35.0272,
+    "lng": 135.7982,
+    "category": "heritage",
+    "description": "소박하고 고즈넉한 모래 정원과 단풍이 조화를 이루는 선종 사원입니다."
+  },
+  {
+    "id": "kiyomizudera",
+    "name": "교토 청수사 (키요미즈데라)",
+    "nameEn": "Kiyomizu-dera",
+    "country": "일본",
+    "lat": 34.9949,
+    "lng": 135.785,
+    "category": "heritage",
+    "description": "절벽 위에 세워진 웅장한 목조 무대에서 교토 시내가 조망되는 절입니다."
+  },
+  {
+    "id": "fushimi_inari",
+    "name": "교토 후시미 이나리 신사",
+    "nameEn": "Fushimi Inari Shrine",
+    "country": "일본",
+    "lat": 34.9671,
+    "lng": 135.7727,
+    "category": "heritage",
+    "description": "산 정상까지 연결된 수천 개의 붉은 센본 도리이 터널 신사입니다."
+  },
+  {
+    "id": "tokyoskytree",
+    "name": "도쿄 스카이트리",
+    "nameEn": "Tokyo Skytree",
+    "country": "일본",
+    "lat": 35.7101,
+    "lng": 139.8107,
+    "category": "landmark",
+    "description": "높이 634m의 세계 최고 높이 자립식 전파탑입니다."
+  },
+  {
+    "id": "tokyotower",
+    "name": "도쿄 타워",
+    "nameEn": "Tokyo Tower",
+    "country": "일본",
+    "lat": 35.6586,
+    "lng": 139.7454,
+    "category": "landmark",
+    "description": "파리 에펠탑을 모티브로 한 빨간색과 흰색의 도쿄 붉은 타워입니다."
+  },
+  {
+    "id": "sensoji",
+    "name": "도쿄 아사쿠사 센소지",
+    "nameEn": "Senso-ji",
+    "country": "일본",
+    "lat": 35.7148,
+    "lng": 139.7967,
+    "category": "heritage",
+    "description": "가미나리몽의 대형 붉은 제등이 반기는 도쿄에서 가장 오래된 사찰입니다."
+  },
+  {
+    "id": "shibuya_crossing",
+    "name": "도쿄 시부야 스크램블 교차로",
+    "nameEn": "Shibuya Crossing",
+    "country": "일본",
+    "lat": 35.6595,
+    "lng": 139.7004,
+    "category": "landmark",
+    "description": "신호 한 번에 수천 명이 건너는 세계에서 가장 붐비는 교차로입니다."
+  },
+  {
+    "id": "meiji_jingu",
+    "name": "도쿄 메이지 신궁",
+    "nameEn": "Meiji Jingu",
+    "country": "일본",
+    "lat": 35.6764,
+    "lng": 139.6993,
+    "category": "heritage",
+    "description": "도쿄 도심 속 숲으로 둘러싸인 거대한 신사입니다."
+  },
+  {
+    "id": "itsukushima",
+    "name": "미야지마 이츠쿠시마 신사",
+    "nameEn": "Itsukushima Shrine",
+    "country": "일본",
+    "lat": 34.296,
+    "lng": 132.3199,
+    "category": "heritage",
+    "description": "밀물 때 바다 위에 떠 있는 듯한 붉은 대형 도리이로 저명한 신사입니다."
+  },
+  {
+    "id": "himeji_castle",
+    "name": "히메지성 (백로성)",
+    "nameEn": "Himeji Castle",
+    "country": "일본",
+    "lat": 34.8394,
+    "lng": 134.6939,
+    "category": "heritage",
+    "description": "흰 백로가 날개를 펼친 모습의 일본 3대 성이자 국보 목조 성곽입니다."
+  },
+  {
+    "id": "shirakawago",
+    "name": "시라카와고 갓쇼즈쿠리 마을",
+    "nameEn": "Shirakawa-go",
+    "country": "일본",
+    "lat": 36.2562,
+    "lng": 136.9038,
+    "category": "heritage",
+    "description": "폭설을 견디기 위해 지어진 경사 급한 억새 지붕 동화 목조 마을입니다."
+  },
+  {
+    "id": "aso_mountain",
+    "name": "구마모토 아소산 칼데라",
+    "nameEn": "Mount Aso",
+    "country": "일본",
+    "lat": 32.8842,
+    "lng": 131.1039,
+    "category": "nature",
+    "description": "세계 최대급 거대 칼데라 환상선과 연기를 내뿜는 중악 화구입니다."
+  },
+  {
+    "id": "sapporo_clock",
+    "name": "삿포로 시계탑",
+    "nameEn": "Sapporo Clock Tower",
+    "country": "일본",
+    "lat": 43.0625,
+    "lng": 141.3536,
+    "category": "landmark",
+    "description": "1878년 건립되어 삿포로 중심을 지켜온 서양식 붉은 지붕 시계탑입니다."
+  },
+  {
+    "id": "hakodate_night",
+    "name": "하코다테산 야경",
+    "nameEn": "Mount Hakodate",
+    "country": "일본",
+    "lat": 41.7592,
+    "lng": 140.7042,
+    "category": "landmark",
+    "description": "양쪽 바다가 조여드는 좁은 지형에 빛나는 세계 3대 야경 명소 중 하나입니다."
+  },
+  {
+    "id": "okinawa_churaumi",
+    "name": "오키나와 추라우미 수족관",
+    "nameEn": "Okinawa Churaumi Aquarium",
+    "country": "일본",
+    "lat": 26.6944,
+    "lng": 127.8778,
+    "category": "landmark",
+    "description": "거대한 고래상어와 가오리가 헤엄치는 대형 흑조의 바다 수조 수족관입니다."
+  },
+  {
+    "id": "taipei101",
+    "name": "타이베이 101",
+    "nameEn": "Taipei 101",
+    "country": "대만",
+    "lat": 25.0339,
+    "lng": 121.5645,
+    "category": "landmark",
+    "description": "높이 508m로 대나무 마디 모양을 형상화한 타이베이 대표 초고층 타워입니다."
+  },
+  {
+    "id": "npm_taipei",
+    "name": "타이베이 국립고궁박물원",
+    "nameEn": "National Palace Museum",
+    "country": "대만",
+    "lat": 25.1024,
+    "lng": 121.5485,
+    "category": "heritage",
+    "description": "취옥배추와 육형석 등 송·원·명·청 황실 보물 70만 점을 소장한 박물관입니다."
+  },
+  {
+    "id": "jiufen",
+    "name": "지우펀 (아메이찻집)",
+    "nameEn": "Jiufen",
+    "country": "대만",
+    "lat": 25.1089,
+    "lng": 121.8442,
+    "category": "landmark",
+    "description": "홍등이 드리워진 가파른 산골 골목길과 센과 치히로 모티브의 전통 찻집입니다."
+  },
+  {
+    "id": "sunmoonlake",
+    "name": "일월담 (썬문레이크)",
+    "nameEn": "Sun Moon Lake",
+    "country": "대만",
+    "lat": 23.858,
+    "lng": 120.915,
+    "category": "nature",
+    "description": "에메랄드 빛 호수 주변으로 사찰과 단풍이 아우러진 대만 최대 자연 호수입니다."
+  },
+  {
+    "id": "taroko",
+    "name": "타로코 대협곡 (태루각)",
+    "nameEn": "Taroko Gorge",
+    "country": "대만",
+    "lat": 24.1578,
+    "lng": 121.6212,
+    "category": "nature",
+    "description": "수직으로 치솟은 대리석 협곡과 급류가 깎아 만든 웅장한 대자연입니다."
+  },
+  {
+    "id": "yehliu",
+    "name": "야류지질공원 (여왕머리바위)",
+    "nameEn": "Yehliu Geopark",
+    "country": "대만",
+    "lat": 25.2064,
+    "lng": 121.6905,
+    "category": "nature",
+    "description": "해식 기암괴석과 여왕 머리 모양 버섯바위가 진귀하게 늘어선 해안입니다."
+  },
+  {
+    "id": "victoria_peak",
+    "name": "홍콩 빅토리아 피크",
+    "nameEn": "Victoria Peak",
+    "country": "홍콩",
+    "lat": 22.2759,
+    "lng": 114.1455,
+    "category": "landmark",
+    "description": "홍콩섬 최고봉으로 화려한 마천루 야경을 조망하는 명소입니다."
+  },
+  {
+    "id": "big_buddha_hk",
+    "name": "홍콩 란타우 대불 (단황대불)",
+    "nameEn": "Tian Tan Buddha",
+    "country": "홍콩",
+    "lat": 22.254,
+    "lng": 113.905,
+    "category": "heritage",
+    "description": "란타우 섬 산 정상에 안치된 높이 34m 청동 앉은 부처상입니다."
+  },
+  {
+    "id": "ruins_st_paul",
+    "name": "마카오 성 바울 성당 유적",
+    "nameEn": "Ruins of St. Pauls",
+    "country": "마카오",
+    "lat": 22.1977,
+    "lng": 113.5409,
+    "category": "heritage",
+    "description": "17세기 웅장했던 성당 석조 파사드가 남겨진 마카오 유네스코 유산입니다."
+  },
+  {
+    "id": "venetian_macao",
+    "name": "베네시안 마카오 리조트",
+    "nameEn": "The Venetian Macao",
+    "country": "마카오",
+    "lat": 22.1466,
+    "lng": 113.5597,
+    "category": "landmark",
+    "description": "실내 인공 운하와 곤돌라가 연출하는 대형 카지노 복합 엔터테인먼트 공간입니다."
+  },
+  {
+    "id": "greatwall",
+    "name": "만리장성 (바달링)",
+    "nameEn": "Great Wall of China",
+    "country": "중국",
+    "lat": 40.3587,
+    "lng": 116.0137,
+    "category": "wonder",
+    "description": "인류 역사상 가장 거대한 방어 성벽으로 유네스코 세계문화유산입니다."
+  },
+  {
+    "id": "forbidden_city",
+    "name": "베이징 자금성 (고궁)",
+    "nameEn": "Forbidden City",
+    "country": "중국",
+    "lat": 39.9163,
+    "lng": 116.3972,
+    "category": "heritage",
+    "description": "명·청 시대 500년간 황제들이 거주한 세계 최대의 고대 궁궐 단지입니다."
+  },
+  {
+    "id": "summer_palace",
+    "name": "베이징 이화원",
+    "nameEn": "Summer Palace",
+    "country": "중국",
+    "lat": 39.9999,
+    "lng": 116.2754,
+    "category": "heritage",
+    "description": "서태후가 사랑한 곤명호와 만수산이 조화로운 최대 황실 정원입니다."
+  },
+  {
+    "id": "temple_of_heaven",
+    "name": "베이징 천단공원 (기년전)",
+    "nameEn": "Temple of Heaven",
+    "country": "중국",
+    "lat": 39.8822,
+    "lng": 116.4066,
+    "category": "heritage",
+    "description": "명·청 황제들이 하늘에 풍년을 기원하던 삼단 원형 신전입니다."
+  },
+  {
+    "id": "terracotta",
+    "name": "시안 진시황릉 병마용",
+    "nameEn": "Terracotta Army",
+    "country": "중국",
+    "lat": 34.3841,
+    "lng": 109.2785,
+    "category": "heritage",
+    "description": "진시황 지하 제국을 지키는 수천 점의 실물 크기 도기 병마용 군단입니다."
+  },
+  {
+    "id": "xian_wall",
+    "name": "시안 성벽",
+    "nameEn": "Xi an City Wall",
+    "country": "중국",
+    "lat": 34.2583,
+    "lng": 108.9472,
+    "category": "heritage",
+    "description": "중국에 남아있는 가장 완전한 명나라 고대 도시 방어 성벽입니다."
+  },
+  {
+    "id": "orientalpearl",
+    "name": "상하이 동방명주 타워",
+    "nameEn": "Oriental Pearl Tower",
+    "country": "중국",
+    "lat": 31.2397,
+    "lng": 121.4998,
+    "category": "landmark",
+    "description": "구슬 모양의 독특한 구조를 지닌 푸동 스카이라인의 중심 타워입니다."
+  },
+  {
+    "id": "shanghai_tower",
+    "name": "상하이 타워",
+    "nameEn": "Shanghai Tower",
+    "country": "중국",
+    "lat": 31.2335,
+    "lng": 121.5056,
+    "category": "landmark",
+    "description": "높이 632m(128층) 용이 비상하는 나선형 형상의 세계 2위 마천루입니다."
+  },
+  {
+    "id": "the_bund",
+    "name": "상하이 와이탄 (외탄)",
+    "nameEn": "The Bund",
+    "country": "중국",
+    "lat": 31.24,
+    "lng": 121.49,
+    "category": "landmark",
+    "description": "황포강을 따라 고풍스러운 근대 유럽풍 석조 건축물이 늘어선 명소입니다."
+  },
+  {
+    "id": "yu_garden",
+    "name": "상하이 예원",
+    "nameEn": "Yu Garden",
+    "country": "중국",
+    "lat": 31.2272,
+    "lng": 121.4922,
+    "category": "heritage",
+    "description": "명나라 시대의 섬세한 기암괴석과 호수가 드리워진 강남 정원입니다."
+  },
+  {
+    "id": "zhangjiajie",
+    "name": "장가계 원가계 (아바타 봉우리)",
+    "nameEn": "Zhangjiajie",
+    "country": "중국",
+    "lat": 29.3242,
+    "lng": 110.434,
+    "category": "nature",
+    "description": "수백 미터 기암괴석 기둥들이 수직으로 솟아오른 영화 아바타 배경 명승지입니다."
+  },
+  {
+    "id": "huangshan",
+    "name": "안휘성 황산",
+    "nameEn": "Mount Huangshan",
+    "country": "중국",
+    "lat": 30.1319,
+    "lng": 118.1656,
+    "category": "nature",
+    "description": "기송, 기암, 운해, 온천이 천하 제일이라 불리는 산수명산 유네스코 유산입니다."
+  },
+  {
+    "id": "potala",
+    "name": "티베트 라사 포탈라궁",
+    "nameEn": "Potala Palace",
+    "country": "중국",
+    "lat": 29.6578,
+    "lng": 91.1172,
+    "category": "heritage",
+    "description": "해발 3,700m에 위치한 달라이 라마의 고대 장엄한 궁전 유산입니다."
+  },
+  {
+    "id": "guilin",
+    "name": "계림 카르스트 산수 (구이린)",
+    "nameEn": "Guilin Karst",
+    "country": "중국",
+    "lat": 24.968,
+    "lng": 110.4851,
+    "category": "nature",
+    "description": "이강을 따라 솟아오른 기암 봉우리들이 수묵화 한 폭을 형성하는 천하 제일 산수입니다."
+  },
+  {
+    "id": "leshan_buddha",
+    "name": "낙산대불 (스촨성)",
+    "nameEn": "Leshan Giant Buddha",
+    "country": "중국",
+    "lat": 29.5472,
+    "lng": 103.7711,
+    "category": "heritage",
+    "description": "절벽을 직접 깎아 만든 71m 높이의 세계 최대 석조 불상입니다."
+  },
+  {
+    "id": "jiuzhaigou",
+    "name": "구채구 (지우자이거우)",
+    "nameEn": "Jiuzhaigou Valley",
+    "country": "중국",
+    "lat": 33.26,
+    "lng": 103.9186,
+    "category": "nature",
+    "description": "오색 빛깔 연못과 폭포수가 원시림 속에서 투명하게 빛나는 동화 요정의 계곡입니다."
+  },
+  {
+    "id": "dunhuang_mogao",
+    "name": "둔황 모고굴",
+    "nameEn": "Mogao Caves",
+    "country": "중국",
+    "lat": 40.0383,
+    "lng": 94.8053,
+    "category": "heritage",
+    "description": "실크로드의 중심 사막 절벽에 조성된 1천 년의 불교 벽화 및 석굴 유적입니다."
+  },
+  {
+    "id": "angkorwat",
+    "name": "앙코르와트",
+    "nameEn": "Angkor Wat",
+    "country": "캄보디아",
+    "lat": 13.4125,
+    "lng": 103.867,
+    "category": "wonder",
+    "description": "크메르 제국의 위대한 유산이자 세계 최대의 종교 건축물 단지입니다."
+  },
+  {
+    "id": "bayon_temple",
+    "name": "앙코르 톰 바용 신전",
+    "nameEn": "Bayon Temple",
+    "country": "캄보디아",
+    "lat": 13.4414,
+    "lng": 103.8587,
+    "category": "heritage",
+    "description": "거대한 석조 탑 마다 온화한 크메르의 미소를 지은 216개 미소 얼굴 석상입니다."
+  },
+  {
+    "id": "halongbay",
+    "name": "하롱베이",
+    "nameEn": "Ha Long Bay",
+    "country": "베트남",
+    "lat": 20.9101,
+    "lng": 107.1839,
+    "category": "nature",
+    "description": "3천 여 개의 에메랄드빛 카르스트 섬과 석회암 기암괴석이 펼쳐진 바다입니다."
+  },
+  {
+    "id": "golden_bridge",
+    "name": "다낭 바나힐 골든 브릿지",
+    "nameEn": "Golden Bridge Da Nang",
+    "country": "베트남",
+    "lat": 15.9953,
+    "lng": 107.9967,
+    "category": "landmark",
+    "description": "거대한 돌손이 황금빛 다리를 받치고 있는 해발 1,400m 산상 다리입니다."
+  },
+  {
+    "id": "hoi_an",
+    "name": "호이안 올드타운",
+    "nameEn": "Hoi An Ancient Town",
+    "country": "베트남",
+    "lat": 15.8801,
+    "lng": 108.338,
+    "category": "heritage",
+    "description": "16-17세기 동서양 무역항의 투본강 연등 밤거리가 보존된 유네스코 유산입니다."
+  },
+  {
+    "id": "wat_arun",
+    "name": "방콕 왓 아룬 (새벽사원)",
+    "nameEn": "Wat Arun",
+    "country": "태국",
+    "lat": 13.7437,
+    "lng": 100.4889,
+    "category": "heritage",
+    "description": "차오프라야 강변에 세워진 화려한 도자기 조각이 박힌 82m 높이 탑입니다."
+  },
+  {
+    "id": "grand_palace_bkk",
+    "name": "방콕 왕궁 & 왓 프라깨오",
+    "nameEn": "Grand Palace Bangkok",
+    "country": "태국",
+    "lat": 13.75,
+    "lng": 100.4913,
+    "category": "heritage",
+    "description": "태국 국왕의 정식 왕궁으로 에메랄드 불상을 모신 태국 최고 성지입니다."
+  },
+  {
+    "id": "wat_phra_that_doi_suthep",
+    "name": "치앙마이 도이수텝 신사",
+    "nameEn": "Wat Phra That Doi Suthep",
+    "country": "태국",
+    "lat": 18.8048,
+    "lng": 98.9216,
+    "category": "heritage",
+    "description": "치앙마이 산 정상에 순금으로 빛나는 사리탑이 위치한 대표 사원입니다."
+  },
+  {
+    "id": "phi_phi_islands",
+    "name": "피피 섬 (마야 베이)",
+    "nameEn": "Phi Phi Islands",
+    "country": "태국",
+    "lat": 7.7407,
+    "lng": 98.7784,
+    "category": "nature",
+    "description": "수직 절벽 병풍과 청록빛 투명 바다로 잘 알려진 아нда만 해의 보석 섬입니다."
+  },
+  {
+    "id": "ayutthaya",
+    "name": "아유타야 유적지 (와트 마하탓)",
+    "nameEn": "Ayutthaya Historical Park",
+    "country": "태국",
+    "lat": 14.357,
+    "lng": 100.5683,
+    "category": "heritage",
+    "description": "나무 뿌리에 감싸인 불상 머리로 저명한 고대 아유타야 왕국 유적입니다."
+  },
+  {
+    "id": "marinabay",
+    "name": "마리나 베이 샌즈",
+    "nameEn": "Marina Bay Sands",
+    "country": "싱가포르",
+    "lat": 1.2834,
+    "lng": 103.8607,
+    "category": "landmark",
+    "description": "3개 빌딩 위에 배 모양 인피니티 풀 스카이파크가 올려진 복합 리조트입니다."
+  },
+  {
+    "id": "merlion",
+    "name": "싱가포르 머라이언 파크",
+    "nameEn": "Merlion Park",
+    "country": "싱가포르",
+    "lat": 1.2868,
+    "lng": 103.8545,
+    "category": "landmark",
+    "description": "사자 머리에 물고기 몸통을 한 싱가포르 상징 머라이언 상입니다."
+  },
+  {
+    "id": "gardens_by_the_bay",
+    "name": "가든스 바이 더 베이 (슈퍼트리)",
+    "nameEn": "Gardens by the Bay",
+    "country": "싱가포르",
+    "lat": 1.2815,
+    "lng": 103.8636,
+    "category": "landmark",
+    "description": "거대한 수직 정원 구조물 슈퍼트리와 초대형 온실 플라워 돔입니다."
+  },
+  {
+    "id": "jewel_changi",
+    "name": "쥬얼 창이 공항 레인 보르텍스",
+    "nameEn": "Jewel Changi Airport",
+    "country": "싱가포르",
+    "lat": 1.3602,
+    "lng": 103.9898,
+    "category": "landmark",
+    "description": "세계 최대 40m 실내 실내 폭포가 떨어지는 창이공항 초현대적 실내 정원입니다."
+  },
+  {
+    "id": "petronas",
+    "name": "페트로나스 트윈 타워",
+    "nameEn": "Petronas Towers",
+    "country": "말레이시아",
+    "lat": 3.1579,
+    "lng": 101.7116,
+    "category": "landmark",
+    "description": "높이 452m의 쿠알라룸푸르 상징 쌍둥이 마천루입니다."
+  },
+  {
+    "id": "batu_caves",
+    "name": "쿠알라룸푸르 바투 동굴",
+    "nameEn": "Batu Caves",
+    "country": "말레이시아",
+    "lat": 3.2379,
+    "lng": 101.684,
+    "category": "heritage",
+    "description": "거대한 무루간 신상과 272개 무지개 계단이 인도하는 힌두교 성지 석회암 동굴입니다."
+  },
+  {
+    "id": "borobudur",
+    "name": "보로부두르 불교 사원",
+    "nameEn": "Borobudur",
+    "country": "인도네시아",
+    "lat": -7.6079,
+    "lng": 110.2038,
+    "category": "heritage",
+    "description": "세계 최대의 대승불교 석조 피라미드 사원으로 유네스코 세계유산입니다."
+  },
+  {
+    "id": "prambanan",
+    "name": "프람바난 힌두교 사원",
+    "nameEn": "Prambanan Temple",
+    "country": "인도네시아",
+    "lat": -7.752,
+    "lng": 110.4914,
+    "category": "heritage",
+    "description": "시바 신을 모신 47m 수직 뾰족한 힌두 건축의 걸작입니다."
+  },
+  {
+    "id": "tanah_lot",
+    "name": "발리 타나롯 해상 사원",
+    "nameEn": "Tanah Lot",
+    "country": "인도네시아",
+    "lat": -8.6212,
+    "lng": 115.0868,
+    "category": "heritage",
+    "description": "바다 위 거대한 바위 암초 위에 구축된 힌두교 해상 사원입니다."
+  },
+  {
+    "id": "uluwatu",
+    "name": "발리 울루와투 절벽 사원",
+    "nameEn": "Uluwatu Temple",
+    "country": "인도네시아",
+    "lat": -8.8291,
+    "lng": 115.0849,
+    "category": "heritage",
+    "description": "70m 절벽 아래로 인도양이 내려다보이는 낙조와 케착 댄스 성지입니다."
+  },
+  {
+    "id": "bromo",
+    "name": "브로모 화산",
+    "nameEn": "Mount Bromo",
+    "country": "인도네시아",
+    "lat": -7.9425,
+    "lng": 112.953,
+    "category": "nature",
+    "description": "달 표면 같은 모래 바다 한가운데에서 연기를 뿜어내는 생생한 활화산입니다."
+  },
+  {
+    "id": "chocolate_hills",
+    "name": "보홀 초콜릿 힐",
+    "nameEn": "Chocolate Hills",
+    "country": "필리핀",
+    "lat": 9.9272,
+    "lng": 124.1681,
+    "category": "nature",
+    "description": "1,200여 개의 미니 원뿔 모양 언덕들이 건기마다 갈색으로 변하는 자연 기경입니다."
+  },
+  {
+    "id": "el_nido",
+    "name": "팔라완 엘니도 라군",
+    "nameEn": "El Nido Palawan",
+    "country": "필리핀",
+    "lat": 11.1955,
+    "lng": 119.4175,
+    "category": "nature",
+    "description": "숨겨진 비밀 라군과 수직 석회암 비경이 펼쳐진 천혜의 열대 해양 낙원입니다."
+  },
+  {
+    "id": "kuang_si_falls",
+    "name": "루앙프라방 꽝시 폭포",
+    "nameEn": "Kuang Si Falls",
+    "country": "라오스",
+    "lat": 19.7494,
+    "lng": 101.9922,
+    "category": "nature",
+    "description": "에메랄드빛 계단식 웅덩이를 이루며 떨어지는 동화 같은 열대 폭포입니다."
+  },
+  {
+    "id": "shwedagon",
+    "name": "양곤 슈웨다공 파고다",
+    "nameEn": "Shwedagon Pagoda",
+    "country": "미얀마",
+    "lat": 16.7983,
+    "lng": 96.1497,
+    "category": "heritage",
+    "description": "99m 높이의 순금과 수천 개의 다이아몬드로 장식된 미얀마 최고의 불탑입니다."
+  },
+  {
+    "id": "bagan",
+    "name": "바간 불교 사원 군락",
+    "nameEn": "Bagan Temples",
+    "country": "미얀마",
+    "lat": 21.1717,
+    "lng": 94.8585,
+    "category": "wonder",
+    "description": "수천 개의 고대 불탑들이 일출 안개 속에 펼쳐지는 신비로운 장관입니다."
+  },
+  {
+    "id": "tajmahal",
+    "name": "타지마할",
+    "nameEn": "Taj Mahal",
+    "country": "인도",
+    "lat": 27.1751,
+    "lng": 78.0421,
+    "category": "wonder",
+    "description": "무굴 제국 샤 자한 황제가 왕비를 위해 건립한 순백의 대리석 묘당입니다."
+  },
+  {
+    "id": "amber_fort",
+    "name": "자이푸르 암베르 성",
+    "nameEn": "Amer Fort",
+    "country": "인도",
+    "lat": 26.9855,
+    "lng": 75.8513,
+    "category": "heritage",
+    "description": "붉은 사암과 거울 궁전으로 장식된 라자스탄의 웅장한 산성입니다."
+  },
+  {
+    "id": "varanasi",
+    "name": "바라나시 갠지스 강 가트",
+    "nameEn": "Varanasi Ghats",
+    "country": "인도",
+    "lat": 25.3176,
+    "lng": 83.01,
+    "category": "heritage",
+    "description": "삶과 죽음이 공존하며 힌두교도들이 순례하는 거룩한 성스러운 갠지스 강변입니다."
+  },
+  {
+    "id": "gateway_of_india",
+    "name": "뭄바이 게이트웨이 오브 인디아",
+    "nameEn": "Gateway of India",
+    "country": "인도",
+    "lat": 18.922,
+    "lng": 72.8347,
+    "category": "landmark",
+    "description": "아라비아 해를 향해 세워진 뭄바이의 웅장한 아치형 조형 문입니다."
+  },
+  {
+    "id": "everest",
+    "name": "에베레스트산 (샤가르마타)",
+    "nameEn": "Mount Everest",
+    "country": "네팔/중국",
+    "lat": 27.9881,
+    "lng": 86.925,
+    "category": "nature",
+    "description": "해발 8,848.86m의 세계 최고봉 히말라야 지붕입니다."
+  },
+  {
+    "id": "pokhara_phewa",
+    "name": "포카라 페와 호수 & 안나푸르나",
+    "nameEn": "Phewa Lake Pokhara",
+    "country": "네팔",
+    "lat": 28.2096,
+    "lng": 83.9595,
+    "category": "nature",
+    "description": "설산 안나푸르나 봉우리가 호수 수면에 비치는 히말라야 휴양지입니다."
+  },
+  {
+    "id": "sigiriya",
+    "name": "시기리야 고대 암사자 성채",
+    "nameEn": "Sigiriya",
+    "country": "스리랑카",
+    "lat": 7.957,
+    "lng": 80.7603,
+    "category": "wonder",
+    "description": "200m 거대 거암 정상 위에 세워진 5세기 고대 왕궁 요새입니다."
+  },
+  {
+    "id": "registan",
+    "name": "사마르칸트 레기스탄 광장",
+    "nameEn": "Registan Samarkand",
+    "country": "우즈베키스탄",
+    "lat": 39.6548,
+    "lng": 66.9757,
+    "category": "heritage",
+    "description": "푸른 타일 타일링이 반짝이는 실크로드의 중심 고대 이슬람 학교 광장입니다."
+  },
+  {
+    "id": "khiva_itin_kala",
+    "name": "히바 이찬 칼라 고성",
+    "nameEn": "Itchan Kala Khiva",
+    "country": "우즈베키스탄",
+    "lat": 41.3783,
+    "lng": 60.3581,
+    "category": "heritage",
+    "description": "사막 속에 완벽히 보존된 흙벽돌 올드타운 유네스코 유산입니다."
+  },
+  {
+    "id": "maldives_atolls",
+    "name": "몰디브 말레 & 아톨 라군",
+    "nameEn": "Maldives Atolls",
+    "country": "몰디브",
+    "lat": 4.1755,
+    "lng": 73.5093,
+    "category": "nature",
+    "description": "투명한 라군 바다 위에 수중 방갈로가 늘어선 꿈의 신혼여행 섬입니다."
+  },
+  {
+    "id": "burjkhalifa",
+    "name": "부르즈 할리파",
+    "nameEn": "Burj Khalifa",
+    "country": "아랍에미리트",
+    "lat": 25.1972,
+    "lng": 55.2744,
+    "category": "landmark",
+    "description": "높이 828m(163층)로 인류 역사상 가장 높은 세계 최고의 마천루입니다."
+  },
+  {
+    "id": "burj_al_arab",
+    "name": "부르즈 알 아랍",
+    "nameEn": "Burj Al Arab",
+    "country": "아랍에미리트",
+    "lat": 25.1412,
+    "lng": 55.1852,
+    "category": "landmark",
+    "description": "아라비아 돛단배 모양의 아이코닉 7성급 해상 초류 호텔입니다."
+  },
+  {
+    "id": "dubai_frame",
+    "name": "두바이 프레임",
+    "nameEn": "Dubai Frame",
+    "country": "아랍에미리트",
+    "lat": 25.2355,
+    "lng": 55.3003,
+    "category": "landmark",
+    "description": "구도심과 신도심을 골드 액자 모양으로 연결하는 높이 150m 액자 건축물입니다."
+  },
+  {
+    "id": "sheikh_zayed",
+    "name": "아부다비 셰이크 자이드 그랜드 모스크",
+    "nameEn": "Sheikh Zayed Mosque",
+    "country": "아랍에미리트",
+    "lat": 24.4128,
+    "lng": 54.4744,
+    "category": "heritage",
+    "description": "82개 돔과 샹들리에가 반짝이는 순백의 웅장한 이슬람 사원입니다."
+  },
+  {
+    "id": "louvre_abu_dhabi",
+    "name": "루브르 아부다비",
+    "nameEn": "Louvre Abu Dhabi",
+    "country": "아랍에미리트",
+    "lat": 24.5337,
+    "lng": 54.3984,
+    "category": "landmark",
+    "description": "장 누벨이 설계한 빛의 비가 내리는 격자 돔 해상 박물관입니다."
+  },
+  {
+    "id": "petra",
+    "name": "페트라 암각 도시 (알 카즈네)",
+    "nameEn": "Petra",
+    "country": "요르단",
+    "lat": 30.3285,
+    "lng": 35.4444,
+    "category": "wonder",
+    "description": "붉은 사암 절벽을 파서 만든 나바테아 왕국의 잃어버린 고대 암각 도시입니다."
+  },
+  {
+    "id": "wadi_rum",
+    "name": "요르단 와디 럼 사막",
+    "nameEn": "Wadi Rum",
+    "country": "요르단",
+    "lat": 29.5764,
+    "lng": 35.4194,
+    "category": "nature",
+    "description": "영화 화성의 배경이 된 붉은 바위산과 모래 사막의 달 표면 경관입니다."
+  },
+  {
+    "id": "dead_sea",
+    "name": "사해 (Dead Sea)",
+    "nameEn": "Dead Sea",
+    "country": "요르단/이스라엘",
+    "lat": 31.5,
+    "lng": 35.5,
+    "category": "nature",
+    "description": "염도가 높아 몸이 절로 뜨는 해수면 아래 430m 지구상 가장 낮은 곳입니다."
+  },
+  {
+    "id": "western_wall",
+    "name": "예루살렘 통곡의 벽 & 바위의 도돔",
+    "nameEn": "Western Wall",
+    "country": "이스라엘",
+    "lat": 31.7767,
+    "lng": 35.2345,
+    "category": "heritage",
+    "description": "유대교, 이슬람교, 기독교 3대 종교의 성지가 모인 세계적 역사 도시입니다."
+  },
+  {
+    "id": "hagiasophia",
+    "name": "아야 소피아 대성당",
+    "nameEn": "Hagia Sophia",
+    "country": "튀르키예",
+    "lat": 41.0086,
+    "lng": 28.9802,
+    "category": "heritage",
+    "description": "비잔틴 건축의 걸작으로 웅장한 거대 돔이 특징인 이스탄불의 성지입니다."
+  },
+  {
+    "id": "blue_mosque",
+    "name": "이스탄불 블루 모스크 (술탄아흐메트)",
+    "nameEn": "Blue Mosque",
+    "country": "튀르키예",
+    "lat": 41.0054,
+    "lng": 28.9768,
+    "category": "heritage",
+    "description": "6개의 첨탑과 푸른빛 푸른 타일로 내부를 수놓은 이슬람 대표 사원입니다."
+  },
+  {
+    "id": "topkapi",
+    "name": "이스탄불 톱카프 궁전",
+    "nameEn": "Topkapi Palace",
+    "country": "튀르키예",
+    "lat": 41.0115,
+    "lng": 28.9833,
+    "category": "heritage",
+    "description": "보스포루스 해협이 내려다보이는 오스만 제국 황제들의 거대 궁궐입니다."
+  },
+  {
+    "id": "cappadocia",
+    "name": "카파도키아 열기구 & 기암괴석",
+    "nameEn": "Cappadocia",
+    "country": "튀르키예",
+    "lat": 38.6431,
+    "lng": 34.8289,
+    "category": "nature",
+    "description": "버섯 바위 지형 위로 알록달록 열기구가 수놓아지는 신비로운 장관입니다."
+  },
+  {
+    "id": "pamukkale",
+    "name": "파묵칼레 석회화 단구",
+    "nameEn": "Pamukkale",
+    "country": "튀르키예",
+    "lat": 37.9238,
+    "lng": 29.1197,
+    "category": "nature",
+    "description": "하얀 온천 석회층에 옥빛 온천수가 담긴 자연의 하얀 온천 성채입니다."
+  },
+  {
+    "id": "ephesus",
+    "name": "에페소스 고대 유적 (셀수스 도서관)",
+    "nameEn": "Ephesus",
+    "country": "튀르키예",
+    "lat": 37.9485,
+    "lng": 27.3639,
+    "category": "heritage",
+    "description": "로마 시대 대형 원형극장과 화려한 도서관 파사드가 남겨진 도시 유적입니다."
+  },
+  {
+    "id": "al_ula",
+    "name": "알울라 헤그라 고대 유적",
+    "nameEn": "Hegra AlUla",
+    "country": "사우디아라비아",
+    "lat": 26.8021,
+    "lng": 37.9547,
+    "category": "wonder",
+    "description": "사막 한가운데 신비로운 사암 바위에 조각된 사우디의 첫 유네스코 유산입니다."
+  },
+  {
+    "id": "eiffel",
+    "name": "에펠탑",
+    "nameEn": "Eiffel Tower",
+    "country": "프랑스",
+    "lat": 48.8584,
+    "lng": 2.2945,
+    "category": "landmark",
+    "description": "높이 330m의 파리 상징 철골 구조물로 세계에서 가장 유명한 탑입니다."
+  },
+  {
+    "id": "louvre",
+    "name": "루브르 박물관",
+    "nameEn": "Louvre Museum",
+    "country": "프랑스",
+    "lat": 48.8606,
+    "lng": 2.3376,
+    "category": "heritage",
+    "description": "모나리자를 비롯해 수십만 점의 예술품을 소장한 세계 최대 박물관입니다."
+  },
+  {
+    "id": "arc_de_triomphe",
+    "name": "파리 에투알 개선문",
+    "nameEn": "Arc de Triomphe",
+    "country": "프랑스",
+    "lat": 48.8738,
+    "lng": 2.295,
+    "category": "landmark",
+    "description": "나폴레옹 승전을 기념하여 샹젤리제 거리에 세워진 장엄한 문입니다."
+  },
+  {
+    "id": "versailles",
+    "name": "베르사유 궁전",
+    "nameEn": "Palace of Versailles",
+    "country": "프랑스",
+    "lat": 48.8049,
+    "lng": 2.1204,
+    "category": "heritage",
+    "description": "거울의 방과 정원이 눈부신 루이 14세 절대 왕정의 화려한 바로크 궁전입니다."
+  },
+  {
+    "id": "notre_dame_paris",
+    "name": "파리 노트르담 대성당",
+    "nameEn": "Notre-Dame de Paris",
+    "country": "프랑스",
+    "lat": 48.853,
+    "lng": 2.3499,
+    "category": "heritage",
+    "description": "센 강 시테 섬에 세워진 프랑스 고딕 양식 건축의 금자탑 대성당입니다."
+  },
+  {
+    "id": "sacre_coeur",
+    "name": "파리 몽마르트르 사크레쾨르 대성당",
+    "nameEn": "Sacré-Cœur Paris",
+    "country": "프랑스",
+    "lat": 48.8867,
+    "lng": 2.3431,
+    "category": "heritage",
+    "description": "몽마르트르 언덕 꼭대기 순백의 비잔틴-로마네스크 돔 성당입니다."
+  },
+  {
+    "id": "montsaintmichel",
+    "name": "몽생미셸 수도원",
+    "nameEn": "Mont Saint-Michel",
+    "country": "프랑스",
+    "lat": 48.6361,
+    "lng": -1.5115,
+    "category": "heritage",
+    "description": "조수에 따라 섬이 되는 해상 바위산 위의 신비로운 고딕 양식 수도원입니다."
+  },
+  {
+    "id": "chateau_de_chambord",
+    "name": "루아르 샹보르 성",
+    "nameEn": "Château de Chambord",
+    "country": "프랑스",
+    "lat": 47.6161,
+    "lng": 1.5172,
+    "category": "heritage",
+    "description": "레오나르도 다빈치가 설계한 2중 나선 계단이 정교한 루아르 계곡 최대 성입니다."
+  },
+  {
+    "id": "pont_du_gard",
+    "name": "퐁뒤가르 로마 수도교",
+    "nameEn": "Pont du Gard",
+    "country": "프랑스",
+    "lat": 43.9475,
+    "lng": 4.535,
+    "category": "heritage",
+    "description": "고대 로마 엔지니어링 기술이 집약된 3단 석조 고가 수도교입니다."
+  },
+  {
+    "id": "promenade_des_anglais",
+    "name": "니스 프로메나드 데 봉글레",
+    "nameEn": "Promenade des Anglais Nice",
+    "country": "프랑스",
+    "lat": 43.695,
+    "lng": 7.265,
+    "category": "landmark",
+    "description": "지중해 옥빛 에메랄드 해안을 따라 펼쳐진 남프랑스 휴양 대로입니다."
+  },
+  {
+    "id": "colosseum",
+    "name": "콜로세움",
+    "nameEn": "Colosseum",
+    "country": "이탈리아",
+    "lat": 41.8902,
+    "lng": 12.4922,
+    "category": "wonder",
+    "description": "고대 로마 제국의 웅장함을 보여주는 최대 5만 명 수용 원형 검투 경기장입니다."
+  },
+  {
+    "id": "pantheon_rome",
+    "name": "로마 판테온",
+    "nameEn": "Pantheon Rome",
+    "country": "이탈리아",
+    "lat": 41.8986,
+    "lng": 12.4769,
+    "category": "heritage",
+    "description": "2천 년 전에 건축된 철근 없는 세계 최대의 로마 콘크리트 돔 신전입니다."
+  },
+  {
+    "id": "vatican",
+    "name": "바티칸 성 베드로 대성당",
+    "nameEn": "St. Peters Basilica",
+    "country": "바티칸/이탈리아",
+    "lat": 41.9022,
+    "lng": 12.4539,
+    "category": "heritage",
+    "description": "가톨릭 세계의 중심이자 미켈란젤로 피에타와 거대 돔을 품은 대성당입니다."
+  },
+  {
+    "id": "sistine_chapel",
+    "name": "바티칸 시스티나 성당 (천장화)",
+    "nameEn": "Sistine Chapel",
+    "country": "바티칸/이탈리아",
+    "lat": 41.9029,
+    "lng": 12.4545,
+    "category": "heritage",
+    "description": "미켈란젤로의 천지창조와 천체 명작 벽화가 그려진 성당입니다."
+  },
+  {
+    "id": "pisa",
+    "name": "피사의 사탑",
+    "nameEn": "Leaning Tower of Pisa",
+    "country": "이탈리아",
+    "lat": 43.723,
+    "lng": 10.3966,
+    "category": "landmark",
+    "description": "기울어진 모습으로 세계적 명성을 얻은 피사 대성당의 종탑입니다."
+  },
+  {
+    "id": "venice_canal",
+    "name": "베네치아 대운하 & 산마르코 광장",
+    "nameEn": "Grand Canal Venice",
+    "country": "이탈리아",
+    "lat": 45.4371,
+    "lng": 12.3326,
+    "category": "landmark",
+    "description": "물 위의 도시 베네치아를 관통하는 낭만적인 수로와 석조 아치 다리입니다."
+  },
+  {
+    "id": "duomo_milan",
+    "name": "밀라노 두오모 대성당",
+    "nameEn": "Milan Cathedral",
+    "country": "이탈리아",
+    "lat": 45.4641,
+    "lng": 9.1919,
+    "category": "heritage",
+    "description": "135개의 첨탑과 수천 개의 조각상으로 뒤덮인 화려한 고딕 성당입니다."
+  },
+  {
+    "id": "florence_duomo",
+    "name": "피렌체 두오모 (산타 마리아 델 피오레)",
+    "nameEn": "Florence Cathedral",
+    "country": "이탈리아",
+    "lat": 43.7731,
+    "lng": 11.256,
+    "category": "heritage",
+    "description": "브루넬레스키의 붉은 돔(쿠폴라)이 르네상스의 탄생을 알린 대성당입니다."
+  },
+  {
+    "id": "trevi_fountain",
+    "name": "로마 트레비 분수",
+    "nameEn": "Trevi Fountain",
+    "country": "이탈리아",
+    "lat": 41.9009,
+    "lng": 12.4833,
+    "category": "landmark",
+    "description": "동전을 던지면 로마로 다시 돌아온다는 신화가 넘치는 바다의 신 포세이돈 분수입니다."
+  },
+  {
+    "id": "pompeii",
+    "name": "폼페이 고대 유적지",
+    "nameEn": "Pompeii",
+    "country": "이탈리아",
+    "lat": 40.7497,
+    "lng": 14.487,
+    "category": "heritage",
+    "description": "베수비오 화산 폭발로 화산재 속에 동결 보존된 2천 년 전 고대 로마 도시입니다."
+  },
+  {
+    "id": "amalfi_coast",
+    "name": "아말피 해안 & 포시타노",
+    "nameEn": "Amalfi Coast Positano",
+    "country": "이탈리아",
+    "lat": 40.6281,
+    "lng": 14.485,
+    "category": "nature",
+    "description": "절벽 위 알록달록 마을들이 지중해 감성과 어우러진 해안 도로입니다."
+  },
+  {
+    "id": "sagradafamilia",
+    "name": "사그라다 파밀리아 대성당",
+    "nameEn": "Sagrada Família",
+    "country": "스페인",
+    "lat": 41.4036,
+    "lng": 2.1744,
+    "category": "heritage",
+    "description": "천재 건축가 안토니 가우디가 설계한 바르셀로나의 미완성 건축 걸작입니다."
+  },
+  {
+    "id": "park_guell",
+    "name": "바르셀로나 구엘 공원",
+    "nameEn": "Park Güell",
+    "country": "스페인",
+    "lat": 41.4145,
+    "lng": 2.1527,
+    "category": "landmark",
+    "description": "가우디의 모자이크 타일 도마뱀과 타일 벤치가 조망되는 동화 공원입니다."
+  },
+  {
+    "id": "casa_batllo",
+    "name": "바르셀로나 카사 바트요",
+    "nameEn": "Casa Batlló",
+    "country": "스페인",
+    "lat": 41.3916,
+    "lng": 2.1649,
+    "category": "heritage",
+    "description": "용의 비늘과 바다 곡선을 형상화한 가우디의 초현실주의 파사드 건축물입니다."
+  },
+  {
+    "id": "alhambracastle",
+    "name": "알람브라 궁전",
+    "nameEn": "Alhambra",
+    "country": "스페인",
+    "lat": 37.1773,
+    "lng": -3.5896,
+    "category": "heritage",
+    "description": "그라나다에 남겨진 나스르 왕조의 아랍 아라베스크 문양 이슬람 궁전입니다."
+  },
+  {
+    "id": "seville_cathedral",
+    "name": "세비야 대성당 & 히랄다 탑",
+    "nameEn": "Seville Cathedral",
+    "country": "스페인",
+    "lat": 37.3858,
+    "lng": -5.9931,
+    "category": "heritage",
+    "description": "콜럼버스의 묘가 안치된 세계 3대 규모의 웅장한 고딕 대성당입니다."
+  },
+  {
+    "id": "plaza_de_espana_seville",
+    "name": "세비야 스페인 광장",
+    "nameEn": "Plaza de España Seville",
+    "country": "스페인",
+    "lat": 37.3772,
+    "lng": -5.9869,
+    "category": "landmark",
+    "description": "반원형 건물과 타일 벤치, 인공 수로가 조화로운 스페인 최고 광장입니다."
+  },
+  {
+    "id": "toledo_alcazar",
+    "name": "톨레도 고도시 & 알카사르",
+    "nameEn": "Toledo Historic City",
+    "country": "스페인",
+    "lat": 39.8567,
+    "lng": -4.0244,
+    "category": "heritage",
+    "description": "타호 강에 둘러싸인 중세 스페인의 고대 수도 유네스코 도시입니다."
+  },
+  {
+    "id": "belem_tower",
+    "name": "리스본 벨렝탑",
+    "nameEn": "Belém Tower",
+    "country": "포르투갈",
+    "lat": 38.6916,
+    "lng": -9.216,
+    "category": "heritage",
+    "description": "대항해 시대 탐험가들이 항해를 시작하던 테주 강변의 마누엘 양식 요새입니다."
+  },
+  {
+    "id": "jeronimos_monastery",
+    "name": "리스본 제로니무스 수도원",
+    "nameEn": "Jeronimos Monastery",
+    "country": "포르투갈",
+    "lat": 38.6978,
+    "lng": -9.2067,
+    "category": "heritage",
+    "description": "바스코 다 가마의 묘가 모셔진 대항해시대 마누엘 양식 수도원입니다."
+  },
+  {
+    "id": "pena_palace",
+    "name": "신트라 페나 궁전",
+    "nameEn": "Pena Palace Sintra",
+    "country": "포르투갈",
+    "lat": 38.7876,
+    "lng": -9.3906,
+    "category": "heritage",
+    "description": "알록달록 노랑 붉은 색상으로 칠해진 산 정상의 낭만주의 왕가 궁전입니다."
+  },
+  {
+    "id": "dom_luis_bridge",
+    "name": "포르투 동 루이스 1세 다리",
+    "nameEn": "Dom Luís I Bridge Porto",
+    "country": "포르투갈",
+    "lat": 41.14,
+    "lng": -8.6095,
+    "category": "landmark",
+    "description": "에펠의 제자가 설계한 도루강 위 와인 창고 야경을 조망하는 철교입니다."
+  },
+  {
+    "id": "bigben",
+    "name": "빅벤 & 의회의사당",
+    "nameEn": "Big Ben",
+    "country": "영국",
+    "lat": 51.5007,
+    "lng": -0.1246,
+    "category": "landmark",
+    "description": "템스 강변 런던 웨스트민스터 궁전에 위치한 시계탑 상징입니다."
+  },
+  {
+    "id": "london_eye",
+    "name": "런던 아이",
+    "nameEn": "London Eye",
+    "country": "영국",
+    "lat": 51.5033,
+    "lng": -0.1195,
+    "category": "landmark",
+    "description": "템스 강변에서 런던 전경을 한눈에 볼 수 있는 135m 대형 관람차입니다."
+  },
+  {
+    "id": "tower_bridge",
+    "name": "런던 타워 브리지",
+    "nameEn": "Tower Bridge",
+    "country": "영국",
+    "lat": 51.5055,
+    "lng": -0.0754,
+    "category": "landmark",
+    "description": "빅토리아 고딕 양식 투 타워가 연결된 도개교 현수교 상징입니다."
+  },
+  {
+    "id": "buckingham_palace",
+    "name": "버킹엄 궁전",
+    "nameEn": "Buckingham Palace",
+    "country": "영국",
+    "lat": 51.5014,
+    "lng": -0.1419,
+    "category": "heritage",
+    "description": "영국 국왕의 정식 국왕 집무실이자 근위병 교대식이 열리는 궁전입니다."
+  },
+  {
+    "id": "british_museum",
+    "name": "대영박물관",
+    "nameEn": "British Museum",
+    "country": "영국",
+    "lat": 51.5194,
+    "lng": -0.127,
+    "category": "heritage",
+    "description": "로제타석과 파르테논 신전 조각 등 인류 역사 보물들을 집대성한 박물관입니다."
+  },
+  {
+    "id": "stonehenge",
+    "name": "스톤헨지",
+    "nameEn": "Stonehenge",
+    "country": "영국",
+    "lat": 51.1789,
+    "lng": -1.8262,
+    "category": "wonder",
+    "description": "기원전 3000년경 거대한 거석들이 원형으로 나열된 신비로운 선사 시대 유적입니다."
+  },
+  {
+    "id": "edinburgh_castle",
+    "name": "에든버러 성",
+    "nameEn": "Edinburgh Castle",
+    "country": "영국",
+    "lat": 55.9486,
+    "lng": -3.1999,
+    "category": "heritage",
+    "description": "사멸한 화산 바위 바위산 위에 우뚝 선 스코틀랜드 왕가 요새 성채입니다."
+  },
+  {
+    "id": "giant_causeway",
+    "name": "북아일랜드 자이언트 코즈웨이",
+    "nameEn": "Giants Causeway",
+    "country": "영국",
+    "lat": 55.2408,
+    "lng": -6.5116,
+    "category": "nature",
+    "description": "4만 여 개의 주상절리 육각형 현무암 기둥들이 바다로 이어지는 기경입니다."
+  },
+  {
+    "id": "cliffs_of_moher",
+    "name": "모허 절벽 (아일랜드)",
+    "nameEn": "Cliffs of Moher",
+    "country": "아일랜드",
+    "lat": 52.9719,
+    "lng": -9.4265,
+    "category": "nature",
+    "description": "대서양 파도 위로 214m 높이 수직으로 솟아오른 장엄한 해안 절벽입니다."
+  },
+  {
+    "id": "brandenburg",
+    "name": "브란덴부르크 문",
+    "nameEn": "Brandenburg Gate",
+    "country": "독일",
+    "lat": 52.5163,
+    "lng": 13.3777,
+    "category": "landmark",
+    "description": "독일 재통합의 상징이자 베를린의 대표 신고전주의 평화 승리 문입니다."
+  },
+  {
+    "id": "neuschwanstein",
+    "name": "노이슈반슈타인 성",
+    "nameEn": "Neuschwanstein Castle",
+    "country": "독일",
+    "lat": 47.5576,
+    "lng": 10.7498,
+    "category": "heritage",
+    "description": "디즈니 신데렐라 성의 모티브가 된 알프스 산자락의 동화 같은 성입니다."
+  },
+  {
+    "id": "cologne_cathedral",
+    "name": "쾰른 대성당",
+    "nameEn": "Cologne Cathedral",
+    "country": "독일",
+    "lat": 50.9413,
+    "lng": 6.9583,
+    "category": "heritage",
+    "description": "라인강변에 수직으로 솟아오른 157m 높이의 수직 고딕 건축 상징입니다."
+  },
+  {
+    "id": "reichstag",
+    "name": "베를린 국회의사당 (유리돔)",
+    "nameEn": "Reichstag Building",
+    "country": "독일",
+    "lat": 52.5186,
+    "lng": 13.3761,
+    "category": "landmark",
+    "description": "노만 포스터가 설계한 베를린 시내가 내려다보이는 투명 유리 돔 건물입니다."
+  },
+  {
+    "id": "matterhorn",
+    "name": "마터호른 봉우리",
+    "nameEn": "Matterhorn",
+    "country": "스위스/이탈리아",
+    "lat": 45.9763,
+    "lng": 7.6586,
+    "category": "nature",
+    "description": "해발 4,478m의 피라미드 모양 알프스 최고 미봉입니다."
+  },
+  {
+    "id": "jungfrau",
+    "name": "융프라우요흐 (유럽의 정상)",
+    "nameEn": "Jungfraujoch",
+    "country": "스위스",
+    "lat": 46.5475,
+    "lng": 7.9819,
+    "category": "nature",
+    "description": "해발 3,454m 산악 열차로 연결된 알프스 만년설과 알레치 빙하의 요람입니다."
+  },
+  {
+    "id": "chillon_castle",
+    "name": "스위스 시용 성",
+    "nameEn": "Chillon Castle",
+    "country": "스위스",
+    "lat": 46.4142,
+    "lng": 6.9275,
+    "category": "heritage",
+    "description": "레만 호숫가 암반 위에 떠 있는 듯한 중세 호상 요새 성채입니다."
+  },
+  {
+    "id": "hallstatt",
+    "name": "할슈타트 호수 마을",
+    "nameEn": "Hallstatt",
+    "country": "오스트리아",
+    "lat": 47.5622,
+    "lng": 13.6493,
+    "category": "nature",
+    "description": "알프스 호수와 목조 주택이 빚어낸 한 폭의 그림 같은 유네스코 동화 마을입니다."
+  },
+  {
+    "id": "schonbrunn",
+    "name": "비엔나 쇤브룬 궁전",
+    "nameEn": "Schönbrunn Palace",
+    "country": "오스트리아",
+    "lat": 48.1845,
+    "lng": 16.3122,
+    "category": "heritage",
+    "description": "합스부르크 왕가의 로코코 양식 거대 여름 별장 궁전과 정원입니다."
+  },
+  {
+    "id": "st_stephen_vienna",
+    "name": "비엔나 성 슈테판 대성당",
+    "nameEn": "St. Stephens Cathedral Vienna",
+    "country": "오스트리아",
+    "lat": 48.2085,
+    "lng": 16.3731,
+    "category": "heritage",
+    "description": "알록달록 모자이크 지붕 타일과 고딕 첨탑이 수놓아진 비엔나 상징 성당입니다."
+  },
+  {
+    "id": "kinderdijk",
+    "name": "네덜란드 킨더다이크 풍차 마을",
+    "nameEn": "Kinderdijk Windmills",
+    "country": "네덜란드",
+    "lat": 51.8906,
+    "lng": 4.6372,
+    "category": "heritage",
+    "description": "18세기 간척지 배수를 위해 세워진 19개 역사적 풍차가 모여있는 유네스코 마을입니다."
+  },
+  {
+    "id": "rijksmuseum",
+    "name": "암스테르담 국립미술관 & 운하",
+    "nameEn": "Rijksmuseum Amsterdam",
+    "country": "네덜란드",
+    "lat": 52.36,
+    "lng": 4.8852,
+    "category": "heritage",
+    "description": "렘브란트의 야경을 소장한 미술관과 부채꼴 운하망 도시입니다."
+  },
+  {
+    "id": "grand_place_brussels",
+    "name": "브뤼셀 그랑플라스 광장",
+    "nameEn": "Grand Place Brussels",
+    "country": "벨기에",
+    "lat": 50.8467,
+    "lng": 4.3525,
+    "category": "heritage",
+    "description": "빅토르 위고가 세계에서 가장 아름다운 광장이라 극찬한 길드하우스 광장입니다."
+  },
+  {
+    "id": "parthenon",
+    "name": "아테네 아크로폴리스 (파르테논)",
+    "nameEn": "Parthenon",
+    "country": "그리스",
+    "lat": 37.9715,
+    "lng": 23.7267,
+    "category": "heritage",
+    "description": "고대 그리스 민주주의와 서구 문명의 요람 아테나 신전 유적입니다."
+  },
+  {
+    "id": "santorini",
+    "name": "산토리니 이아 마을",
+    "nameEn": "Santorini Oia",
+    "country": "그리스",
+    "lat": 36.4618,
+    "lng": 25.3753,
+    "category": "landmark",
+    "description": "파란 지붕과 흰 벽이 화산 절벽과 지중해 노을을 만나는 아름다운 섬입니다."
+  },
+  {
+    "id": "meteora",
+    "name": "메테오라 공중 수도원",
+    "nameEn": "Meteora Monasteries",
+    "country": "그리스",
+    "lat": 39.7217,
+    "lng": 21.6306,
+    "category": "heritage",
+    "description": "하늘 높이 수직으로 솟은 사암 바위 기둥 정상에 구축된 공중 수도원입니다."
+  },
+  {
+    "id": "charles_bridge",
+    "name": "프라하 카를교 & 프라하 성",
+    "nameEn": "Charles Bridge Prague",
+    "country": "체코",
+    "lat": 50.0865,
+    "lng": 14.4114,
+    "category": "heritage",
+    "description": "블타바 강을 가로지르며 30개 성인 조각상이 서 있는 고딕 다리입니다."
+  },
+  {
+    "id": "astronomical_clock_prague",
+    "name": "프라하 천문시계탑",
+    "nameEn": "Prague Astronomical Clock",
+    "country": "체코",
+    "lat": 50.087,
+    "lng": 14.4207,
+    "category": "heritage",
+    "description": "1410년 제작되어 12사도가 움직이는 세계에서 가장 오래된 작동 시계입니다."
+  },
+  {
+    "id": "parliament_budapest",
+    "name": "부다페스트 국회의사당",
+    "nameEn": "Hungarian Parliament",
+    "country": "헝가리",
+    "lat": 47.5071,
+    "lng": 19.0456,
+    "category": "landmark",
+    "description": "다뉴브 강변에 수려한 금빛 야경을 자랑하는 거대 네오고딕 건축물입니다."
+  },
+  {
+    "id": "fisherman_bastion",
+    "name": "부다페스트 어부의 요새",
+    "nameEn": "Fishermans Bastion",
+    "country": "헝가리",
+    "lat": 47.5022,
+    "lng": 19.0347,
+    "category": "landmark",
+    "description": "동화 속 백색 성채 모양으로 다뉴브 강과 국회의사당 전경이 조망되는 곳입니다."
+  },
+  {
+    "id": "dubrovnik_walls",
+    "name": "크로아티아 두브로브니크 성벽",
+    "nameEn": "Dubrovnik Walls",
+    "country": "크로아티아",
+    "lat": 42.6417,
+    "lng": 18.107,
+    "category": "heritage",
+    "description": "아드리아 해의 진주라 불리는 붉은 지붕 해안 올드타운 성벽 요새입니다."
+  },
+  {
+    "id": "plitvice_lakes",
+    "name": "플리트비체 국립공원",
+    "nameEn": "Plitvice Lakes",
+    "country": "크로아티아",
+    "lat": 44.8654,
+    "lng": 15.6037,
+    "category": "nature",
+    "description": "16개 청옥빛 호수가 수십 개 폭포로 연결된 요정의 울창한 국립공원입니다."
+  },
+  {
+    "id": "geysir",
+    "name": "아이슬란드 간헐천 (게이시르 & 스트로쿠르)",
+    "nameEn": "Geysir Iceland",
+    "country": "아이슬란드",
+    "lat": 64.3104,
+    "lng": -20.3024,
+    "category": "nature",
+    "description": "수십 미터 하늘로 뜨거운 온천 물기둥을 분출하는 온천 자연 경관입니다."
+  },
+  {
+    "id": "blue_lagoon_iceland",
+    "name": "아이슬란드 블루 라군",
+    "nameEn": "Blue Lagoon",
+    "country": "아이슬란드",
+    "lat": 63.8804,
+    "lng": -22.4495,
+    "category": "nature",
+    "description": "검은 용암 지대 한가운데 형성된 실리카 풍부 밀키 블루 해수 온천입니다."
+  },
+  {
+    "id": "geirangerfjord",
+    "name": "노르웨이 가이랑에르 피오르",
+    "nameEn": "Geirangerfjord",
+    "country": "노르웨이",
+    "lat": 62.1015,
+    "lng": 7.094,
+    "category": "nature",
+    "description": "웅장한 절벽 폭포와 짙푸른 해수가 파고든 빙하 유네스코 피오르 만입니다."
+  },
+  {
+    "id": "trolltunga",
+    "name": "노르웨이 트롤투ン가 (트롤의 혀)",
+    "nameEn": "Trolltunga",
+    "country": "노르웨이",
+    "lat": 60.1242,
+    "lng": 6.74,
+    "category": "nature",
+    "description": "700m 공중에 바위가 혀처럼 수평으로 튀어나온 세계적 트레킹 명소입니다."
+  },
+  {
+    "id": "nyhavn_copenhagen",
+    "name": "코펜하겐 뉘하운 운하",
+    "nameEn": "Nyhavn Copenhagen",
+    "country": "덴마크",
+    "lat": 55.6799,
+    "lng": 12.5912,
+    "category": "landmark",
+    "description": "안데르센이 살았던 알록달록한 목조 건물과 항구 배들이 떠 있는 운하입니다."
+  },
+  {
+    "id": "statueofliberty",
+    "name": "자유의 여신상",
+    "nameEn": "Statue of Liberty",
+    "country": "미국",
+    "lat": 40.6892,
+    "lng": -74.0445,
+    "category": "landmark",
+    "description": "뉴욕 리버티 섬에 솟아 있는 자유와 우호의 상징적인 동상입니다."
+  },
+  {
+    "id": "empirestate",
+    "name": "엠파이어 스테이트 빌딩",
+    "nameEn": "Empire State Building",
+    "country": "미국",
+    "lat": 40.7484,
+    "lng": -73.9857,
+    "category": "landmark",
+    "description": "뉴욕 맨해튼의 높이 381m 아르데코 마천루 상징 타워입니다."
+  },
+  {
+    "id": "times_square",
+    "name": "뉴욕 타임스 스퀘어",
+    "nameEn": "Times Square",
+    "country": "미국",
+    "lat": 40.758,
+    "lng": -73.9855,
+    "category": "landmark",
+    "description": "화려한 전광판과 브로드웨이 뮤지컬이 일상을 밝히는 세계의 교차로입니다."
+  },
+  {
+    "id": "central_park",
+    "name": "뉴욕 센트럴 파크",
+    "nameEn": "Central Park NYC",
+    "country": "미국",
+    "lat": 40.7829,
+    "lng": -73.9654,
+    "category": "nature",
+    "description": "맨해튼 마천루 한가운데 펼쳐진 길이 4km의 거대 도시 공원 오아시스입니다."
+  },
+  {
+    "id": "brooklyn_bridge",
+    "name": "뉴욕 브루클린 브리지",
+    "nameEn": "Brooklyn Bridge",
+    "country": "미국",
+    "lat": 40.7061,
+    "lng": -73.9969,
+    "category": "landmark",
+    "description": "1883년 개통된 이스트 강을 가로지르는 최초의 고딕 고가 현수교입니다."
+  },
+  {
+    "id": "white_house",
+    "name": "워싱턴 백악관",
+    "nameEn": "White House",
+    "country": "미국",
+    "lat": 38.8977,
+    "lng": -77.0365,
+    "category": "heritage",
+    "description": "미국 대통령의 정식 집무실이자 신고전주의 양식의 관저 건물입니다."
+  },
+  {
+    "id": "us_capitol",
+    "name": "워싱턴 국회의사당",
+    "nameEn": "US Capitol",
+    "country": "미국",
+    "lat": 38.8899,
+    "lng": -77.0091,
+    "category": "heritage",
+    "description": "워싱턴 돔 상징 건물로 민주주의 의정활동의 중심 의사당입니다."
+  },
+  {
+    "id": "grandcanyon",
+    "name": "그랜드 캐니언 국립공원",
+    "nameEn": "Grand Canyon",
+    "country": "미국",
+    "lat": 36.1069,
+    "lng": -112.1129,
+    "category": "nature",
+    "description": "콜로라도강이 수백만 년간 깎아 만든 웅장한 대자연 협곡입니다."
+  },
+  {
+    "id": "goldengate",
+    "name": "금문교 (골든 게이트 브리지)",
+    "nameEn": "Golden Gate Bridge",
+    "country": "미국",
+    "lat": 37.8199,
+    "lng": -122.4783,
+    "category": "landmark",
+    "description": "샌프란시스코 만 해협을 연결하는 주황빛 현수교 걸작입니다."
+  },
+  {
+    "id": "alcatraz",
+    "name": "샌프란시스코 알카트라즈 섬",
+    "nameEn": "Alcatraz Island",
+    "country": "미국",
+    "lat": 37.8267,
+    "lng": -122.423,
+    "category": "heritage",
+    "description": "샌프란시스코 바다 한가운데 위치했던 세계적으로 유명한 연방 교도소입니다."
+  },
+  {
+    "id": "niagara",
+    "name": "나이아가라 폭포",
+    "nameEn": "Niagara Falls",
+    "country": "미국/캐나다",
+    "lat": 43.0896,
+    "lng": -79.0849,
+    "category": "nature",
+    "description": "이리호와 온타리오호를 연결하는 세계적 규모의 대형 폭포입니다."
+  },
+  {
+    "id": "yosemite",
+    "name": "요세미티 국립공원 (엘카피탄)",
+    "nameEn": "Yosemite National Park",
+    "country": "미국",
+    "lat": 37.7456,
+    "lng": -119.5936,
+    "category": "nature",
+    "description": "거대한 화강암 절벽, 하프돔, 세쿼이아 숲이 펼쳐진 대자연 유산입니다."
+  },
+  {
+    "id": "yellowstone",
+    "name": "옐로스톤 간헐천 (올드 페이스풀)",
+    "nameEn": "Yellowstone National Park",
+    "country": "미국",
+    "lat": 44.428,
+    "lng": -110.5885,
+    "category": "nature",
+    "description": "화려한 온천과 규칙적으로 분출하는 거대 온천 기형들이 가득한 첫 국립공원입니다."
+  },
+  {
+    "id": "antelope_canyon",
+    "name": "페이지 엔텔롭 캐니언",
+    "nameEn": "Antelope Canyon",
+    "country": "미국",
+    "lat": 36.8619,
+    "lng": -111.3743,
+    "category": "nature",
+    "description": "빛 내림이 감도는 빛의 유선형 사암 슬롯 협곡 기경입니다."
+  },
+  {
+    "id": "horseshoe_bend",
+    "name": "페이지 홀슈 베인 (말발굽 협곡)",
+    "nameEn": "Horseshoe Bend",
+    "country": "미국",
+    "lat": 36.8794,
+    "lng": -111.5103,
+    "category": "nature",
+    "description": "콜로라도 강이 270도로 굽이쳐 말발굽 모양을 형성한 절벽 전망대입니다."
+  },
+  {
+    "id": "rushmore",
+    "name": "러시모어 산 대통령 조각상",
+    "nameEn": "Mount Rushmore",
+    "country": "미국",
+    "lat": 43.8791,
+    "lng": -103.4591,
+    "category": "heritage",
+    "description": "미국 거대 화강암 절벽에 조각된 4명 대통령의 18m 얼굴상입니다."
+  },
+  {
+    "id": "monument_valley",
+    "name": "모뉴먼트 밸리",
+    "nameEn": "Monument Valley",
+    "country": "미국",
+    "lat": 36.998,
+    "lng": -110.0985,
+    "category": "nature",
+    "description": "서부 영화 배경으로 유명한 나바호 인디언 성지의 붉은 사암 메사 기둥들입니다."
+  },
+  {
+    "id": "hollywood_sign",
+    "name": "로스앤젤레스 할리우드 사인을",
+    "nameEn": "Hollywood Sign",
+    "country": "미국",
+    "lat": 34.1341,
+    "lng": -118.3215,
+    "category": "landmark",
+    "description": "LA 산타모니카 산맥에 솟은 영화 산업의 아이콘 라벨 문자입니다."
+  },
+  {
+    "id": "space_needle_seattle",
+    "name": "시애틀 스페이스 니들",
+    "nameEn": "Space Needle Seattle",
+    "country": "미국",
+    "lat": 47.6205,
+    "lng": -122.3493,
+    "category": "landmark",
+    "description": "시애틀 스카이라인과 레이니어 산이 한눈에 보이는 184m 타워입니다."
+  },
+  {
+    "id": "cloud_gate_chicago",
+    "name": "시카고 클라우드 게이트 (더 콩)",
+    "nameEn": "Cloud Gate Chicago",
+    "country": "미국",
+    "lat": 41.8827,
+    "lng": -87.6233,
+    "category": "landmark",
+    "description": "밀레니엄 파크에 위치한 매끈한 스테인리스 스틸 은빛 조형물입니다."
+  },
+  {
+    "id": "cn_tower",
+    "name": "토론토 CN 타워",
+    "nameEn": "CN Tower",
+    "country": "캐나다",
+    "lat": 43.6426,
+    "lng": -79.3871,
+    "category": "landmark",
+    "description": "높이 553.3m로 토론토 스카이라인을 지배하는 대표 타워입니다."
+  },
+  {
+    "id": "banff",
+    "name": "캐나다 밴프 국립공원 (레이크 루이스)",
+    "nameEn": "Banff Lake Louise",
+    "country": "캐나다",
+    "lat": 51.4254,
+    "lng": -116.1773,
+    "category": "nature",
+    "description": "로키산맥 만년설 배경에 청옥빛 옥색 호수가 빛나는 천혜의 자원입니다."
+  },
+  {
+    "id": "moraine_lake",
+    "name": "캐나다 모레인 호수",
+    "nameEn": "Moraine Lake Banff",
+    "country": "캐나다",
+    "lat": 51.3217,
+    "lng": -116.186,
+    "category": "nature",
+    "description": "10개 뾰족한 픽스 봉우리가 감싸 안은 신비로운 옥빛 로키 호수입니다."
+  },
+  {
+    "id": "chateau_frontenac",
+    "name": "퀘벡 샤토 프롱트낙 호텔",
+    "nameEn": "Château Frontenac",
+    "country": "캐나다",
+    "lat": 46.812,
+    "lng": -71.205,
+    "category": "landmark",
+    "description": "올드 퀘벡 언덕 성벽에 자리 잡은 고풍스러운 청동 지붕 성곽 호텔입니다."
+  },
+  {
+    "id": "chichenitza",
+    "name": "치첸 이차 마야 쿠쿨칸 피라미드",
+    "nameEn": "Chichen Itza",
+    "country": "멕시코",
+    "lat": 20.6843,
+    "lng": -88.5678,
+    "category": "wonder",
+    "description": "마야 문명의 천문학적 지혜가 담긴 엘 카스티요 거대 피라미드입니다."
+  },
+  {
+    "id": "teotihuacan",
+    "name": "테오티우아칸 태양의 피라미드",
+    "nameEn": "Teotihuacan",
+    "country": "멕시코",
+    "lat": 19.6925,
+    "lng": -98.8438,
+    "category": "wonder",
+    "description": "고대 메조아메리카 문명의 거대한 태양과 달의 석조 피라미드 단지입니다."
+  },
+  {
+    "id": "tulum_ruins",
+    "name": "툴룸 마야 해안 유적",
+    "nameEn": "Tulum Maya Ruins",
+    "country": "멕시코",
+    "lat": 20.2147,
+    "lng": -87.4288,
+    "category": "heritage",
+    "description": "카리브해 옥빛 바다가 내려다보이는 절벽 위 고대 마야 요새 도시입니다."
+  },
+  {
+    "id": "machupicchu",
+    "name": "마추픽추 고대 도시",
+    "nameEn": "Machu Picchu",
+    "country": "페루",
+    "lat": -13.1631,
+    "lng": -72.545,
+    "category": "wonder",
+    "description": "해발 2,430m 앤디스 산맥 구름 위에 세워진 잉카 제국의 공중 도시입니다."
+  },
+  {
+    "id": "cusco_sacred_valley",
+    "name": "쿠스코 잉카 성스러운 계곡",
+    "nameEn": "Cusco Sacred Valley",
+    "country": "페루",
+    "lat": -13.532,
+    "lng": -71.9675,
+    "category": "heritage",
+    "description": "잉카 제국의 고대 수도이자 돌성벽 건축 기술이 돋보이는 도시입니다."
+  },
+  {
+    "id": "nazca_lines",
+    "name": "나스카 지상화",
+    "nameEn": "Nazca Lines",
+    "country": "페루",
+    "lat": -14.739,
+    "lng": -75.13,
+    "category": "wonder",
+    "description": "사막 지표면에 묘사된 거대한 새, 거미, 인물 등 신비로운 고대 지상화입니다."
+  },
+  {
+    "id": "christ_redeemer",
+    "name": "구원자 예수상 (코르코바두)",
+    "nameEn": "Christ the Redeemer",
+    "country": "브라질",
+    "lat": -22.9519,
+    "lng": -43.2105,
+    "category": "wonder",
+    "description": "리우데자네이루 코르코바두 산 정상에 서 있는 38m 거대 예수 동상입니다."
+  },
+  {
+    "id": "sugarloaf_mountain",
+    "name": "리우데자네이루 빵산 (팡데아수카르)",
+    "nameEn": "Sugarloaf Mountain Rio",
+    "country": "브라질",
+    "lat": -22.9492,
+    "lng": -43.1545,
+    "category": "nature",
+    "description": "케이블카로 연결되어 리우 해안 전경이 조망되는 민둥 바위 산입니다."
+  },
+  {
+    "id": "iguazu",
+    "name": "이구아수 폭포 (악마의 목구멍)",
+    "nameEn": "Iguazu Falls",
+    "country": "브라질/아르헨티나",
+    "lat": -25.6953,
+    "lng": -54.4367,
+    "category": "nature",
+    "description": "275개의 폭포가 이어지는 세계 최대 규모의 거대 폭포군입니다."
+  },
+  {
+    "id": "galapagos",
+    "name": "갈라파고스 제도",
+    "nameEn": "Galápagos Islands",
+    "country": "에콰도르",
+    "lat": -0.9538,
+    "lng": -90.9656,
+    "category": "nature",
+    "description": "진화론의 영감을 제공한 독특한 고유 생물 종들의 진화 요람 섬들입니다."
+  },
+  {
+    "id": "uyuni",
+    "name": "우유니 소금 사막",
+    "nameEn": "Salar de Uyuni",
+    "country": "볼리비아",
+    "lat": -20.1338,
+    "lng": -67.4891,
+    "category": "nature",
+    "description": "우기에 거대한 세상에서 가장 큰 거울이 되는 우윳빛 소금 사막입니다."
+  },
+  {
+    "id": "torres_del_paine",
+    "name": "토레스 델 파이네",
+    "nameEn": "Torres del Paine",
+    "country": "칠레",
+    "lat": -51.2532,
+    "lng": -72.956,
+    "category": "nature",
+    "description": "파타고니아에 수직으로 치솟은 3개의 화강암 탑 봉우리입니다."
+  },
+  {
+    "id": "easter_island",
+    "name": "이스터섬 모아이 석상",
+    "nameEn": "Moai Statues Easter Island",
+    "country": "칠레",
+    "lat": -27.1212,
+    "lng": -109.3664,
+    "category": "wonder",
+    "description": "태평양 한가운데 남겨진 거대한 석조 인면 모아이 석상군입니다."
+  },
+  {
+    "id": "perito_moreno",
+    "name": "페리토 모레노 빙하",
+    "nameEn": "Perito Moreno Glacier",
+    "country": "아르헨티나",
+    "lat": -50.4967,
+    "lng": -73.1378,
+    "category": "nature",
+    "description": "거대한 푸른 빙하 붕괴 장관이 눈앞에서 일어나는 아르헨티나 파타고니아 빙하입니다."
+  },
+  {
+    "id": "pyramids",
+    "name": "기자 대피라미드 & 스핑크스",
+    "nameEn": "Giza Pyramids",
+    "country": "이집트",
+    "lat": 29.9792,
+    "lng": 31.1342,
+    "category": "wonder",
+    "description": "고대 세계 7대 기적 중 유일하게 현존하는 4500년 전 파라오 쿠푸의 거대 묘당입니다."
+  },
+  {
+    "id": "luxor_temple",
+    "name": "룩소르 카르나크 신전",
+    "nameEn": "Karnak Temple",
+    "country": "이집트",
+    "lat": 25.7188,
+    "lng": 32.6573,
+    "category": "heritage",
+    "description": "수십 개의 거대한 석조 기둥 열주가 펼쳐진 고대 이집트 최대 신전 단지입니다."
+  },
+  {
+    "id": "abu_simbel",
+    "name": "아부 심벨 거대 신전",
+    "nameEn": "Abu Simbel",
+    "country": "이집트",
+    "lat": 22.3372,
+    "lng": 31.6258,
+    "category": "heritage",
+    "description": "람세스 2세가 절벽을 깎아 세운 4개의 거대 파라오 석상 신전입니다."
+  },
+  {
+    "id": "kilimanjaro",
+    "name": "킬리만자로산",
+    "nameEn": "Mount Kilimanjaro",
+    "country": "탄자니아",
+    "lat": -3.0674,
+    "lng": 37.3556,
+    "category": "nature",
+    "description": "해발 5,895m 적도 근처 아프리카 대륙의 최고봉 만년설 성층 화산입니다."
+  },
+  {
+    "id": "serengeti",
+    "name": "세렝게티 국립공원",
+    "nameEn": "Serengeti",
+    "country": "탄자니아",
+    "lat": -2.3333,
+    "lng": 34.8333,
+    "category": "nature",
+    "description": "수백만 마리 야생 동물의 사바나 대이동이 펼쳐지는 광활한 대초원입니다."
+  },
+  {
+    "id": "ngorongoro",
+    "name": "응고롱고로 분화구",
+    "nameEn": "Ngorongoro Crater",
+    "country": "탄자니아",
+    "lat": -3.2397,
+    "lng": 35.4875,
+    "category": "nature",
+    "description": "거대한 칼데라 안에 야생 동물이 밀집해 살아가는 노아의 방주 같은 분화구입니다."
+  },
+  {
+    "id": "victoriafalls",
+    "name": "빅토리아 폭포",
+    "nameEn": "Victoria Falls",
+    "country": "잠비아/짐바브웨",
+    "lat": -17.9244,
+    "lng": 25.8572,
+    "category": "nature",
+    "description": "잠베지강의 너비 1.7km 최대 낙차 108m 천둥 치는 연기의 악마 폭포입니다."
+  },
+  {
+    "id": "tablemountain",
+    "name": "테이블 마운틴",
+    "nameEn": "Table Mountain",
+    "country": "남아프리카공화국",
+    "lat": -33.9628,
+    "lng": 18.4098,
+    "category": "nature",
+    "description": "케이프타운 뒤편에 평평한 테이블 모양으로 펼쳐진 신비로운 산입니다."
+  },
+  {
+    "id": "cape_of_good_hope",
+    "name": "희망봉 (Cape of Good Hope)",
+    "nameEn": "Cape of Good Hope",
+    "country": "남아프리카공화국",
+    "lat": -34.3568,
+    "lng": 18.474,
+    "category": "nature",
+    "description": "대서양과 인도양이 만나는 아프리카 대륙 남서쪽 끝 해안 절벽입니다."
+  },
+  {
+    "id": "sahara_desert",
+    "name": "사하라 사막 (에르그 셰비)",
+    "nameEn": "Sahara Erg Chebbi",
+    "country": "모로코",
+    "lat": 31.1408,
+    "lng": -3.9872,
+    "category": "nature",
+    "description": "지구상 최대의 뜨거운 사막과 일몰빛에 오렌지빛으로 빛나는 거대 사구입니다."
+  },
+  {
+    "id": "marrakech_medina",
+    "name": "마라케시 메디나 & 제마 알 프나 광장",
+    "nameEn": "Marrakech Medina",
+    "country": "모로코",
+    "lat": 31.6258,
+    "lng": -7.9891,
+    "category": "heritage",
+    "description": "향신료와 뱀 마술사, 야시장이 펼쳐지는 붉은 진흙의 천년 고도 메디나입니다."
+  },
+  {
+    "id": "sydneyopera",
+    "name": "시드니 오페라 하우스",
+    "nameEn": "Sydney Opera House",
+    "country": "호주",
+    "lat": -33.8568,
+    "lng": 151.2153,
+    "category": "landmark",
+    "description": "조개껍데기 및 돛 모양 지붕 디자인으로 유네스코 유산이 된 시드니 상징입니다."
+  },
+  {
+    "id": "sydneybridge",
+    "name": "시드니 하버 브리지",
+    "nameEn": "Sydney Harbour Bridge",
+    "country": "호주",
+    "lat": -33.8523,
+    "lng": 151.2108,
+    "category": "landmark",
+    "description": "옷걸이 모양 아치 구조물로 시드니 항구를 관통하는 대형 교량입니다."
+  },
+  {
+    "id": "uluru",
+    "name": "울루루 (에어즈 록)",
+    "nameEn": "Uluru",
+    "country": "호주",
+    "lat": -25.3444,
+    "lng": 131.0369,
+    "category": "wonder",
+    "description": "붉은 사막 한가운데 솟아 있는 세계 최대 단일 거대 사암 거암입니다."
+  },
+  {
+    "id": "greatbarrier",
+    "name": "그레이트 배리어 리프",
+    "nameEn": "Great Barrier Reef",
+    "country": "호주",
+    "lat": -18.2871,
+    "lng": 147.6992,
+    "category": "nature",
+    "description": "길이 2,300km 우주에서도 보이는 산호초 생태계의 대자연 산호 산맥입니다."
+  },
+  {
+    "id": "twelve_apostles",
+    "name": "그레이트 오션 로드 12사도 바위",
+    "nameEn": "Twelve Apostles",
+    "country": "호주",
+    "lat": -38.6621,
+    "lng": 143.1051,
+    "category": "nature",
+    "description": "남태평양 파도와 바람에 침식되어 바다 위에 서 있는 거대 석회암 바위 기둥들입니다."
+  },
+  {
+    "id": "blue_mountains_aus",
+    "name": "블루마운틴 (세자매 봉)",
+    "nameEn": "Blue Mountains Three Sisters",
+    "country": "호주",
+    "lat": -33.7322,
+    "lng": 150.312,
+    "category": "nature",
+    "description": "유칼립투스 증기로 푸른 안개가 감도는 산맥과 세자매 암봉입니다."
+  },
+  {
+    "id": "milfordsound",
+    "name": "밀포드 사운드 피오르",
+    "nameEn": "Milford Sound",
+    "country": "뉴질랜드",
+    "lat": -44.6414,
+    "lng": 167.8974,
+    "category": "nature",
+    "description": "빙하 침식으로 형성된 울창한 절벽 폭포와 태고의 피오르 만입니다."
+  },
+  {
+    "id": "hobbiton",
+    "name": "마타마타 호비튼 마을",
+    "nameEn": "Hobbiton Movie Set",
+    "country": "뉴질랜드",
+    "lat": -37.8721,
+    "lng": 175.6829,
+    "category": "landmark",
+    "description": "반지의 제왕 영화 속 동화 같은 땅속 집과 평화로운 초원이 보존된 특수 마을입니다."
+  },
+  {
+    "id": "rotoruageothermal",
+    "name": "로토루아 와이오타푸 지열지대",
+    "nameEn": "Rotorua Wai-O-Tapu",
+    "country": "뉴질랜드",
+    "lat": -38.3584,
+    "lng": 176.3683,
+    "category": "nature",
+    "description": "악마의 bath 유황 온천과 부글거리는 신비로운 간헐천 지열 지대입니다."
+  },
+  {
+    "id": "mount_cook",
+    "name": "마운트 쿡 (아오라키)",
+    "nameEn": "Aoraki Mount Cook",
+    "country": "뉴질랜드",
+    "lat": -43.595,
+    "lng": 170.1418,
+    "category": "nature",
+    "description": "해발 3,724m 뉴질랜드 최고봉 설산과 타스만 빙하 호수입니다."
+  },
+  {
+    "id": "bora_bora",
+    "name": "보라보라 섬 라군",
+    "nameEn": "Bora Bora Lagoon",
+    "country": "프랑스령 폴리네시아",
+    "lat": -16.5004,
+    "lng": -151.7415,
+    "category": "nature",
+    "description": "남태평양 수중 방갈로와 투명한 오투마누 산 옥빛 수상 천국입니다."
+  },
+  {
+    "id": "suwon_kbs",
+    "name": "수원 화성행궁",
+    "nameEn": "Hwaseong Haenggung",
+    "country": "대한민국",
+    "lat": 37.2828,
+    "lng": 127.0139,
+    "category": "heritage",
+    "description": "조선 정조 대왕이 화성 순행 시 머물던 임시 궁궐이자 최대의 행궁입니다."
+  },
+  {
+    "id": "gangneung_gyeongpo",
+    "name": "강릉 경포대 & 경포호",
+    "nameEn": "Gyeongpodae Gangneung",
+    "country": "대한민국",
+    "lat": 37.7951,
+    "lng": 128.8965,
+    "category": "nature",
+    "description": "거울처럼 투명한 호수와 관동팔경 으뜸의 누각 전망 명소입니다."
+  },
+  {
+    "id": "sokcho_yeonggeumjeong",
+    "name": "속초 영금정 & 속초해수욕장",
+    "nameEn": "Yeonggeumjeong Sokcho",
+    "country": "대한민국",
+    "lat": 38.2118,
+    "lng": 128.6012,
+    "category": "nature",
+    "description": "파도 소리가 가야금 소리처럼 들리는 신비로운 동해 바위 해안 누각입니다."
+  },
+  {
+    "id": "samcheok_hwanseongul",
+    "name": "삼척 환선굴",
+    "nameEn": "Hwanseongul Cave",
+    "country": "대한민국",
+    "lat": 37.3276,
+    "lng": 129.0202,
+    "category": "nature",
+    "description": "동양 최대 규모의 석회암 동굴이자 신비로운 종유석과 웅장한 폭포입니다."
+  },
+  {
+    "id": "damyang_metasequoia",
+    "name": "담양 메타세쿼이아 가로수길",
+    "nameEn": "Damyang Metasequoia Road",
+    "country": "대한민국",
+    "lat": 35.3256,
+    "lng": 127.0012,
+    "category": "nature",
+    "description": "녹음이 우거진 거대한 메타세쿼이아 나무들이 이어진 낭만 산책길입니다."
+  },
+  {
+    "id": "damyang_joknokwon",
+    "name": "담양 죽녹원",
+    "nameEn": "Juknokwon Bamboo Garden",
+    "country": "대한민국",
+    "lat": 35.3262,
+    "lng": 126.9845,
+    "category": "nature",
+    "description": "8가지 주제의 대나무 숲길이 우거진 쉼과 청량함의 대나무 정원입니다."
+  },
+  {
+    "id": "yeosu_odongdo",
+    "name": "여수 오동도 & 돌산대교",
+    "nameEn": "Odongdo Island Yeosu",
+    "country": "대한민국",
+    "lat": 34.745,
+    "lng": 127.7667,
+    "category": "nature",
+    "description": "동백나무 숲과 해안 절벽 산책로가 아름다운 남해의 보석 섬입니다."
+  },
+  {
+    "id": "namhae_german_village",
+    "name": "남해 독일마을",
+    "nameEn": "German Village Namhae",
+    "country": "대한민국",
+    "lat": 34.8016,
+    "lng": 128.0416,
+    "category": "landmark",
+    "description": "독일 파독 광부와 간호사들의 정착촌으로 주황 지붕과 남해 바다가 어우러집니다."
+  },
+  {
+    "id": "geojedo_wind_hill",
+    "name": "거제도 바람의 언덕",
+    "nameEn": "Windy Hill Geoje",
+    "country": "대한민국",
+    "lat": 34.761,
+    "lng": 128.6288,
+    "category": "nature",
+    "description": "풍차와 탁 트인 남해 푸른 바다가 한눈에 들어오는 언덕입니다."
+  },
+  {
+    "id": "tongyeong_cablecar",
+    "name": "통영 한려수도 조망케이블카",
+    "nameEn": "Hallyeosudo Cable Car",
+    "country": "대한민국",
+    "lat": 34.8258,
+    "lng": 128.4116,
+    "category": "landmark",
+    "description": "미륵산 정상에서 한려해상 국립공원의 다도해 풍경을 감상하는 케이블카입니다."
+  },
+  {
+    "id": "pohang_space_walk",
+    "name": "포항 스페이스워크 (환호공원)",
+    "nameEn": "Space Walk Pohang",
+    "country": "대한민국",
+    "lat": 36.062,
+    "lng": 129.382,
+    "category": "landmark",
+    "description": "구름 위를 걷는 듯한 체험을 선사하는 333m 곡선 체험형 롤러코스터 조형물입니다."
+  },
+  {
+    "id": "pohang_homigot",
+    "name": "포항 호미곶 상생의 손",
+    "nameEn": "Homigot Sunrise Square",
+    "country": "대한민국",
+    "lat": 36.0772,
+    "lng": 129.5694,
+    "category": "landmark",
+    "description": "한반도 동쪽 끝 일출 명소이자 바다 위로 솟아오른 놋쇠 손 조형물입니다."
+  },
+  {
+    "id": "danyang_mancheonha",
+    "name": "단양 만천하스카이워크",
+    "nameEn": "Mancheonha Skywalk",
+    "country": "대한민국",
+    "lat": 36.973,
+    "lng": 128.345,
+    "category": "landmark",
+    "description": "남한강 절벽 위 80m 높이에 고공 투명 유리 전망대가 우뚝 솟은 액티비티 명소입니다."
+  },
+  {
+    "id": "nara_todaiji",
+    "name": "나라 도다이지 (동대사)",
+    "nameEn": "Todaiji Temple Nara",
+    "country": "일본",
+    "lat": 34.689,
+    "lng": 135.8398,
+    "category": "heritage",
+    "description": "세계 최대의 목조 건축물 다이부츠전과 15m 거대 청동 대불이 있는 사찰입니다."
+  },
+  {
+    "id": "nara_park",
+    "name": "나라 사슴 공원",
+    "nameEn": "Nara Deer Park",
+    "country": "일본",
+    "lat": 34.6851,
+    "lng": 135.843,
+    "category": "landmark",
+    "description": "수백 마리의 야생 사슴들이 사람들과 어우러져 자유롭게 거니는 공원입니다."
+  },
+  {
+    "id": "nikko_toshogu",
+    "name": "닛코 도쇼구 신사",
+    "nameEn": "Nikko Toshogu Shrine",
+    "country": "일본",
+    "lat": 36.7581,
+    "lng": 139.5989,
+    "category": "heritage",
+    "description": "도쿠가와 이에야스를 모신 오색 조각과 금박이 화려한 유네스코 세계유산입니다."
+  },
+  {
+    "id": "kamakura_daibutsu",
+    "name": "가마쿠라 고토쿠인 대불",
+    "nameEn": "Kamakura Great Buddha",
+    "country": "일본",
+    "lat": 35.3167,
+    "lng": 139.5361,
+    "category": "heritage",
+    "description": "1252년 주조되어 야외에 웅장하게 앉아있는 높이 11.3m 야외 청동 대불입니다."
+  },
+  {
+    "id": "nagoya_castle",
+    "name": "나고야성 (금샤치)",
+    "nameEn": "Nagoya Castle",
+    "country": "일본",
+    "lat": 35.1847,
+    "lng": 136.8997,
+    "category": "heritage",
+    "description": "지붕에 지름 2m 금빛 암수 샤치호코가 반짝이는 도쿠가와 가문의 성입니다."
+  },
+  {
+    "id": "noboribetsu_jigokudani",
+    "name": "홋카이도 노보리베츠 지옥계곡",
+    "nameEn": "Noboribetsu Jigokudani",
+    "country": "일본",
+    "lat": 42.4975,
+    "lng": 141.1444,
+    "category": "nature",
+    "description": "유황 연기와 뜨거운 온천수가 계속해서 분출되는 유황 온천 지각계곡입니다."
+  },
+  {
+    "id": "furano_lavender",
+    "name": "홋카이도 펠름 팜 토미타 (라벤더)",
+    "nameEn": "Farm Tomita Furano",
+    "country": "일본",
+    "lat": 43.4182,
+    "lng": 142.4272,
+    "category": "nature",
+    "description": "여름이면 보랏빛 라벤더와 무지개 꽃밭이 평원에 끝없이 펼쳐지는 꽃 정원입니다."
+  },
+  {
+    "id": "biei_blue_pond",
+    "name": "홋카이도 비에이 청의 호수 (아오이이케)",
+    "nameEn": "Shirogane Blue Pond Biei",
+    "country": "일본",
+    "lat": 43.4934,
+    "lng": 142.6139,
+    "category": "nature",
+    "description": "신비로운 에메랄드 코발트블루 물빛 속으로 자작나무가 잠겨 있는 호수입니다."
+  },
+  {
+    "id": "takayama_old_town",
+    "name": "히다 타카야마 산마치 올드타운",
+    "nameEn": "Takayama Sanmachi Suji",
+    "country": "일본",
+    "lat": 36.142,
+    "lng": 137.258,
+    "category": "heritage",
+    "description": "에도시대의 검은 목조 주택들과 양조장이 고스란히 보존된 소교토 마을입니다."
+  },
+  {
+    "id": "kurobe_dam",
+    "name": "도야마 알펜루트 구로베 다이닝 댐",
+    "nameEn": "Kurobe Dam",
+    "country": "일본",
+    "lat": 36.5664,
+    "lng": 137.6622,
+    "category": "landmark",
+    "description": "일본 다테야마 알프스 고봉 사이에 건설된 높이 186m 거대 아치형 댐입니다."
+  },
+  {
+    "id": "sagrada_vicenza",
+    "name": "베네치아 부라노 섬",
+    "nameEn": "Burano Island Venice",
+    "country": "이탈리아",
+    "lat": 45.4854,
+    "lng": 12.4167,
+    "category": "landmark",
+    "description": "알록달록 파스텔톤 컬러로 칠해진 수로 변 목조 레이스 공예의 예쁜 섬입니다."
+  },
+  {
+    "id": "arena_di_verona",
+    "name": "베로나 아레나 원형경기장",
+    "nameEn": "Verona Arena",
+    "country": "이탈리아",
+    "lat": 45.4389,
+    "lng": 10.9944,
+    "category": "heritage",
+    "description": "로미오와 줄리엣의 도시 베로나 중심에 위치한 2천 년 된 고대 로마 원형 야외 오페라 극장입니다."
+  },
+  {
+    "id": "juliet_house",
+    "name": "베로나 줄리엣의 집 발코니",
+    "nameEn": "Juliets House Verona",
+    "country": "이탈리아",
+    "lat": 45.4419,
+    "lng": 10.9986,
+    "category": "landmark",
+    "description": "셰익스피어 비극 로미오와 줄리엣의 사랑 모티브 발코니와 동상입니다."
+  },
+  {
+    "id": "florence_ponte_vecchio",
+    "name": "피렌체 베키오 다리",
+    "nameEn": "Ponte Vecchio Florence",
+    "country": "이탈리아",
+    "lat": 43.768,
+    "lng": 11.2531,
+    "category": "heritage",
+    "description": "아르노 강 위 보석상이 밀집한 피렌체에서 가장 오래된 보석 아치 다리입니다."
+  },
+  {
+    "id": "palazzo_pitti",
+    "name": "피렌체 피티 궁전 & 보볼리 정원",
+    "nameEn": "Pitti Palace Florence",
+    "country": "이탈리아",
+    "lat": 43.7652,
+    "lng": 11.25,
+    "category": "heritage",
+    "description": "메디치 가문의 장엄한 바로크 회화 미술관과 거대 완만한 가문 정원입니다."
+  },
+  {
+    "id": "alhambra_generalife",
+    "name": "그라나다 헤네랄리페 정원",
+    "nameEn": "Generalife Granada",
+    "country": "스페인",
+    "lat": 37.177,
+    "lng": -3.583,
+    "category": "heritage",
+    "description": "알람브라 궁전 맞은편 분수 수로와 장미 꽃밭이 수려한 이슬람 여름 별장 정원입니다."
+  },
+  {
+    "id": "santiago_de_compostela",
+    "name": "산티아고 데 콤포스텔라 대성당",
+    "nameEn": "Santiago de Compostela Cathedral",
+    "country": "스페인",
+    "lat": 42.8806,
+    "lng": -8.5448,
+    "category": "heritage",
+    "description": "순례자의 길 종착지이자 야고보 사도의 유해가 모셔진 가톨릭 대성당 성지입니다."
+  },
+  {
+    "id": "cuenca_hanging_houses",
+    "name": "쿠엔카 매달린 집 (카사스 콜가다스)",
+    "nameEn": "Hanging Houses Cuenca",
+    "country": "스페인",
+    "lat": 40.0782,
+    "lng": -2.1287,
+    "category": "heritage",
+    "description": "협곡 수직 절벽 아슬아슬하게 매달려 건축된 중세 스페인의 기경 집들입니다."
+  },
+  {
+    "id": "porto_livraria_lello",
+    "name": "포르투 렐루 서점",
+    "nameEn": "Livraria Lello Porto",
+    "country": "포르투갈",
+    "lat": 41.1468,
+    "lng": -8.6148,
+    "category": "landmark",
+    "description": "해리포터 작가에게 영감을 준 붉은 곡선 계단이 화려한 세계에서 가장 아름다운 서점입니다."
+  },
+  {
+    "id": "edinburgh_royal_mile",
+    "name": "에든버러 로열 마일",
+    "nameEn": "Royal Mile Edinburgh",
+    "country": "영국",
+    "lat": 55.95,
+    "lng": -3.188,
+    "category": "heritage",
+    "description": "에든버러 성에서 홀리루드 궁전까지 연결된 중세 돌길 고풍 도로입니다."
+  },
+  {
+    "id": "oxford_university",
+    "name": "옥스퍼드 크라이스트 처치 칼리지",
+    "nameEn": "Christ Church Oxford",
+    "country": "영국",
+    "lat": 51.7502,
+    "lng": -1.2561,
+    "category": "heritage",
+    "description": "해리포터 연회장 배경이자 수백 년 지식인의 요람 대학 건물입니다."
+  },
+  {
+    "id": "cambridge_kings_college",
+    "name": "캠브리지 킹스 칼리지 예배당",
+    "nameEn": "Kings College Chapel Cambridge",
+    "country": "영국",
+    "lat": 52.2047,
+    "lng": 0.1165,
+    "category": "heritage",
+    "description": "수려한 수직 고딕 양식 팬 볼트 천장 조각으로 이름난 유네스코 예배당입니다."
+  },
+  {
+    "id": "salzburg_hohensalzburg",
+    "name": "잘츠부르크 호엔잘츠부르크 성",
+    "nameEn": "Hohensalzburg Fortress",
+    "country": "오스트리아",
+    "lat": 47.795,
+    "lng": 13.0475,
+    "category": "heritage",
+    "description": "모차르트의 고향 잘츠부르크 구시가지를 굽어보는 고대 난함 요새입니다."
+  },
+  {
+    "id": "mirabell_palace",
+    "name": "잘츠부르크 미라벨 궁전 & 정원",
+    "nameEn": "Mirabell Palace Salzburg",
+    "country": "오스트리아",
+    "lat": 47.8056,
+    "lng": 13.0417,
+    "category": "heritage",
+    "description": "영화 사운드 오브 뮤직 도레미 송 배경이 된 바로크 궁전 정원입니다."
+  },
+  {
+    "id": "matterhorn_gornergrat",
+    "name": "스위스 체르마트 고르너그라트 전망대",
+    "nameEn": "Gornergrat Zermatt",
+    "country": "스위스",
+    "lat": 45.9831,
+    "lng": 7.7831,
+    "category": "nature",
+    "description": "해발 3,089m에서 마터호른과 알프스 빙하 파노라마를 360도로 조망하는 곳입니다."
+  },
+  {
+    "id": "lucerne_chapel_bridge",
+    "name": "스위스 루체른 카펠교",
+    "nameEn": "Chapel Bridge Lucerne",
+    "country": "스위스",
+    "lat": 47.0517,
+    "lng": 8.3075,
+    "category": "heritage",
+    "description": "1333년 로이스 강 위에 세워진 유럽에서 가장 오래된 지붕 있는 목조 다리입니다."
+  },
+  {
+    "id": "interlaken_harder_kulm",
+    "name": "스위스 인터라켄 하더클룸 전망대",
+    "nameEn": "Harder Kulm Interlaken",
+    "country": "스위스",
+    "lat": 46.6975,
+    "lng": 7.8542,
+    "category": "nature",
+    "description": "융프라우, 묀히, 아이거 삼봉과 툰·브리엔츠 두 호수가 한눈에 보이는 절벽 전망대입니다."
+  },
+  {
+    "id": "cologne_rhine_promenade",
+    "name": "드레스덴 츠빙거 궁전",
+    "nameEn": "Zwinger Palace Dresden",
+    "country": "독일",
+    "lat": 51.0529,
+    "lng": 13.7337,
+    "category": "heritage",
+    "description": "독일 바로크 건축의 최고봉이자 조각상과 분수가 눈부신 엘베강의 궁전입니다."
+  },
+  {
+    "id": "heidelberg_castle",
+    "name": "하이델베르크 성",
+    "nameEn": "Heidelberg Castle",
+    "country": "독일",
+    "lat": 49.4106,
+    "lng": 8.7153,
+    "category": "heritage",
+    "description": "네카어 강이 바라보이는 언덕 위 붉은 사암 낭만주의 성곽 유적입니다."
+  },
+  {
+    "id": "rothenburg_ob_der_tauber",
+    "name": "로텐부르크 플뢴라인 (로만틱 가도)",
+    "nameEn": "Plönlein Rothenburg",
+    "country": "독일",
+    "lat": 49.3746,
+    "lng": 10.1793,
+    "category": "heritage",
+    "description": "동화 속 중세 독일의 노란 목조 주택과 탑문이 완벽하게 보존된 정취 스폿입니다."
+  },
+  {
+    "id": "krakow_main_square",
+    "name": "크라쿠프 중앙시장 광장 & 중앙역사",
+    "nameEn": "Krakow Main Market Square",
+    "country": "폴란드",
+    "lat": 50.0617,
+    "lng": 19.9373,
+    "category": "heritage",
+    "description": "중세 유럽에서 가장 거대한 시장 광장이자 직물회관과 성 마리아 성당입니다."
+  },
+  {
+    "id": "wawel_castle",
+    "name": "크라쿠프 바벨 성",
+    "nameEn": "Wawel Royal Castle",
+    "country": "폴란드",
+    "lat": 50.0541,
+    "lng": 19.9354,
+    "category": "heritage",
+    "description": "비스와 강변 바위 언덕 위에 구축된 폴란드 국왕들의 고대 바벨 궁전입니다."
+  },
+  {
+    "id": "bran_castle",
+    "name": "루마니아 브란 성 (드라큘라 성)",
+    "nameEn": "Bran Castle",
+    "country": "루마니아",
+    "lat": 45.5149,
+    "lng": 25.3672,
+    "category": "heritage",
+    "description": "트랜실바니아 절벽 위 드라큘라 전설의 모티브가 된 중세 성채입니다."
+  },
+  {
+    "id": "peles_castle",
+    "name": "루마니아 펠레슈 성",
+    "nameEn": "Peles Castle",
+    "country": "루마니아",
+    "lat": 45.3599,
+    "lng": 25.5427,
+    "category": "heritage",
+    "description": "카르파티아 산맥 숲속 독일 네오 르네상스 화려함의 극치를 보여주는 국왕 별장 궁전입니다."
+  },
+  {
+    "id": "mostar_bridge",
+    "name": "보스니아 모스타르 다리 (스타리 모스트)",
+    "nameEn": "Stari Most Mostar",
+    "country": "보스니아 헤르체고비나",
+    "lat": 43.3372,
+    "lng": 17.815,
+    "category": "heritage",
+    "description": "네레트바 강 위를 아치로 가로지르는 16세기 오스만 건축의 화합 석조 다리입니다."
+  },
+  {
+    "id": "death_valley",
+    "name": "데스밸리 국립공원 (배드워터)",
+    "nameEn": "Death Valley National Park",
+    "country": "미국",
+    "lat": 36.2423,
+    "lng": -116.8258,
+    "category": "nature",
+    "description": "해수면 아래 86m에 위치한 극도의 염호와 거대 흰 소금 사평선입니다."
+  },
+  {
+    "id": "arches_national_park",
+    "name": "아치스 국립공원 (델리케이트 아치)",
+    "nameEn": "Delicate Arch Arches",
+    "country": "미국",
+    "lat": 38.7436,
+    "lng": -109.4993,
+    "category": "nature",
+    "description": "붉은 사암이 바람과 비에 깎여 완성된 16m 높이 자연 아치 기형입니다."
+  },
+  {
+    "id": "bryce_canyon",
+    "name": "브라이스 캐니언 국립공원",
+    "nameEn": "Bryce Canyon",
+    "country": "미국",
+    "lat": 37.593,
+    "lng": -112.1871,
+    "category": "nature",
+    "description": "붉은 수천 개의 뾰족한 후두(Hoodoo) 암석 기둥들이 수직 숲을 이루는 캐니언입니다."
+  },
+  {
+    "id": "zion_national_park",
+    "name": "자이언 국립공원 (엔젤스 랜딩)",
+    "nameEn": "Zion National Park",
+    "country": "미국",
+    "lat": 37.2982,
+    "lng": -112.9475,
+    "category": "nature",
+    "description": "웅장한 수직 화강암 절벽과 버진 강 계곡이 만들어낸 성스러운 대협곡입니다."
+  },
+  {
+    "id": "key_west",
+    "name": "플로리다 키웨스트 (최남단 포인트)",
+    "nameEn": "Southernmost Point Key West",
+    "country": "미국",
+    "lat": 24.5465,
+    "lng": -81.7975,
+    "category": "landmark",
+    "description": "미국 본토 최남단을 알리는 알록달록 랜드마크 콘크리트 부표입니다."
+  },
+  {
+    "id": "everglades",
+    "name": "플로리다 에버글레이즈 국립공원",
+    "nameEn": "Everglades National Park",
+    "country": "미국",
+    "lat": 25.2866,
+    "lng": -80.8987,
+    "category": "nature",
+    "description": "야생 악어와 플라밍고가 서식하는 북미 최대 열대 아열대 아열대 습지 생태계입니다."
+  },
+  {
+    "id": "banff_johnston_canyon",
+    "name": "캐나다 밴프 존스턴 협곡",
+    "nameEn": "Johnston Canyon Banff",
+    "country": "캐나다",
+    "lat": 51.2454,
+    "lng": -115.8402,
+    "category": "nature",
+    "description": "절벽 난간을 따라 폭포와 청록빛 에메랄드 급류를 따라 걷는 로키 협곡 산책로입니다."
+  },
+  {
+    "id": "quebec_city_hall",
+    "name": "퀘벡 쁘띠 샤플랭 거리",
+    "nameEn": "Quartier Petit Champlain Quebec",
+    "country": "캐나다",
+    "lat": 46.8111,
+    "lng": -71.2028,
+    "category": "landmark",
+    "description": "북미에서 가장 오래된 상가거리이자 도깨비 드라마 촬영지로 유명한 프랑스 감성 길입니다."
+  },
+  {
+    "id": "atacama_desert",
+    "name": "칠레 아타카마 사막 (달의 계곡)",
+    "nameEn": "Atacama Desert Valle de la Luna",
+    "country": "칠레",
+    "lat": -22.9133,
+    "lng": -68.2933,
+    "category": "nature",
+    "description": "지구상에서 가장 건조한 사막이자 밤하늘 은하수가 선명하게 빛나는 천문 성지입니다."
+  },
+  {
+    "id": "patagonia_fitz_roy",
+    "name": "아르헨티나 피츠로이 봉우리",
+    "nameEn": "Mount Fitz Roy",
+    "country": "아르헨티나",
+    "lat": -49.2714,
+    "lng": -73.0431,
+    "category": "nature",
+    "description": "파타고니아 칼라파테 안데스 산맥 끝단 수직 칼날 암봉의 트레킹 보석입니다."
+  },
+  {
+    "id": "cartegena_old_town",
+    "name": "콜롬비아 카르타헤나 올드타운",
+    "nameEn": "Cartagena Walled City",
+    "country": "콜롬비아",
+    "lat": 10.4236,
+    "lng": -75.5478,
+    "category": "heritage",
+    "description": "카리브해 성벽과 알록달록 꽃 장식 부티크 건물들이 잘 보존된 유네스코 항구 도시입니다."
+  },
+  {
+    "id": "chefcahouen",
+    "name": "모로코 셰프샤우엔 (파란 마을)",
+    "nameEn": "Chefchaouen Blue City",
+    "country": "모로코",
+    "lat": 35.1688,
+    "lng": -5.2636,
+    "category": "landmark",
+    "description": "리프 산맥 자락에 온통 푸른 파스텔 페인트로 칠해진 동화 같은 골목 마을입니다."
+  },
+  {
+    "id": "ait_ben_haddou",
+    "name": "모로코 아이트 벤 하두 요새",
+    "nameEn": "Aït Benhaddou",
+    "country": "모로코",
+    "lat": 31.047,
+    "lng": -7.1319,
+    "category": "heritage",
+    "description": "영화 글래디에이터와 왕좌의 게임 배경이 된 사막 붉은 진흙 카스바 요새 마을입니다."
+  },
+  {
+    "id": "zanzibar_stone_town",
+    "name": "탄자니아 잔지바르 스톤타운",
+    "nameEn": "Stone Town Zanzibar",
+    "country": "탄자니아",
+    "lat": -6.1622,
+    "lng": 39.1878,
+    "category": "heritage",
+    "description": "아랍과 인도, 스와힐리 문화가 융합된 인도양 아라비안 수공예 문 목조 골목입니다."
+  },
+  {
+    "id": "maasai_mara",
+    "name": "케냐 마사이마라 국립보호구",
+    "nameEn": "Maasai Mara",
+    "country": "케냐",
+    "lat": -1.4061,
+    "lng": 35.1431,
+    "category": "nature",
+    "description": "빅5 야생동물과 누우 떼의 마라강 건너기 대장관이 펼쳐지는 보존 지구입니다."
+  },
+  {
+    "id": "victoria_peak_seychelles",
+    "name": "세이셸 라디그 섬 (앙스 소스 다장)",
+    "nameEn": "Anse Source dArgent Seychelles",
+    "country": "세이셸",
+    "lat": -4.3719,
+    "lng": 55.8272,
+    "category": "nature",
+    "description": "화강암 거암 기암괴석과 분홍 빛 모래가 환상적인 인도양 최고의 낙원 해변입니다."
+  },
+  {
+    "id": "seoul_seonjeongneung",
+    "name": "서울 선정릉",
+    "nameEn": "Seonjeongneung",
+    "country": "대한민국",
+    "lat": 37.5088,
+    "lng": 127.0487,
+    "category": "heritage",
+    "description": "강남 도심 한복판에 조용히 숨 쉬는 조선 왕릉 유네스코 세계유산입니다."
+  },
+  {
+    "id": "seoul_seochon",
+    "name": "서울 서촌 마을 & 통인시장의",
+    "nameEn": "Seochon Village",
+    "country": "대한민국",
+    "lat": 37.5802,
+    "lng": 126.9712,
+    "category": "landmark",
+    "description": "경복궁 서쪽 골목 고택과 카페, 전통시장이 조화를 이루는 감성 마을입니다."
+  },
+  {
+    "id": "seoul_ikseondong",
+    "name": "서울 익선동 한옥마을",
+    "nameEn": "Ikseon-dong Hanok Village",
+    "country": "대한민국",
+    "lat": 37.5744,
+    "lng": 126.9888,
+    "category": "landmark",
+    "description": "1920년대 형성된 좁은 한옥 골목길에 트렌디한 매장이 들어선 명소입니다."
+  },
+  {
+    "id": "seoul_ddp",
+    "name": "동대문 디자인 플라자 (DDP)",
+    "nameEn": "Dongdaemun Design Plaza",
+    "country": "대한민국",
+    "lat": 37.5665,
+    "lng": 127.0092,
+    "category": "landmark",
+    "description": "자하 하디드가 설계한 우주선 모양의 거대 은빛 곡선 대형 건축물입니다."
+  },
+  {
+    "id": "busan_gamcheon",
+    "name": "부산 감천문화마을",
+    "nameEn": "Gamcheon Culture Village",
+    "country": "대한민국",
+    "lat": 35.0975,
+    "lng": 129.0106,
+    "category": "landmark",
+    "description": "산자락을 따라 계단식으로 들어선 알록달록 파스텔톤 집들의 한국 마추픽추입니다."
+  },
+  {
+    "id": "busan_yongdusan",
+    "name": "부산 용두산공원 & 부산타워",
+    "nameEn": "Busan Tower Yongdusan",
+    "country": "대한민국",
+    "lat": 35.1006,
+    "lng": 129.0326,
+    "category": "landmark",
+    "description": "부산 원도심과 항구가 360도로 한눈에 바라보이는 원도심 상징 공원 타워입니다."
+  },
+  {
+    "id": "busan_haedong_yonggungsa",
+    "name": "부산 해동용궁사",
+    "nameEn": "Haedong Yonggungsa Temple",
+    "country": "대한민국",
+    "lat": 35.1884,
+    "lng": 129.2235,
+    "category": "heritage",
+    "description": "바다 수직 절벽 바로 위에 세워진 대한민국에서 보기 드문 해상 사찰입니다."
+  },
+  {
+    "id": "jeju_hyeopjae",
+    "name": "제주 협재 & 금능해수욕장",
+    "nameEn": "Hyeopjae Beach Jeju",
+    "country": "대한민국",
+    "lat": 33.3938,
+    "lng": 126.2396,
+    "category": "nature",
+    "description": "비양도가 정면에 바라보이는 투명한 비취빛 에메랄드 바다 해변입니다."
+  },
+  {
+    "id": "jeju_jusangjeolli",
+    "name": "제주 대포 주상절리대",
+    "nameEn": "Daepo Jusangjeolli Cliff",
+    "country": "대한민국",
+    "lat": 33.2378,
+    "lng": 126.4253,
+    "category": "nature",
+    "description": "검은 현무암 기둥들이 육각형 병풍처럼 바다 절벽에 세워진 자연 천연기념물입니다."
+  },
+  {
+    "id": "jeju_cheonjiyeon",
+    "name": "제주 천지연폭포",
+    "nameEn": "Cheonjiyeon Waterfall",
+    "country": "대한민국",
+    "lat": 33.2467,
+    "lng": 126.5544,
+    "category": "nature",
+    "description": "하늘과 땅이 만나는 연못이란 뜻의 난대림 속 환상적인 밤 야경 폭포입니다."
+  },
+  {
+    "id": "gyeongju_yangdong",
+    "name": "경주 양동마을",
+    "nameEn": "Yangdong Folk Village",
+    "country": "대한민국",
+    "lat": 36.0003,
+    "lng": 129.2536,
+    "category": "heritage",
+    "description": "조선 시대 양반 가문의 전통 기와집과 초가집이 자연 속에 남아있는 유네스코 마을입니다."
+  },
+  {
+    "id": "jeonju_hanok",
+    "name": "전주 한옥마을 & 경기전",
+    "nameEn": "Jeonju Hanok Village",
+    "country": "대한민국",
+    "lat": 35.8147,
+    "lng": 127.1526,
+    "category": "heritage",
+    "description": "700여 동의 한옥이 도심 속에 밀집해 조선의 맛과 멋을 간직한 한국 대표 문화마을입니다."
+  },
+  {
+    "id": "yeosu_hyangiram",
+    "name": "여수 향일암",
+    "nameEn": "Hyangiram Hermitage",
+    "country": "대한민국",
+    "lat": 34.5936,
+    "lng": 127.8008,
+    "category": "heritage",
+    "description": "해를 향하는 암자라는 뜻의 거북 모양 바위산 절벽 위의 금오산 대표 관음성지입니다."
+  },
+  {
+    "id": "pohang_bogyeongsa",
+    "name": "포항 내연산 12폭포",
+    "nameEn": "Naeyeonsan Waterfalls Pohang",
+    "country": "대한민국",
+    "lat": 36.252,
+    "lng": 129.3175,
+    "category": "nature",
+    "description": "관음폭포와 연산폭포 등 기암절벽 사이 12개 폭포가 장관을 이루는 겸재 정선의 명승지입니다."
+  },
+  {
+    "id": "goseong_unbong",
+    "name": "고성 통일전망대",
+    "nameEn": "Goseong Unification Tower",
+    "country": "대한민국",
+    "lat": 38.5771,
+    "lng": 128.3686,
+    "category": "landmark",
+    "description": "동해 북단 최전방에서 해금강과 금강산 봉우리를 아련히 조망하는 고성 전망대입니다."
+  },
+  {
+    "id": "paju_imjingak",
+    "name": "파주 임진각 & 평화누리공원",
+    "nameEn": "Imjingak Paju",
+    "country": "대한민국",
+    "lat": 37.8894,
+    "lng": 126.741,
+    "category": "landmark",
+    "description": "알록달록 바람개비 언덕과 분단의 아픔, 평화 희망의 메시지가 담긴 안보 통일 공간입니다."
+  },
+  {
+    "id": "hiroshima_peace_memorial",
+    "name": "히로시마 평화기념관 (원폭돔)",
+    "nameEn": "Hiroshima Peace Memorial",
+    "country": "일본",
+    "lat": 34.3955,
+    "lng": 132.4536,
+    "category": "heritage",
+    "description": "인류 평화와 반전을 상징하는 잔해 유네스코 세계문화유산 건물입니다."
+  },
+  {
+    "id": "matsumoto_castle",
+    "name": "나가노 마츠모토성 (검은 성)",
+    "nameEn": "Matsumoto Castle",
+    "country": "일본",
+    "lat": 36.2381,
+    "lng": 137.9688,
+    "category": "heritage",
+    "description": "검은 목조 외벽이 오묘하고 웅장한 일본에서 가장 오래된 5층 천수각입니다."
+  },
+  {
+    "id": "kumamoto_castle",
+    "name": "구마모토성",
+    "nameEn": "Kumamoto Castle",
+    "country": "일본",
+    "lat": 32.8062,
+    "lng": 130.7058,
+    "category": "heritage",
+    "description": "무사시의 전설과 견고한 석축 성벽 난공불락으로 이름난 3대 명성입니다."
+  },
+  {
+    "id": "okinawa_shuri_castle",
+    "name": "오키나와 슈리성 유적",
+    "nameEn": "Shuri Castle Okinawa",
+    "country": "일본",
+    "lat": 26.217,
+    "lng": 127.7195,
+    "category": "heritage",
+    "description": "류큐 왕국의 독자적인 주홍빛 궁궐 양식을 간직한 아시아 교류 성지입니다."
+  },
+  {
+    "id": "osaka_umeda_sky",
+    "name": "오 Osaka 우메다 스카이 빌딩 (공중정원)",
+    "nameEn": "Umeda Sky Building",
+    "country": "일본",
+    "lat": 34.7053,
+    "lng": 135.49,
+    "category": "landmark",
+    "description": "두 개 탑이 공중에 원형 전망대로 연결된 오사카 도심 대표 건축물입니다."
+  },
+  {
+    "id": "nago_busena",
+    "name": "오키나와 만좌모",
+    "nameEn": "Cape Manzamo Okinawa",
+    "country": "일본",
+    "lat": 26.5048,
+    "lng": 127.8851,
+    "category": "nature",
+    "description": "코끼리 코 모양의 용암 절벽 바위 위로 탁 트인 잔디밭과 푸른 해안입니다."
+  },
+  {
+    "id": "macau_cotai_strip",
+    "name": "마카오 타이파 주택 박물관",
+    "nameEn": "Taipa Houses Museum",
+    "country": "마카오",
+    "lat": 22.1539,
+    "lng": 113.5583,
+    "category": "heritage",
+    "description": "민트색 포르투갈 양식 아담한 건축물들이 늘어서 마카오 근대사를 보여주는 정원입니다."
+  },
+  {
+    "id": "wuzhen_water_town",
+    "name": "중국 강남 우전 수향마을 (우전)",
+    "nameEn": "Wuzhen Water Town",
+    "country": "중국",
+    "lat": 30.7505,
+    "lng": 120.4858,
+    "category": "heritage",
+    "description": "운하를 따라 검은 기와집과 석조 아치 다리가 옛 모습 그대로 흐르는 동양의 베네치아입니다."
+  },
+  {
+    "id": "hangzhou_west_lake",
+    "name": "항저우 서호 (서호십경)",
+    "nameEn": "West Lake Hangzhou",
+    "country": "중국",
+    "lat": 30.2431,
+    "lng": 120.1492,
+    "category": "nature",
+    "description": "서시의 아름다움에 비유되는 유네스코 호수이자 삼담인월과 단교잔설의 명승지입니다."
+  },
+  {
+    "id": "lhasa_jokhang",
+    "name": "티베트 라사 조캉 사원",
+    "nameEn": "Jokhang Temple Lhasa",
+    "country": "중국",
+    "lat": 29.653,
+    "lng": 91.1316,
+    "category": "heritage",
+    "description": "오체투지하는 순례객들의 신심이 뜨거운 티베트 불교 최고의 영적 중심지입니다."
+  },
+  {
+    "id": "barcelona_casa_mila",
+    "name": "바르셀로나 카사 밀라 (라 페드레라)",
+    "nameEn": "Casa Milà Barcelona",
+    "country": "스페인",
+    "lat": 41.3953,
+    "lng": 2.1619,
+    "category": "heritage",
+    "description": "파도치는 바위 절벽과 투구 모양 굴뚝이 특이한 가우디의 연립주택 건축물입니다."
+  },
+  {
+    "id": "madrid_royal_palace",
+    "name": "마드리드 마드리드 왕궁",
+    "nameEn": "Royal Palace of Madrid",
+    "country": "스페인",
+    "lat": 40.418,
+    "lng": -3.7143,
+    "category": "heritage",
+    "description": "서유럽에서 가장 넓은 면적을 자랑하는 오페라 광장 앞 화려한 왕가 궁궐입니다."
+  },
+  {
+    "id": "madrid_prado_museum",
+    "name": "마드리드 프라도 미술관",
+    "nameEn": "Prado Museum Madrid",
+    "country": "스페인",
+    "lat": 40.4138,
+    "lng": -3.6921,
+    "category": "heritage",
+    "description": "벨라스케스, 고야, 엘 그레코의 거장 걸작들을 소장한 세계 최고 3대 미술관입니다."
+  },
+  {
+    "id": "seville_alcazar",
+    "name": "세비야 알카사르 궁전",
+    "nameEn": "Real Alcázar of Seville",
+    "country": "스페인",
+    "lat": 37.3839,
+    "lng": -5.9915,
+    "category": "heritage",
+    "description": "무데하르 양식의 이슬람 정교함과 스페인 왕가 장식이 통합된 화려한 성궐입니다."
+  },
+  {
+    "id": "cordoba_mezquita",
+    "name": "코르도바 메스키타 대성당",
+    "nameEn": "Mezquita of Córdoba",
+    "country": "스페인",
+    "lat": 37.8789,
+    "lng": -4.7794,
+    "category": "heritage",
+    "description": "붉고 흰 아치 기둥 숲이 장관을 이루는 이슬람 모스크 속 가톨릭 성당입니다."
+  },
+  {
+    "id": "valencia_city_of_arts",
+    "name": "발렌시아 예술과 과학의 도시",
+    "nameEn": "City of Arts and Sciences",
+    "country": "스페인",
+    "lat": 39.4548,
+    "lng": -0.3504,
+    "category": "landmark",
+    "description": "산티아고 칼라트라바가 설계한 미래지향적 흰 구체와 해양관이 결합된 스페이스 건축군입니다."
+  },
+  {
+    "id": "milan_galleria",
+    "name": "밀라노 비토리오 에마누엘레 2세 회랑",
+    "nameEn": "Galleria Vittorio Emanuele II",
+    "country": "이탈리아",
+    "lat": 45.4658,
+    "lng": 9.1899,
+    "category": "landmark",
+    "description": "화려한 유리 돔 지붕과 명품 매장이 모여있는 이탈리아 최초의 쇼핑 아케이드입니다."
+  },
+  {
+    "id": "venice_bridge_of_sighs",
+    "name": "베네치아 탄식의 다리",
+    "nameEn": "Bridge of Sighs Venice",
+    "country": "이탈리아",
+    "lat": 45.434,
+    "lng": 12.3408,
+    "category": "heritage",
+    "description": "총독부 궁전과 감옥을 잇는 밀폐 석조 다리로 죄수들의 탄식이 서린 명소입니다."
+  },
+  {
+    "id": "capri_blue_grotto",
+    "name": "카프리 섬 푸른 동굴 (grotta azzurra)",
+    "nameEn": "Blue Grotto Capri",
+    "country": "이탈리아",
+    "lat": 40.5606,
+    "lng": 14.2047,
+    "category": "nature",
+    "description": "동굴 입구를 통과한 햇빛이 바닷물을 신비로운 형광 푸른빛으로 물들이는 자그마한 동굴입니다."
+  },
+  {
+    "id": "milo_sanctuary",
+    "name": "산토리니 피라 마을 & 케이블카",
+    "nameEn": "Fira Santorini",
+    "country": "그리스",
+    "lat": 36.4166,
+    "lng": 25.4316,
+    "category": "landmark",
+    "description": "화산 칼데라 절벽을 따라 내려다보는 지중해 항구와 나귀길의 중심 마을입니다."
+  },
+  {
+    "id": "rhodes_old_town",
+    "name": "로도스 섬 중세 기사단 성채",
+    "nameEn": "Medieval City of Rhodes",
+    "country": "그리스",
+    "lat": 36.4453,
+    "lng": 28.2256,
+    "category": "heritage",
+    "description": "십자군 구호기사단이 요새화한 거대한 중세 성벽 올드타운 유산입니다."
+  },
+  {
+    "id": "dublin_trinity_college",
+    "name": "더블린 트라니티 칼리지 (켈스의 서)",
+    "nameEn": "Trinity College Dublin",
+    "country": "아일랜드",
+    "lat": 53.3438,
+    "lng": -6.2546,
+    "category": "heritage",
+    "description": "롱룸 도서관의 웅장한 목조 천장과 중세 수필 켈스의 서 원본을 소장한 명문 대학입니다."
+  },
+  {
+    "id": "edam_cheese_market",
+    "name": "네덜란드 잔세스칸스 풍차 마을",
+    "nameEn": "Zaanse Schans",
+    "country": "네덜란드",
+    "lat": 52.4729,
+    "lng": 4.8219,
+    "category": "heritage",
+    "description": "녹색 목조 주택과 나막신 공방, 치즈 농장, 초록 풍차가 아기자기 모여있는 보존 마을입니다."
+  },
+  {
+    "id": "brussels_atomium",
+    "name": "브뤼셀 아토미움",
+    "nameEn": "Atomium Brussels",
+    "country": "벨기에",
+    "lat": 50.8949,
+    "lng": 4.3415,
+    "category": "landmark",
+    "description": "철 분자 구조를 1,650억 배 확대한 높이 102m 9개 은빛 구체 상징 조형물입니다."
+  },
+  {
+    "id": "bruges_belfry",
+    "name": "벨기에 브뤼헤 종탑 & 운하",
+    "nameEn": "Belfry of Bruges",
+    "country": "벨기에",
+    "lat": 51.2086,
+    "lng": 3.2248,
+    "category": "heritage",
+    "description": "중세 구시가지 중앙 광장에 83m 수직으로 솟아 중세 카리용 종소리가 울리는 탑입니다."
+  },
+  {
+    "id": "vienna_opera",
+    "name": "비엔나 국립 오페라 극장",
+    "nameEn": "Vienna State Opera",
+    "country": "오스트리아",
+    "lat": 48.203,
+    "lng": 16.3691,
+    "category": "heritage",
+    "description": "세계 음악의 수도 비엔나를 대표하는 최고의 음향과 역사를 자랑하는 오페라 하우스입니다."
+  },
+  {
+    "id": "vienna_belvedere",
+    "name": "비엔나 벨베데레 궁전 (클림트 키스)",
+    "nameEn": "Belvedere Palace Vienna",
+    "country": "오스트리아",
+    "lat": 48.1915,
+    "lng": 16.3808,
+    "category": "heritage",
+    "description": "구스타프 클림트의 대표작 키스를 소장한 아름다운 바로크 상하 궁전과 정원입니다."
+  },
+  {
+    "id": "innsbruck_golden_roof",
+    "name": "인스브루크 황금 지붕",
+    "nameEn": "Golden Roof Innsbruck",
+    "country": "오스트리아",
+    "lat": 47.2686,
+    "lng": 11.3933,
+    "category": "heritage",
+    "description": "알프스 도시 인스브루크 중심 2,657개 도금 동판 지붕이 빛나는 황제 발코니입니다."
+  },
+  {
+    "id": "zurich_old_town",
+    "name": "취리히 그로스뮌스터 성당",
+    "nameEn": "Grossmünster Zurich",
+    "country": "스위스",
+    "lat": 47.37,
+    "lng": 8.5442,
+    "category": "heritage",
+    "description": "취리히 리마트 강변에 쌍둥이 로마네스크 탑이 우뚝 선 종교개혁 중심 성당입니다."
+  },
+  {
+    "id": "geneva_jet_d_eau",
+    "name": "제네바 제트 분수 (Jet dEau)",
+    "nameEn": "Jet dEau Geneva",
+    "country": "스위스",
+    "lat": 46.2074,
+    "lng": 6.1559,
+    "category": "landmark",
+    "description": "레만 호수 바다 위로 최고 140m 높이 물기둥을 분출하는 제네바의 상징 분수입니다."
+  },
+  {
+    "id": "san_diego_balboa",
+    "name": "샌디에이고 발보아 파크",
+    "nameEn": "Balboa Park San Diego",
+    "country": "미국",
+    "lat": 32.7341,
+    "lng": -117.1446,
+    "category": "landmark",
+    "description": "스페인 르네상스 건물과 박물관, 수목원이 광활하게 어우러진 대형 문화 공원입니다."
+  },
+  {
+    "id": "las_vegas_strip",
+    "name": "라스베이거스 스트립 & 벨라지오 분수",
+    "nameEn": "Las Vegas Strip",
+    "country": "미국",
+    "lat": 36.1147,
+    "lng": -115.1728,
+    "category": "landmark",
+    "description": "화려한 초대형 카지노 호텔과 음악에 맞춰 피어오르는 벨라지오 분수 쇼 명소입니다."
+  },
+  {
+    "id": "seattle_pike_place",
+    "name": "시애틀 파이크 플레이스 마켓",
+    "nameEn": "Pike Place Market Seattle",
+    "country": "미국",
+    "lat": 47.6097,
+    "lng": -122.3422,
+    "category": "landmark",
+    "description": "생선을 던지는 상인들과 1호점 스타벅스가 위치한 100년 역사의 전통 시장입니다."
+  },
+  {
+    "id": "new_orleans_french_quarter",
+    "name": "뉴올리언스 프렌치 쿼터",
+    "nameEn": "French Quarter New Orleans",
+    "country": "미국",
+    "lat": 29.9584,
+    "lng": -90.0644,
+    "category": "heritage",
+    "description": "재즈 음악과 프랑스·스페인 식민지풍 재즈 재즈 클럽들이 가득한 활기찬 거리입니다."
+  },
+  {
+    "id": "vancouver_stanley_park",
+    "name": "밴쿠버 스탠리 파크",
+    "nameEn": "Stanley Park Vancouver",
+    "country": "캐나다",
+    "lat": 49.3017,
+    "lng": -123.1417,
+    "category": "nature",
+    "description": "울창한 원시림과 토템 폴, 태평양 해안 산책로가 도시를 감싸는 거대 공원입니다."
+  },
+  {
+    "id": "montreal_notre_dame",
+    "name": "몬트리올 노트르담 대성당",
+    "nameEn": "Notre-Dame Basilica Montreal",
+    "country": "캐나다",
+    "lat": 45.5045,
+    "lng": -73.556,
+    "category": "heritage",
+    "description": "파란 푸른빛 조명과 금빛 조각이 천상처럼 찬란하게 반짝이는 네오고딕 성당입니다."
+  },
+  {
+    "id": "cartagena_san_felipe",
+    "name": "카르타헤나 산 펠리페 요새",
+    "nameEn": "Castillo San Felipe de Barajas",
+    "country": "콜롬비아",
+    "lat": 10.4225,
+    "lng": -75.5392,
+    "category": "heritage",
+    "description": "남미에서 가장 견고하게 건축된 스페인의 대형 해안 방어 요새입니다."
+  },
+  {
+    "id": "la_paz_cable_car",
+    "name": "볼리비아 라파스 케이블카 (Mi Teleférico)",
+    "nameEn": "Mi Teleférico La Paz",
+    "country": "볼리비아",
+    "lat": -16.5,
+    "lng": -68.15,
+    "category": "landmark",
+    "description": "해발 3,600m 세계 최고 높이 수도를 대중교통 케이블카로 관통하는 도시 하늘길입니다."
+  },
+  {
+    "id": "melbourne_flinders_street",
+    "name": "멜버른 플린더스 스트리트 역",
+    "nameEn": "Flinders Street Station",
+    "country": "호주",
+    "lat": -37.818,
+    "lng": 144.9671,
+    "category": "heritage",
+    "description": "노란 사암과 동색 돔 지붕이 시내 중심가를 고풍스럽게 지키는 역입니다."
+  },
+  {
+    "id": "auckland_sky_tower",
+    "name": "오클랜드 스카이 타워",
+    "nameEn": "Sky Tower Auckland",
+    "country": "뉴질랜드",
+    "lat": -36.8485,
+    "lng": 174.7633,
+    "category": "landmark",
+    "description": "높이 328m로 남반구에서 가장 높은 서던 크로스 스카이라인 타워입니다."
+  }
+]

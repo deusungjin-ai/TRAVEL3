@@ -1,0 +1,50 @@
+[
+  {
+    "id": "white-noise",
+    "name": "화이트 노이즈 (균일 음역 백색소음)",
+    "type": "generated_white_noise",
+    "description": "모든 주파수 대역이 균일하게 섞인 음원으로 기내 잡음과 대화 소리를 완벽히 차단합니다.",
+    "loopable": true,
+    "defaultVolume": 0.6
+  },
+  {
+    "id": "pink-noise",
+    "name": "핑크 노이즈 (자연스러운 저음 중심 소음)",
+    "type": "generated_pink_noise",
+    "description": "주파수가 높아질수록 감쇄하여 인간의 귀에 가장 안락하고 부드럽게 들리는 수면 노이즈입니다.",
+    "loopable": true,
+    "defaultVolume": 0.7
+  },
+  {
+    "id": "cabin-hum",
+    "name": "기내 안락 앰비언트 (순항 엔진 저음)",
+    "type": "generated_cabin_hum",
+    "description": "35,000ft 고도 기체 내부의 낮고 묵직한 공기 진동음을 시뮬레이션한 안심 앰비언트입니다.",
+    "loopable": true,
+    "defaultVolume": 0.5
+  },
+  {
+    "id": "rain-ambient",
+    "name": "창밖 안개비 빗소리 (Rain Ambience)",
+    "type": "generated_rain",
+    "description": "기체 창가에 흩뿌려지는 잔잔한 빗소리와 빗방울 진동 소리입니다.",
+    "loopable": true,
+    "defaultVolume": 0.65
+  },
+  {
+    "id": "ocean-waves",
+    "name": "심해 자장가 파도 소리 (Ocean Waves)",
+    "type": "generated_ocean",
+    "description": "밀물과 썰물이 완만하게 들어오고 나가는 낮은 수면 리듬의 파도 소리입니다.",
+    "loopable": true,
+    "defaultVolume": 0.6
+  },
+  {
+    "id": "deep-drone",
+    "name": "딥 릴랙스 앰비언트 코드 (Deep Drone)",
+    "type": "generated_drone",
+    "description": "432Hz 주파수 기반의 따뜻한 합성음으로 뇌파 이완을 돕습니다.",
+    "loopable": true,
+    "defaultVolume": 0.4
+  }
+]

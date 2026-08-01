@@ -1,0 +1,47 @@
+# Node & Dependencies
+node_modules/
+.npm
+.yarn/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build outputs & caches
+dist/
+build/
+.expo/
+.metro/
+*.tsbuildinfo
+
+# Android specific
+android/.gradle/
+android/app/build/
+android/build/
+android/.cxx/
+android/local.properties
+*.keystore
+*.jks
+
+# iOS specific
+ios/Pods/
+ios/build/
+ios/DerivedData/
+ios/*.xcworkspace
+ios/*.xcodeproj/project.xcworkspace
+ios/*.xcodeproj/xcuserdata/
+
+# Environment & Secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
