@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Wind, Play, Pause, RefreshCw } from 'lucide-react';
+import { Strands } from '../../components/Strands';
 
 export const BreathingPacer: React.FC = () => {
   const [phase, setPhase] = useState<'inhale' | 'hold1' | 'exhale' | 'hold2'>('inhale');
@@ -84,40 +85,81 @@ export const BreathingPacer: React.FC = () => {
     }
   };
 
+  const getPacerStrandsProps = () => {
+    if (!isActive) {
+      return { speed: 0.1, amplitude: 0.35, thickness: 0.6, glow: 1.8, scale: 1.0, opacity: 0.6 };
+    }
+    switch (phase) {
+      case 'inhale':
+        return { speed: 0.6, amplitude: 1.1, thickness: 0.9, glow: 3.0, scale: 1.3, opacity: 0.95 };
+      case 'hold1':
+      case 'hold2':
+        return { speed: 0.25, amplitude: 0.8, thickness: 0.8, glow: 2.5, scale: 1.15, opacity: 0.9 };
+      case 'exhale':
+        return { speed: 0.4, amplitude: 0.5, thickness: 0.7, glow: 2.2, scale: 1.0, opacity: 0.8 };
+      default:
+        return { speed: 0.1, amplitude: 0.35, thickness: 0.6, glow: 1.8, scale: 1.0, opacity: 0.6 };
+    }
+  };
+
+  const strandsConfig = getPacerStrandsProps();
+
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-4 text-slate-100 shadow-xl">
-      <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+    <div className="relative overflow-hidden bg-black/90 backdrop-blur-2xl border border-zinc-800/80 rounded-2xl p-5 space-y-4 text-zinc-100 shadow-xl">
+      <div className="flex items-center justify-between border-b border-zinc-800 pb-3 relative z-10">
         <div className="flex items-center gap-2">
           <Wind className="w-5 h-5 text-sky-400" />
-          <h3 className="text-base font-bold text-slate-100">
+          <h3 className="text-base font-bold text-white tracking-tight">
             4-4-4-4 박스 호흡
           </h3>
         </div>
-        <span className="text-xs font-mono bg-slate-800 text-slate-300 px-2.5 py-1 rounded-md border border-slate-700">
+        <span className="text-xs font-mono bg-zinc-900 text-zinc-300 px-2.5 py-1 rounded-md border border-zinc-800">
           {cycles}회 완료
         </span>
       </div>
 
-      <p className="text-xs text-slate-400 text-center leading-relaxed max-w-sm mx-auto">
+      <p className="text-xs text-zinc-400 text-center leading-relaxed max-w-sm mx-auto relative z-10">
         자율신경계를 안정시켜 비행 긴장과 답답함을 완화합니다.
       </p>
 
-      {/* Pulsing Visual Circle */}
-      <div className="relative w-44 h-44 mx-auto flex items-center justify-center my-2">
-        <div
-          className={`w-32 h-32 rounded-full border-2 transition-all duration-1000 flex flex-col items-center justify-center text-center ${getScaleClass()}`}
-        >
-          <span className="text-2xl font-mono font-bold">{secondsLeft}</span>
-          <span className="text-xs font-medium mt-0.5">{getPhaseText()}</span>
+      {/* Rounded Rectangle Strands & Pacer Box */}
+      <div className="bg-black border border-zinc-800/80 rounded-2xl p-3.5 space-y-3 relative overflow-hidden my-2 z-10">
+        <div className="flex items-center justify-between font-mono text-xs px-1">
+          <span className="text-zinc-400 font-medium flex items-center gap-1.5">
+            <Wind className="w-3.5 h-3.5 text-sky-400" />
+            <span>상태</span>
+          </span>
+          <span className="text-sky-400 font-bold bg-zinc-900 px-3 py-1 rounded-full border border-zinc-800">
+            {getPhaseText()} ({secondsLeft}초)
+          </span>
+        </div>
+
+        {/* Rounded Rectangle WebGL Strands Display */}
+        <div className="relative w-full h-44 sm:h-52 rounded-xl bg-black border border-zinc-800/80 overflow-hidden flex items-center justify-center shadow-inner">
+          <Strands
+            colors={['#06B6D4', '#38BDF8', '#818CF8', '#C084FC']}
+            count={3}
+            speed={strandsConfig.speed}
+            amplitude={strandsConfig.amplitude}
+            thickness={strandsConfig.thickness}
+            glow={strandsConfig.glow}
+            opacity={strandsConfig.opacity}
+            scale={strandsConfig.scale}
+            waviness={0.8}
+            spread={1.2}
+            className="w-full h-full"
+          />
         </div>
       </div>
 
       {/* Control Action Buttons */}
-      <div className="flex items-center justify-center gap-2 pt-1">
+      <div className="flex items-center justify-center gap-2 pt-1 relative z-10">
         <button
           onClick={() => setIsActive(!isActive)}
-          className={`px-5 py-2.5 rounded-xl font-medium text-xs flex items-center gap-2 shadow-md transition-all cursor-pointer ${
-            isActive ? 'bg-amber-600 text-white' : 'bg-sky-600 text-white hover:bg-sky-500'
+          className={`px-5 py-2.5 rounded-xl font-medium text-xs flex items-center gap-2 transition-all cursor-pointer border ${
+            isActive
+              ? 'bg-amber-950/80 text-amber-200 border-amber-700'
+              : 'bg-zinc-800 text-white hover:bg-zinc-700 border-zinc-700'
           }`}
         >
           {isActive ? <Pause className="w-4 h-4 fill-current" /> : <Play className="w-4 h-4 fill-current" />}
@@ -126,7 +168,7 @@ export const BreathingPacer: React.FC = () => {
 
         <button
           onClick={handleReset}
-          className="p-2.5 bg-slate-800 text-slate-400 hover:text-slate-200 rounded-xl transition-all cursor-pointer border border-slate-700"
+          className="p-2.5 bg-zinc-900 text-zinc-300 hover:text-white rounded-xl transition-all cursor-pointer border border-zinc-800"
           title="리셋"
         >
           <RefreshCw className="w-4 h-4" />

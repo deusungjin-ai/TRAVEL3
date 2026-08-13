@@ -14,7 +14,9 @@ interface GlossaryItem {
 
 export const SoundGlossaryCard: React.FC = () => {
   const [selectedCategory, setSelectedCategory] = useState<string>('all');
-  const items: GlossaryItem[] = soundGlossaryData as GlossaryItem[];
+  const items: GlossaryItem[] = Array.isArray(soundGlossaryData)
+    ? (soundGlossaryData as GlossaryItem[])
+    : ((soundGlossaryData as any)?.default || []);
 
   const categories = [
     { id: 'all', label: '전체 소리' },
@@ -40,26 +42,26 @@ export const SoundGlossaryCard: React.FC = () => {
   };
 
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-4 text-slate-100 shadow-xl">
-      <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+    <div className="relative overflow-hidden bg-black/90 backdrop-blur-2xl border border-zinc-800/80 rounded-2xl p-5 space-y-4 text-zinc-100 shadow-xl">
+      <div className="flex items-center justify-between border-b border-zinc-800 pb-3 relative z-10">
         <div className="flex items-center gap-2">
           <HelpCircle className="w-5 h-5 text-sky-400" />
-          <h3 className="text-base font-bold text-slate-100">
+          <h3 className="text-base font-bold text-white tracking-tight">
             기내 소리 사전
           </h3>
         </div>
       </div>
 
       {/* Category Pills */}
-      <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none text-xs font-medium">
+      <div className="flex items-center gap-1.5 overflow-x-auto pb-1 scrollbar-none text-xs font-medium relative z-10">
         {categories.map((cat) => (
           <button
             key={cat.id}
             onClick={() => setSelectedCategory(cat.id)}
-            className={`px-3 py-1 rounded-lg whitespace-nowrap transition-all cursor-pointer border ${
+            className={`px-3.5 py-2 rounded-xl whitespace-nowrap transition-all cursor-pointer border ${
               selectedCategory === cat.id
-                ? 'bg-sky-600 text-white font-semibold border-sky-500'
-                : 'bg-slate-800 text-slate-400 border-slate-700 hover:text-slate-200'
+                ? 'bg-zinc-800 text-white font-semibold border-zinc-700 shadow-sm'
+                : 'bg-zinc-950/80 text-zinc-400 hover:text-zinc-200 border-zinc-800/60 hover:border-zinc-700'
             }`}
           >
             {cat.label}
@@ -68,28 +70,28 @@ export const SoundGlossaryCard: React.FC = () => {
       </div>
 
       {/* Glossary Cards */}
-      <div className="space-y-2.5">
+      <div className="space-y-2.5 relative z-10">
         {filteredItems.map((item) => (
           <div
             key={item.id}
-            className="bg-slate-800/50 rounded-xl p-3.5 border border-slate-800 hover:border-slate-700 transition-all space-y-1.5"
+            className="bg-zinc-950 rounded-xl p-3.5 border border-zinc-800/80 space-y-1.5"
           >
             <div className="flex items-start gap-3">
-              <div className="p-2 bg-slate-800 rounded-lg border border-slate-700 shrink-0">
+              <div className="p-2 bg-zinc-900 rounded-lg border border-zinc-800 shrink-0">
                 {renderIcon(item.icon)}
               </div>
 
               <div className="space-y-1 min-w-0 flex-1">
                 <div className="flex items-center justify-between gap-2 flex-wrap">
-                  <h4 className="text-xs font-semibold text-slate-100">{item.title}</h4>
-                  <span className="text-[10px] text-sky-400 bg-sky-950 px-2 py-0.5 rounded border border-sky-800 shrink-0 flex items-center gap-1">
-                    <CheckCircle2 className="w-3 h-3" />
+                  <h4 className="text-xs font-semibold text-white">{item.title}</h4>
+                  <span className="text-[10px] text-sky-400 bg-zinc-900 px-2 py-0.5 rounded border border-zinc-800 shrink-0 flex items-center gap-1 font-mono">
+                    <CheckCircle2 className="w-3 h-3 text-sky-400" />
                     <span>정상 구동음</span>
                   </span>
                 </div>
 
-                <p className="text-xs text-slate-300 font-medium">원인: {item.cause}</p>
-                <p className="text-[11px] text-slate-400 leading-relaxed">
+                <p className="text-xs text-zinc-300 font-medium">원인: {item.cause}</p>
+                <p className="text-[11px] text-zinc-400 leading-relaxed">
                   {item.explanation}
                 </p>
               </div>

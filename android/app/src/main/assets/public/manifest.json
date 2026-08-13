@@ -1,0 +1,22 @@
+{
+  "short_name": "SkyMode",
+  "name": "SkyMode — Inflight Cockpit Mafia Game",
+  "icons": [
+    {
+      "src": "pwa-192x192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "pwa-512x512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#0A0E1A",
+  "theme_color": "#8B263E",
+  "display": "standalone",
+  "orientation": "any",
+  "description": "Offline In-flight BLE Multiplayer & Airplay Aviation Cockpit Game"
+}

@@ -47,7 +47,7 @@ export const ParticipantRow: React.FC<ParticipantRowProps> = ({
           }`}
         >
           {player.isBot ? (
-            <Bot className="w-4 h-4 text-zinc-400" />
+            <Armchair className="w-4 h-4 text-zinc-400" />
           ) : isHostPlayer ? (
             <Crown className="w-4 h-4 text-black" />
           ) : (
@@ -74,8 +74,8 @@ export const ParticipantRow: React.FC<ParticipantRowProps> = ({
             )}
 
             {player.isBot && (
-              <span className="px-1.5 py-0.2 bg-zinc-900 text-zinc-500 border border-zinc-800 text-[10px] font-medium rounded">
-                AI 봇
+              <span className="px-1.5 py-0.2 bg-zinc-900 text-zinc-400 border border-zinc-800 text-[10px] font-bold rounded">
+                가상 승객
               </span>
             )}
           </div>

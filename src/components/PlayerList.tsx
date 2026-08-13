@@ -154,8 +154,8 @@ export const PlayerList: React.FC<PlayerListProps> = ({
                           </span>
                         )}
                         {player.isBot && (
-                          <span className="p-0.5 rounded bg-black border border-zinc-800 text-zinc-400 shrink-0" title="AI 승객">
-                            <Bot className="w-3 h-3 text-zinc-400" />
+                          <span className="p-0.5 rounded bg-black border border-zinc-800 text-zinc-400 shrink-0" title="가상 연습 승객">
+                            <Armchair className="w-3 h-3 text-zinc-400" />
                           </span>
                         )}
                       </div>

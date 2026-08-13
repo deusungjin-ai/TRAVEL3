@@ -79,7 +79,7 @@ export function calculateCorridorBoundingBox(
   let minLng = 180;
   let maxLng = -180;
 
-  points.forEach((p) => {
+  (points || []).forEach((p) => {
     if (p.lat < minLat) minLat = p.lat;
     if (p.lat > maxLat) maxLat = p.lat;
     if (p.lng < minLng) minLng = p.lng;

@@ -137,30 +137,30 @@ export const LandmarkRadarScreen: React.FC<LandmarkRadarScreenProps> = ({
   return (
     <div className="space-y-3.5 font-sans text-slate-900 select-none animate-fadeIn">
       {/* Top Windows Bar with Route Telemetry & Flight Duration */}
-      <div className="bg-white border-2 border-slate-300 rounded-none p-3 shadow-lg flex items-center justify-between gap-2">
-        <div className="flex items-center gap-2.5">
+      <div className="bg-white border-2 border-slate-300 rounded-none p-2.5 sm:p-3 shadow-lg flex flex-wrap sm:flex-nowrap items-center justify-between gap-2 min-w-0">
+        <div className="flex items-center gap-2 sm:gap-2.5 min-w-0 flex-1">
           <button
             onClick={onBackToSetup}
-            className="px-3 py-2 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs border-2 border-blue-900 flex items-center gap-1.5 cursor-pointer shadow-md transition-all active:scale-95 shrink-0"
+            className="px-2.5 py-1.5 sm:px-3 sm:py-2 bg-blue-600 hover:bg-blue-700 text-white font-black text-xs border-2 border-blue-900 flex items-center gap-1 sm:gap-1.5 cursor-pointer shadow-md transition-all active:scale-95 shrink-0"
             title="노선 및 출발 시간 변경하기"
           >
-            <Settings className="w-4 h-4" />
+            <Settings className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
             <span>노선/시간 수정</span>
           </button>
-          <div>
-            <div className="flex items-center gap-2 font-black text-xs sm:text-sm">
-              <span className="px-2 py-0.5 bg-blue-600 text-white font-mono font-black">{schedule.flightNumber}</span>
-              <span className="text-slate-900">{schedule.origin.name} → {schedule.destination.name}</span>
+          <div className="min-w-0 flex-1">
+            <div className="flex items-center gap-1.5 sm:gap-2 font-black text-xs sm:text-sm min-w-0">
+              <span className="px-1.5 py-0.5 bg-blue-600 text-white font-mono font-black text-[10px] sm:text-xs shrink-0">{schedule.flightNumber}</span>
+              <span className="text-slate-900 truncate">{schedule.origin.name} → {schedule.destination.name}</span>
             </div>
-            <span className="text-[11px] text-slate-600 font-mono block mt-0.5 font-bold">
-              총 비행 예상: <span className="text-blue-800 font-black">{flightHours > 0 ? `${flightHours}시간 ` : ''}{flightMins}분</span> ({totalDistanceKm.toLocaleString()} km) | 진행률: <span className="text-blue-700 font-black">{Math.round(simProgressRatio * 100)}%</span>
+            <span className="text-[10px] sm:text-[11px] text-slate-600 font-mono block mt-0.5 font-bold truncate">
+              총 비행: <span className="text-blue-800 font-black">{flightHours > 0 ? `${flightHours}시간 ` : ''}{flightMins}분</span> ({totalDistanceKm.toLocaleString()} km) | 진행률: <span className="text-blue-700 font-black">{Math.round(simProgressRatio * 100)}%</span>
             </span>
           </div>
         </div>
 
         <button
           onClick={() => setSimProgressRatio(0)}
-          className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 border border-slate-300 text-xs font-black text-slate-800 flex items-center gap-1.5 cursor-pointer transition-all active:scale-95 shrink-0"
+          className="px-2.5 py-1.5 sm:px-3 bg-slate-100 hover:bg-slate-200 border border-slate-300 text-xs font-black text-slate-800 flex items-center gap-1.5 cursor-pointer transition-all active:scale-95 shrink-0 ml-auto"
         >
           <RotateCcw className="w-3.5 h-3.5 text-blue-600" />
           <span className="hidden sm:inline">재시작</span>

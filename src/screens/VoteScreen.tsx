@@ -2,6 +2,7 @@ import React from 'react';
 import { Vote as VoteIcon, FastForward, CheckCircle2, ShieldAlert } from 'lucide-react';
 import { Player, Vote } from '../game/types';
 import { PlayerList } from '../components/PlayerList';
+import { SeatMap } from '../components/SeatMap';
 
 interface VoteScreenProps {
   players: Player[];
@@ -66,7 +67,7 @@ export const VoteScreen: React.FC<VoteScreenProps> = ({
           <ShieldAlert className="w-4 h-4 text-zinc-300 shrink-0" />
           <span>
             {isAlive
-              ? '의심스러운 승객을 선택하여 투표하세요.'
+              ? '의심스러운 승객의 좌석을 클릭하여 투표하세요.'
               : '현재 탈락자 상태입니다. 투표를 관전하세요.'}
           </span>
         </div>
@@ -94,6 +95,16 @@ export const VoteScreen: React.FC<VoteScreenProps> = ({
           ))}
         </div>
       </div>
+
+      {/* Interactive Seat Map Selection */}
+      <SeatMap
+        players={players}
+        myPlayerId={myPlayerId}
+        selectedPlayerId={selectedVoteTarget}
+        onSelectPlayer={isAlive ? onSubmitVote : undefined}
+        title="기내 투표 지목 좌석표"
+        subtitle="투표할 승객의 좌석을 터치하세요"
+      />
 
       {/* Player Selection Grid */}
       <div className="space-y-3">

@@ -1,7 +1,8 @@
-import React from 'react';
-import { Sun, AlertTriangle, ShieldCheck, FastForward, Terminal, Skull } from 'lucide-react';
+import React, { useState } from 'react';
+import { Sun, AlertTriangle, ShieldCheck, FastForward, Terminal, Skull, Clock, PlusCircle } from 'lucide-react';
 import { Player, NightResult } from '../game/types';
 import { PlayerList } from '../components/PlayerList';
+import { SeatMap } from '../components/SeatMap';
 
 interface DayScreenProps {
   round: number;
@@ -22,6 +23,7 @@ export const DayScreen: React.FC<DayScreenProps> = ({
   onSkipPhase,
   isHost,
 }) => {
+  const [extendedTime, setExtendedTime] = useState(0);
   const eliminatedPlayer = nightResult?.eliminatedPlayerId
     ? players.find(p => p.id === nightResult.eliminatedPlayerId)
     : null;
@@ -44,17 +46,35 @@ export const DayScreen: React.FC<DayScreenProps> = ({
           </div>
         </div>
 
-        {isHost && (
+        <div className="flex items-center gap-2">
           <button
-            onClick={onSkipPhase}
-            className="px-3 py-1.5 rounded-xl bg-white hover:bg-zinc-200 text-black font-extrabold text-xs flex items-center gap-1 shrink-0 cursor-pointer transition-all shadow-md"
-            title="즉시 투표 개시"
+            onClick={() => setExtendedTime(prev => prev + 60)}
+            className="px-2.5 py-1.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white font-extrabold text-xs flex items-center gap-1 shrink-0 cursor-pointer transition-all border border-zinc-700"
+            title="토론 시간 60초 연장"
           >
-            <FastForward className="w-3.5 h-3.5 fill-current stroke-none" />
-            <span>투표 개시</span>
+            <Clock className="w-3.5 h-3.5 text-sky-400" />
+            <span>+60초</span>
           </button>
-        )}
+
+          {isHost && (
+            <button
+              onClick={onSkipPhase}
+              className="px-3 py-1.5 rounded-xl bg-white hover:bg-zinc-200 text-black font-extrabold text-xs flex items-center gap-1 shrink-0 cursor-pointer transition-all shadow-md"
+              title="즉시 투표 개시"
+            >
+              <FastForward className="w-3.5 h-3.5 fill-current stroke-none" />
+              <span>투표 개시</span>
+            </button>
+          )}
+        </div>
       </div>
+
+      {extendedTime > 0 && (
+        <div className="p-2.5 rounded-xl bg-black border border-zinc-800 text-xs font-bold text-sky-300 flex items-center justify-between">
+          <span>승객 요청으로 토론 시간이 연장되었습니다.</span>
+          <span className="font-mono text-white">+{extendedTime}초 추가됨</span>
+        </div>
+      )}
 
       {/* Incident Result Card */}
       <div className="bg-zinc-900 p-4 rounded-2xl border border-zinc-800 space-y-3 shadow-xl">
@@ -92,6 +112,9 @@ export const DayScreen: React.FC<DayScreenProps> = ({
           </div>
         )}
       </div>
+
+      {/* Cabin Seat Map */}
+      <SeatMap players={players} myPlayerId={myPlayerId} />
 
       {/* Alive Passenger Grid */}
       <div className="space-y-3">

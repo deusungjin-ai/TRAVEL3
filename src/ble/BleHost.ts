@@ -84,7 +84,7 @@ export class BleHost {
 
       const handlers = this.packetListeners.get(msgType);
       if (handlers) {
-        handlers.forEach((handler) => handler(senderId, payload));
+        handlers?.forEach((handler) => handler(senderId, payload));
       }
     }
   }

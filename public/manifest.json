@@ -1,6 +1,6 @@
 {
-  "short_name": "SkyMode",
-  "name": "SkyMode — Inflight Cockpit Mafia Game",
+  "short_name": "하늘벗",
+  "name": "하늘벗 — 기내 오프라인 소셜 추리 게임",
   "icons": [
     {
       "src": "pwa-192x192.png",
@@ -17,6 +17,6 @@
   "background_color": "#0A0E1A",
   "theme_color": "#8B263E",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "description": "Offline In-flight BLE Multiplayer & Airplay Aviation Cockpit Game"
 }

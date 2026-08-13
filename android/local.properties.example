@@ -1,0 +1,13 @@
+## This file is used by Android Studio & Gradle to locate the Android SDK.
+# Replace the path below with the exact location of your Android SDK on your machine:
+#
+# Mac Example:
+# sdk.dir=/Users/YOUR_USER_NAME/Library/Android/sdk
+#
+# Windows Example:
+# sdk.dir=C\:\\Users\\YOUR_USER_NAME\\AppData\\Local\\Android\\Sdk
+#
+# Linux Example:
+# sdk.dir=/home/YOUR_USER_NAME/Android/Sdk
+
+sdk.dir=/Users/USER/Library/Android/sdk

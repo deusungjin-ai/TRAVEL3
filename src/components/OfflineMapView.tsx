@@ -139,7 +139,7 @@ export const OfflineMapView: React.FC<OfflineMapViewProps> = ({
 
   // 2. Filter landmarks within visible horizon and apply category filter with fast bounding-box culling
   const visibleLandmarksWithDistance = useMemo(() => {
-    const allLandmarks = landmarksData as Landmark[];
+    const allLandmarks = (Array.isArray(landmarksData) ? landmarksData : (landmarksData as any)?.default || []) as Landmark[];
     const result: LandmarkWithDistance[] = [];
 
     // Pre-filtering bound box (approx 500km around user / map center) to prevent trigonometric overhead
@@ -364,7 +364,7 @@ export const OfflineMapView: React.FC<OfflineMapViewProps> = ({
       ctx.lineWidth = 3;
       ctx.setLineDash([8, 5]);
 
-      waypoints.forEach((wp, idx) => {
+      (waypoints || []).forEach((wp, idx) => {
         const px = lonToX(wp.lng + waypointsShift, zoom) + offsetX;
         const py = latToY(wp.lat, zoom) + offsetY;
         if (idx === 0) ctx.moveTo(px, py);
@@ -437,7 +437,7 @@ export const OfflineMapView: React.FC<OfflineMapViewProps> = ({
       ctx.stroke();
 
       // Draw individual runways according to their specific heading and length
-      spec.runways.forEach((rw) => {
+      (spec?.runways || []).forEach((rw) => {
         const rwLenPx = Math.max(24, rw.lengthMeters / metersPerPx);
         const rwWidthPx = Math.max(3, rw.widthMeters / metersPerPx);
         const rwOffsetX = (rw.offsetXMs || 0) / metersPerPx;
@@ -582,7 +582,7 @@ export const OfflineMapView: React.FC<OfflineMapViewProps> = ({
     drawAirportMarkerAt(destAirport, '도착', '#0284c7', destPx, destPy);
 
     // 5. Draw Landmarks Markers with EMOJIS!
-    visibleLandmarksWithDistance.forEach((lm) => {
+    (visibleLandmarksWithDistance || []).forEach((lm) => {
       const normLmLng = normalizeLng(lm.lng, centerLng);
       const px = lonToX(normLmLng, zoom) + offsetX;
       const py = latToY(lm.lat, zoom) + offsetY;

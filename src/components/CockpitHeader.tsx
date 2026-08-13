@@ -55,7 +55,7 @@ export const CockpitHeader: React.FC<CockpitHeaderProps> = ({
   return (
     <>
       <header className="sticky top-0 z-40 w-full bg-black/95 border-b border-zinc-800 px-2 sm:px-6 py-2.5 backdrop-blur-xl select-none">
-        <div className="max-w-md md:max-w-2xl lg:max-w-4xl xl:max-w-5xl mx-auto flex items-center justify-between gap-1.5 min-w-0">
+        <div className="w-full max-w-xl md:max-w-3xl lg:max-w-5xl xl:max-w-6xl mx-auto flex items-center justify-between gap-1.5 min-w-0">
           {/* Brand & Flight Session Code */}
           <div className="flex items-center gap-1.5 shrink-0">
             <button

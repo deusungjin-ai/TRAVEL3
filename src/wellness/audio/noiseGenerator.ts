@@ -304,7 +304,7 @@ class NoiseGenerator {
     const masterGain = ctx.createGain();
     masterGain.gain.setValueAtTime(initialVolume * 0.25, ctx.currentTime);
 
-    freqs.forEach((f) => {
+    (freqs || []).forEach((f) => {
       const osc = ctx.createOscillator();
       osc.type = 'triangle';
       osc.frequency.setValueAtTime(f, ctx.currentTime);
@@ -324,7 +324,7 @@ class NoiseGenerator {
       gainNode: masterGain,
       stop: () => {
         try {
-          oscs.forEach((o) => {
+          (oscs || []).forEach((o) => {
             o.stop();
             o.disconnect();
           });
@@ -352,7 +352,7 @@ class NoiseGenerator {
   }
 
   public stopAll(): void {
-    this.activeNodes.forEach((node) => {
+    this.activeNodes?.forEach((node) => {
       node.stop();
     });
     this.activeNodes.clear();

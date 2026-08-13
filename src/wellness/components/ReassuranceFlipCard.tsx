@@ -43,20 +43,20 @@ export const ReassuranceFlipCard: React.FC = () => {
   };
 
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-4 text-slate-100 shadow-xl">
-      <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+    <div className="relative overflow-hidden bg-black/90 backdrop-blur-2xl border border-zinc-800/80 rounded-2xl p-5 space-y-4 text-zinc-100 shadow-xl">
+      <div className="flex items-center justify-between border-b border-zinc-800 pb-3 relative z-10">
         <div className="flex items-center gap-2">
           <ShieldCheck className="w-5 h-5 text-sky-400" />
-          <h3 className="text-base font-bold text-slate-100">
+          <h3 className="text-base font-bold text-white tracking-tight">
             비행 안전 상식
           </h3>
         </div>
-        <span className="text-[11px] text-slate-400">
+        <span className="text-[11px] font-mono text-zinc-500">
           카드를 클릭하여 확인
         </span>
       </div>
 
-      <div className="grid grid-cols-1 gap-2.5">
+      <div className="grid grid-cols-1 gap-2.5 relative z-10">
         {REASSURANCE_CARDS.map((card) => {
           const isFlipped = !!flippedIds[card.id];
 
@@ -64,26 +64,26 @@ export const ReassuranceFlipCard: React.FC = () => {
             <div
               key={card.id}
               onClick={() => toggleFlip(card.id)}
-              className={`p-3.5 rounded-xl border transition-all cursor-pointer relative min-h-[90px] flex flex-col justify-between ${
+              className={`p-4 rounded-xl border transition-all cursor-pointer relative min-h-[90px] flex flex-col justify-between ${
                 isFlipped
-                  ? 'bg-slate-800/90 border-sky-600/50 text-slate-100'
-                  : 'bg-slate-800/40 border-slate-800 hover:border-slate-700 text-slate-300'
+                  ? 'bg-zinc-900 border-zinc-700 text-white'
+                  : 'bg-zinc-950/80 border-zinc-800/80 hover:border-zinc-700 text-zinc-300'
               }`}
             >
               <div className="flex items-center justify-between text-[11px] font-medium text-sky-400 mb-1">
                 <span>{card.category}</span>
-                <span className="flex items-center gap-1 text-slate-500">
-                  <RotateCw className="w-3 h-3" />
+                <span className="flex items-center gap-1 text-zinc-500 font-mono">
+                  <RotateCw className="w-3 h-3 text-sky-400" />
                   <span>{isFlipped ? '질문' : '답변'}</span>
                 </span>
               </div>
 
               {isFlipped ? (
-                <p className="text-xs text-slate-200 leading-relaxed font-normal pt-1">
+                <p className="text-xs text-zinc-300 leading-relaxed font-normal pt-1">
                   {card.backFact}
                 </p>
               ) : (
-                <p className="text-xs font-semibold text-slate-100 leading-snug pt-1">
+                <p className="text-xs font-semibold text-white leading-snug pt-1">
                   Q. {card.frontTitle}
                 </p>
               )}

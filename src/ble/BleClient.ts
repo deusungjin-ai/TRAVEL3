@@ -77,7 +77,7 @@ export class BleClient {
 
   private setConnectionState(state: 'connected' | 'reconnecting' | 'disconnected', attempts = 0) {
     this.connectionState = state;
-    this.connectionStateListeners.forEach((listener) => listener(state, attempts));
+    this.connectionStateListeners?.forEach((listener) => listener(state, attempts));
   }
 
   public onConnectionStateChange(listener: (state: 'connected' | 'reconnecting' | 'disconnected', attempts?: number) => void): void {
@@ -111,7 +111,7 @@ export class BleClient {
       this.setConnectionState('disconnected');
       const handlers = this.packetListeners.get(MsgType.ROOM_CLOSED);
       if (handlers) {
-        handlers.forEach((h) => h({ reason: JoinRejectReason.JOIN_REJECT_DISCONNECTED }));
+        handlers?.forEach((h) => h({ reason: JoinRejectReason.JOIN_REJECT_DISCONNECTED }));
       }
       this.currentHostId = null;
       this.lastHostHeartbeatTime = 0;
@@ -175,7 +175,7 @@ export class BleClient {
 
         const handlers = this.packetListeners.get(msgType);
         if (handlers) {
-          handlers.forEach((h) => h(payload));
+          handlers?.forEach((h) => h(payload));
         }
       }
       return;
@@ -196,7 +196,7 @@ export class BleClient {
 
         const handlers = this.packetListeners.get(msgType);
         if (handlers) {
-          handlers.forEach((h) => h(payload));
+          handlers?.forEach((h) => h(payload));
         }
       }
     }
@@ -218,7 +218,7 @@ export class BleClient {
       if (!this.isScanning) return;
       const now = Date.now();
       let changed = false;
-      this.discoveredRooms.forEach((entry, sessionId) => {
+      this.discoveredRooms?.forEach((entry, sessionId) => {
         if (now - entry.lastSeen > PROTOCOL_LIMITS.STALE_BEACON_TIMEOUT_MS) {
           this.discoveredRooms.delete(sessionId);
           changed = true;
@@ -250,7 +250,7 @@ export class BleClient {
       .map((entry) => entry.session);
 
     const roomList = activeEntries.sort((a, b) => b.rssi - a.rssi);
-    this.scanListeners.forEach((listener) => listener(roomList));
+    this.scanListeners?.forEach((listener) => listener(roomList));
   }
 
   /**

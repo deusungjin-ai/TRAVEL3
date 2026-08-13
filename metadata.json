@@ -1,5 +1,5 @@
 {
-  "name": "SkyMode",
+  "name": "하늘벗",
   "description": "An aviation-themed party game with cockpit HUD, secret roles, night actions, and emergency voting.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

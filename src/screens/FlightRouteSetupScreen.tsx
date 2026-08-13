@@ -1,11 +1,29 @@
-import React, { useState } from 'react';
+import React, { useState, useMemo } from 'react';
 import { Airport, FlightSchedule } from '../types';
 import { RoutePresetList } from '../components/RoutePresetList';
 import { AirportPicker } from '../components/AirportPicker';
+import { FlightRouteMap } from '../components/FlightRouteMap';
 import { estimateFlightDurationMs } from '../flight/durationEstimate';
 import { calculateHaversineDistance } from '../navigation/haversine';
 import { createDepartNowUtcMs } from '../flight/progressEstimator';
-import { Plane, RotateCcw, ArrowRight, Settings, Clock, Navigation, MapPin, Calendar } from 'lucide-react';
+import { AIRCRAFT_MODELS, getAircraftModel } from '../data/aircraftModels';
+import {
+  Plane,
+  RotateCcw,
+  ArrowRight,
+  Search,
+  Clock,
+  MapPin,
+  Check,
+  ChevronDown,
+  ChevronUp,
+  Filter,
+  SlidersHorizontal,
+  Ticket,
+  Compass,
+  ArrowLeftRight,
+  Sparkles,
+} from 'lucide-react';
 import { AdMobBridge } from '../services/admobBridge';
 
 interface FlightRouteSetupScreenProps {
@@ -19,24 +37,48 @@ export const FlightRouteSetupScreen: React.FC<FlightRouteSetupScreenProps> = ({
   onUpdateSchedule,
   onStartTracking,
 }) => {
-  const [isAirportPickerOpen, setIsAirportPickerOpen] = useState(false);
-  const [flightNumber, setFlightNumber] = useState(currentSchedule.flightNumber);
+  const [isAirportPickerOpen, setIsAirportPickerOpen] = useState(true);
+  const [flightNumberInput, setFlightNumberInput] = useState(currentSchedule.flightNumber || 'KE703');
+  const [selectedAircraftId, setSelectedAircraftId] = useState<string>(
+    currentSchedule.aircraftModel || 'b787'
+  );
+  const [manufacturerFilter, setManufacturerFilter] = useState<'ALL' | 'Boeing' | 'Airbus'>('ALL');
+  const [isAircraftListExpanded, setIsAircraftListExpanded] = useState(false);
 
-  // Time picker input state (HH:MM) - start empty per user request
-  const [departureTimeInput, setDepartureTimeInput] = useState('');
+  // Departure Time picker input state (HH:MM)
+  const [departureTimeInput, setDepartureTimeInput] = useState(() => {
+    if (currentSchedule.departureUtcMs) {
+      const d = new Date(currentSchedule.departureUtcMs);
+      return `${String(d.getHours()).padStart(2, '0')}:${String(d.getMinutes()).padStart(2, '0')}`;
+    }
+    const now = new Date();
+    return `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+  });
 
-  const handleSelectPresetRoute = (origin: Airport, destination: Airport, fNum: string) => {
+  const activeAircraft = getAircraftModel(selectedAircraftId);
+
+  const handleSelectPresetRoute = (
+    origin: Airport,
+    destination: Airport,
+    fNum: string,
+    aircraftModel?: string
+  ) => {
+    const targetAircraft = aircraftModel || selectedAircraftId;
     const estimatedDurationMs = estimateFlightDurationMs(
       origin.lat,
       origin.lng,
       destination.lat,
-      destination.lng
+      destination.lng,
+      targetAircraft
     );
 
-    setFlightNumber(fNum);
+    setFlightNumberInput(fNum);
+    setSelectedAircraftId(targetAircraft);
+
     onUpdateSchedule({
       ...currentSchedule,
       flightNumber: fNum,
+      aircraftModel: targetAircraft,
       origin,
       destination,
       totalDurationMs: estimatedDurationMs,
@@ -46,11 +88,13 @@ export const FlightRouteSetupScreen: React.FC<FlightRouteSetupScreenProps> = ({
   };
 
   const handleSelectRouteFromPicker = (origin: Airport, destination: Airport) => {
+    const targetAircraft = currentSchedule.aircraftModel || selectedAircraftId;
     const estimatedDurationMs = estimateFlightDurationMs(
       origin.lat,
       origin.lng,
       destination.lat,
-      destination.lng
+      destination.lng,
+      targetAircraft
     );
 
     onUpdateSchedule({
@@ -63,10 +107,56 @@ export const FlightRouteSetupScreen: React.FC<FlightRouteSetupScreenProps> = ({
     });
   };
 
+  const handleSwapAirports = () => {
+    const origin = currentSchedule.destination;
+    const destination = currentSchedule.origin;
+    const targetAircraft = currentSchedule.aircraftModel || selectedAircraftId;
+    const estimatedDurationMs = estimateFlightDurationMs(
+      origin.lat,
+      origin.lng,
+      destination.lat,
+      destination.lng,
+      targetAircraft
+    );
+
+    onUpdateSchedule({
+      ...currentSchedule,
+      origin,
+      destination,
+      totalDurationMs: estimatedDurationMs,
+    });
+  };
+
+  const handleFlightNumberChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const val = e.target.value.toUpperCase();
+    setFlightNumberInput(val);
+    onUpdateSchedule({
+      ...currentSchedule,
+      flightNumber: val || 'KE703',
+    });
+  };
+
+  const handleAircraftChange = (modelId: string) => {
+    setSelectedAircraftId(modelId);
+    const newDurationMs = estimateFlightDurationMs(
+      currentSchedule.origin.lat,
+      currentSchedule.origin.lng,
+      currentSchedule.destination.lat,
+      currentSchedule.destination.lng,
+      modelId
+    );
+    onUpdateSchedule({
+      ...currentSchedule,
+      aircraftModel: modelId,
+      totalDurationMs: newDurationMs,
+    });
+  };
+
   const handleDepartNow = () => {
     const nowUtc = createDepartNowUtcMs();
     const now = new Date(nowUtc);
-    setDepartureTimeInput(`${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`);
+    const timeStr = `${String(now.getHours()).padStart(2, '0')}:${String(now.getMinutes()).padStart(2, '0')}`;
+    setDepartureTimeInput(timeStr);
 
     onUpdateSchedule({
       ...currentSchedule,
@@ -98,7 +188,7 @@ export const FlightRouteSetupScreen: React.FC<FlightRouteSetupScreenProps> = ({
     }
   };
 
-  // Calculate Great Circle Distance in km
+  // Distance calculation
   const totalDistanceKm = Math.round(
     calculateHaversineDistance(
       currentSchedule.origin.lat,
@@ -107,238 +197,424 @@ export const FlightRouteSetupScreen: React.FC<FlightRouteSetupScreenProps> = ({
       currentSchedule.destination.lng
     )
   );
+  const totalDistanceNm = Math.round(totalDistanceKm * 0.539957);
 
   const totalMinutes = Math.round(currentSchedule.totalDurationMs / (1000 * 60));
   const hours = Math.floor(totalMinutes / 60);
   const mins = totalMinutes % 60;
 
+  // Arrival ETA calculation
+  let etaString = '--:--';
+  if (departureTimeInput) {
+    const [h, m] = departureTimeInput.split(':').map(Number);
+    const depMin = (isNaN(h) ? 0 : h) * 60 + (isNaN(m) ? 0 : m);
+    const arrMin = (depMin + totalMinutes) % (24 * 60);
+    const arrH = Math.floor(arrMin / 60);
+    const arrM = arrMin % 60;
+    const dayOffset = Math.floor((depMin + totalMinutes) / (24 * 60));
+    etaString = `${String(arrH).padStart(2, '0')}:${String(arrM).padStart(2, '0')}${
+      dayOffset > 0 ? ` (+${dayOffset})` : ''
+    }`;
+  }
+
+  // Filter aircraft models by manufacturer tab
+  const filteredAircraftModels = useMemo(() => {
+    return AIRCRAFT_MODELS.filter((m) => {
+      if (manufacturerFilter === 'ALL') return true;
+      return m.manufacturer === manufacturerFilter;
+    });
+  }, [manufacturerFilter]);
+
   return (
-    <div className="bg-white border-2 border-slate-300 rounded-3xl shadow-xl font-sans text-slate-900 select-none overflow-hidden animate-fadeIn space-y-0">
-      <div className="p-4 sm:p-5 space-y-4">
-        {/* Header Title with Step 1 Banner */}
-        <div className="border-b-2 border-slate-200 pb-3 space-y-2">
-          <div className="bg-amber-100 border border-amber-300 p-2.5 rounded-xl flex items-center gap-2 text-amber-900 text-xs font-black">
-            <span className="bg-amber-500 text-white text-[10px] px-2 py-0.5 rounded font-mono shrink-0">1단계 필수</span>
-            <span className="break-keep">데이터 지도앱 이용 전, 비행 노선과 이륙시간을 먼저 설정해 주세요!</span>
-          </div>
+    <div className="w-full max-w-xl md:max-w-2xl lg:max-w-3xl mx-auto space-y-4 font-sans select-none animate-fadeIn pb-12 px-2 sm:px-4">
+      {/* 0. INTERACTIVE FLIGHT ROUTE MAP (시각적 노선 지도) */}
+      <FlightRouteMap
+        origin={currentSchedule.origin}
+        destination={currentSchedule.destination}
+        flightNumber={flightNumberInput}
+        aircraftName={activeAircraft.name}
+      />
 
-          <div className="flex items-center justify-between pt-1 gap-2">
-            <div className="flex items-center gap-2.5 min-w-0">
-              <Plane className="w-5 h-5 text-blue-600 stroke-[2.5] shrink-0" />
-              <div className="min-w-0">
-                <h2 className="text-base font-black tracking-tight text-blue-950 truncate">비행 노선 및 이륙시간 설정</h2>
-                <p className="text-[11px] text-slate-600 font-bold break-keep">노선(출발지/도착지) 및 이륙시간을 지정한 후 레이더 지도로 이동합니다.</p>
+      {/* 1. AUTHENTIC SLEEK AIRLINE BOARDING PASS TICKET */}
+      <div className="bg-white text-zinc-900 rounded-2xl sm:rounded-3xl shadow-2xl border border-zinc-300 relative overflow-hidden font-mono select-none">
+        {/* Top Header Strip: Airline Branding & Search Button */}
+        <div className="bg-slate-950 text-white px-3.5 sm:px-5 py-2.5 flex items-center justify-between gap-2 border-b-2 border-amber-400">
+          <div className="flex items-center gap-2 min-w-0">
+            <div className="min-w-0">
+              <div className="flex items-center gap-1.5 flex-wrap">
+                <span className="text-xs sm:text-sm font-black tracking-wider text-white uppercase font-mono whitespace-nowrap">
+                  SKYMODE AIR
+                </span>
+                <span className="text-[9px] bg-amber-400 text-black font-black px-1.5 py-0.5 rounded uppercase tracking-wider font-sans shrink-0">
+                  FIRST CLASS
+                </span>
               </div>
+              <span className="text-[9px] text-zinc-400 tracking-wider font-sans uppercase block truncate">
+                BOARDING PASS • 탑승권
+              </span>
             </div>
-
-            <button
-              onClick={() => setIsAirportPickerOpen(true)}
-              className="px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white border border-blue-800 text-xs font-black flex items-center gap-1.5 cursor-pointer transition-all active:scale-95 shrink-0 shadow-sm"
-            >
-              <Settings className="w-3.5 h-3.5" />
-              <span>공항 변경/검색</span>
-            </button>
           </div>
+
+          <button
+            type="button"
+            onClick={() => setIsAirportPickerOpen(true)}
+            className="px-2.5 py-1.5 bg-blue-600 hover:bg-blue-500 text-white active:scale-95 rounded-lg text-xs font-sans font-extrabold flex items-center gap-1 transition-all cursor-pointer shadow-xs border border-blue-400 shrink-0 whitespace-nowrap"
+          >
+            <Search className="w-3.5 h-3.5 shrink-0" />
+            <span>공항/노선 검색</span>
+          </button>
         </div>
 
-        {/* Boarding Pass Ticket Card Design */}
-        <div className="relative bg-gradient-to-br from-blue-900 via-blue-950 to-slate-900 text-white border-2 border-blue-900 rounded-2xl shadow-2xl overflow-hidden p-4 sm:p-5 space-y-4">
-          {/* Ticket Header Bar */}
-          <div className="flex items-center justify-between border-b border-blue-800/80 pb-3">
-            <div className="flex items-center gap-2">
-              <span className="px-2 py-0.5 bg-blue-500 text-slate-950 font-black text-[10px] uppercase tracking-wider rounded-sm">
-                BOARDING PASS / 탑승권
-              </span>
-              <span className="font-mono text-xs font-bold text-blue-300">SKYMODE AIRWAYS</span>
-            </div>
-            <div className="flex items-center gap-3 font-mono text-xs">
-              <span className="text-blue-300">FLIGHT: <strong className="text-amber-400 font-black">{currentSchedule.flightNumber}</strong></span>
-              <span className="text-blue-300 hidden sm:inline">CLASS: <strong className="text-white font-black">FIRST</strong></span>
-            </div>
-          </div>
-
-          {/* Clickable Origin / Flight Arrow / Clickable Destination Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-7 gap-3 items-center">
-            {/* Origin Airport Interactive Card (Col 3) */}
-            <div
+        {/* Main Ticket Surface (Single Clean Surface) */}
+        <div className="p-4 sm:p-5 space-y-4 bg-gradient-to-b from-slate-50/80 to-white">
+          {/* Main Flight Route Section */}
+          <div className="flex items-center justify-between gap-2">
+            {/* Origin */}
+            <button
+              type="button"
               onClick={() => setIsAirportPickerOpen(true)}
-              className="md:col-span-3 bg-blue-900/60 hover:bg-blue-800/80 border-2 border-blue-400/50 hover:border-amber-400 p-3.5 rounded-xl cursor-pointer transition-all group relative overflow-hidden active:scale-[0.98]"
+              className="flex-1 text-left group cursor-pointer min-w-0"
             >
-              <div className="flex justify-between items-start mb-1">
-                <span className="text-[10px] text-blue-300 font-extrabold uppercase tracking-wider flex items-center gap-1">
-                  <MapPin className="w-3 h-3 text-amber-400" />
-                  출발 공항 (ORIGIN)
-                </span>
-                <span className="text-[10px] bg-amber-400 text-slate-950 font-black px-1.5 py-0.5 rounded group-hover:scale-105 transition-transform">
-                  공항 변경 ✈️
-                </span>
-              </div>
-              <span className="font-mono text-3xl font-black text-amber-400 block tracking-tight group-hover:text-amber-300">
+              <span className="text-[10px] font-bold text-zinc-400 uppercase tracking-widest font-sans block">FROM / 출발지</span>
+              <div className="text-3xl sm:text-4xl font-black text-zinc-900 group-hover:text-blue-600 transition-colors tracking-tight font-mono my-0.5">
                 {currentSchedule.origin.iata}
-              </span>
-              <span className="text-xs font-black text-white block truncate mt-0.5">
+              </div>
+              <div className="text-xs font-black text-zinc-800 truncate font-sans">
                 {currentSchedule.origin.name}
+              </div>
+              <div className="text-[10px] text-zinc-500 font-sans truncate">
+                {currentSchedule.origin.city}
+              </div>
+            </button>
+
+            {/* Flight Graphic Divider */}
+            <div className="flex flex-col items-center justify-center shrink-0 px-2 text-center">
+              <span className="text-[10px] font-black text-blue-700 bg-blue-50 px-2 py-0.5 rounded-full border border-blue-200 font-sans whitespace-nowrap">
+                {hours > 0 ? `${hours}시간 ` : ''}{mins}분
               </span>
-              <span className="text-[11px] text-blue-200 block font-medium">
-                {currentSchedule.origin.city}, {currentSchedule.origin.country}
+
+              <div className="flex items-center gap-1 my-1">
+                <div className="w-4 sm:w-8 border-t-2 border-dashed border-zinc-300" />
+                <button
+                  type="button"
+                  onClick={handleSwapAirports}
+                  title="출발지/도착지 바꿈"
+                  className="w-6 h-6 bg-zinc-900 hover:bg-blue-600 text-white rounded-full flex items-center justify-center active:scale-90 transition-all cursor-pointer shadow-xs"
+                >
+                  <ArrowLeftRight className="w-3 h-3" />
+                </button>
+                <div className="w-4 sm:w-8 border-t-2 border-dashed border-zinc-300" />
+              </div>
+
+              <span className="text-[10px] font-bold text-zinc-400 font-mono">
+                {totalDistanceKm.toLocaleString()} KM
               </span>
             </div>
 
-            {/* Flight Direction & Duration (Col 1) */}
-            <div className="md:col-span-1 flex flex-col items-center justify-center space-y-1 py-1">
-              <span className="font-mono text-[11px] text-blue-200 font-bold whitespace-nowrap">
-                {hours > 0 ? `${hours}h ` : ''}{mins}m
-              </span>
-              <div className="w-full flex items-center justify-center gap-1 text-amber-400">
-                <div className="h-[2px] bg-blue-400/50 flex-1"></div>
-                <Plane className="w-4 h-4 transform rotate-90 shrink-0 text-amber-400" />
-                <div className="h-[2px] bg-blue-400/50 flex-1"></div>
-              </div>
-              <span className="font-mono text-[10px] text-blue-300 font-semibold">
-                {totalDistanceKm.toLocaleString()} km
-              </span>
-            </div>
-
-            {/* Destination Airport Interactive Card (Col 3) */}
-            <div
-              onClick={() => setIsAirportPickerOpen(true)}
-              className="md:col-span-3 bg-blue-900/60 hover:bg-blue-800/80 border-2 border-blue-400/50 hover:border-amber-400 p-3.5 rounded-xl cursor-pointer transition-all group relative overflow-hidden active:scale-[0.98]"
-            >
-              <div className="flex justify-between items-start mb-1">
-                <span className="text-[10px] text-blue-300 font-extrabold uppercase tracking-wider flex items-center gap-1">
-                  <Navigation className="w-3 h-3 text-sky-400" />
-                  도착 공항 (DESTINATION)
-                </span>
-                <span className="text-[10px] bg-sky-400 text-slate-950 font-black px-1.5 py-0.5 rounded group-hover:scale-105 transition-transform">
-                  공항 변경 ✈️
-                </span>
-              </div>
-              <span className="font-mono text-3xl font-black text-sky-300 block tracking-tight group-hover:text-white">
-                {currentSchedule.destination.iata}
-              </span>
-              <span className="text-xs font-black text-white block truncate mt-0.5">
-                {currentSchedule.destination.name}
-              </span>
-              <span className="text-[11px] text-blue-200 block font-medium">
-                {currentSchedule.destination.city}, {currentSchedule.destination.country}
-              </span>
-            </div>
-          </div>
-
-          {/* Ticket Perforation Dashed Line & Side Notches */}
-          <div className="relative flex items-center my-2">
-            <div className="absolute -left-7 w-5 h-5 bg-white border-r-2 border-slate-300 rounded-full"></div>
-            <div className="w-full border-b-2 border-dashed border-blue-700/70"></div>
-            <div className="absolute -right-7 w-5 h-5 bg-white border-l-2 border-slate-300 rounded-full"></div>
-          </div>
-
-          {/* Ticket Bottom Stub & Barcode */}
-          <div className="flex flex-wrap items-center justify-between gap-3 pt-1 text-xs">
-            <div className="flex items-center gap-4 font-mono">
-              <div>
-                <span className="text-[9px] text-blue-300 block">PASSENGER</span>
-                <span className="font-black text-white text-xs">VIP PASSENGER</span>
-              </div>
-              <div>
-                <span className="text-[9px] text-blue-300 block">GATE / SEAT</span>
-                <span className="font-black text-amber-400 text-xs">A12 / 14F</span>
-              </div>
-              <div>
-                <span className="text-[9px] text-blue-300 block">DEPARTURE STATUS</span>
-                <span className="font-black text-emerald-400 text-xs">
-                  {departureTimeInput ? `${departureTimeInput} 이륙 확정` : '이륙시간 대기중'}
-                </span>
-              </div>
-            </div>
-
-            {/* Flight Barcode Visual */}
-            <div className="bg-white p-2 rounded flex flex-col items-center justify-center shrink-0">
-              <div className="flex gap-[2px] h-6 items-center">
-                {[2,1,3,1,2,4,1,2,3,1,2,1,3,2,1,4,1,2].map((w, idx) => (
-                  <div key={idx} className="bg-slate-900 h-full" style={{ width: `${w * 1.5}px` }}></div>
-                ))}
-              </div>
-              <span className="font-mono text-[8px] text-slate-800 font-bold tracking-widest mt-0.5">
-                *{currentSchedule.origin.iata}-{currentSchedule.destination.iata}*
-              </span>
-            </div>
-          </div>
-        </div>
-
-        {/* Quick Preset Routes */}
-        <div className="space-y-1.5">
-          <span className="text-xs font-black text-blue-900 block tracking-wide">인기 추천 노선 빠른 선택</span>
-          <RoutePresetList
-            onSelectPresetRoute={handleSelectPresetRoute}
-            activeOriginIata={currentSchedule.origin.iata}
-            activeDestIata={currentSchedule.destination.iata}
-          />
-        </div>
-
-        {/* Departure Time Setup Controls */}
-        <div className="bg-blue-50 border-2 border-blue-300 p-3.5 space-y-2.5">
-          <div className="flex items-center justify-between border-b border-blue-200 pb-2">
-            <span className="text-xs font-black text-blue-950 flex items-center gap-1.5">
-              <Clock className="w-4 h-4 text-blue-600" />
-              <span>실제 이륙시간 설정 (필수)</span>
-            </span>
+            {/* Destination */}
             <button
-              onClick={handleDepartNow}
-              className="px-2.5 py-1 bg-white hover:bg-blue-100 text-blue-900 border border-blue-300 text-xs font-mono font-black flex items-center gap-1 cursor-pointer transition-all active:scale-95 shadow-sm"
+              type="button"
+              onClick={() => setIsAirportPickerOpen(true)}
+              className="flex-1 text-right group cursor-pointer min-w-0"
             >
-              <RotateCcw className="w-3 h-3 text-blue-600" />
-              <span>지금 이륙 (현재 시각 적용)</span>
+              <span className="text-[10px] font-bold text-zinc-400 uppercase tracking-widest font-sans block">TO / 도착지</span>
+              <div className="text-3xl sm:text-4xl font-black text-zinc-900 group-hover:text-blue-600 transition-colors tracking-tight font-mono my-0.5">
+                {currentSchedule.destination.iata}
+              </div>
+              <div className="text-xs font-black text-zinc-800 truncate font-sans">
+                {currentSchedule.destination.name}
+              </div>
+              <div className="text-[10px] text-zinc-500 font-sans truncate">
+                {currentSchedule.destination.city}
+              </div>
             </button>
           </div>
 
-          <div className="flex flex-col sm:flex-row sm:items-center gap-3">
-            <div className="flex-1 space-y-1">
-              <label className="text-[11px] font-bold text-slate-700 block">
-                이륙시각 (HH:MM): {departureTimeInput ? <span className="text-blue-700 font-black">({departureTimeInput})</span> : <span className="text-amber-600 font-bold">(미설정시 현재 시각으로 자동 적용)</span>}
-              </label>
+          {/* Ticket Information Bar (Horizontal Integrated Columns) */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-2 border-t border-zinc-200 text-xs">
+            {/* Passenger */}
+            <div>
+              <span className="text-[9px] font-bold text-zinc-400 uppercase tracking-wider block font-sans">PASSENGER</span>
+              <span className="font-extrabold text-zinc-900 font-mono truncate block">CAPTAIN</span>
+            </div>
+
+            {/* Aircraft */}
+            <div>
+              <span className="text-[9px] font-bold text-zinc-400 uppercase tracking-wider block font-sans">AIRCRAFT</span>
+              <span className="font-extrabold text-zinc-900 font-mono truncate block">{activeAircraft.name}</span>
+            </div>
+
+            {/* Gate / Seat */}
+            <div>
+              <span className="text-[9px] font-bold text-zinc-400 uppercase tracking-wider block font-sans">GATE / SEAT</span>
+              <span className="font-extrabold text-zinc-900 font-mono truncate block">GATE A3 • 01A</span>
+            </div>
+
+            {/* Flight No (Editable) */}
+            <div>
+              <span className="text-[9px] font-bold text-zinc-400 uppercase tracking-wider block font-sans">FLIGHT NO</span>
+              <input
+                type="text"
+                value={flightNumberInput}
+                onChange={handleFlightNumberChange}
+                maxLength={8}
+                className="w-full bg-zinc-100 border border-zinc-300 focus:border-zinc-900 font-mono font-black text-xs px-1.5 py-0.5 rounded outline-none uppercase tracking-wider text-left"
+              />
+            </div>
+          </div>
+
+          {/* Time Controls Bar */}
+          <div className="grid grid-cols-2 gap-2 pt-2 border-t border-zinc-200">
+            {/* Departure Time Field */}
+            <div className="bg-zinc-50 p-2 rounded-lg border border-zinc-200 flex flex-col gap-1">
+              <div className="flex items-center justify-between font-sans">
+                <span className="text-[10px] font-black text-zinc-600 flex items-center gap-1">
+                  <Clock className="w-3 h-3 text-zinc-800" />
+                  이륙 시각 (DEPARTURE)
+                </span>
+                <button
+                  type="button"
+                  onClick={handleDepartNow}
+                  className="px-1.5 py-0.5 bg-black hover:bg-zinc-800 text-white rounded text-[9px] font-bold transition-all cursor-pointer"
+                >
+                  지금
+                </button>
+              </div>
               <input
                 type="time"
                 value={departureTimeInput}
                 onChange={handleTimeChange}
-                placeholder="HH:MM"
-                className="w-full bg-white border-2 border-slate-300 px-3 py-1.5 font-mono text-sm font-black text-blue-950 outline-none focus:border-blue-600"
+                className="w-full font-mono text-sm font-black text-zinc-900 bg-white border border-zinc-300 rounded px-2 py-0.5 text-center outline-none"
               />
             </div>
 
-            <div className="flex-1 space-y-1">
-              <label className="text-[11px] font-bold text-slate-700 block">예상 비행 소요시간:</label>
-              <div className="bg-white border-2 border-slate-300 px-3 py-1.5 font-mono text-sm font-black text-blue-700">
-                {hours > 0 ? `${hours}시간 ` : ''}{mins}분 ({totalDistanceKm.toLocaleString()} km)
+            {/* Arrival ETA Field */}
+            <div className="bg-zinc-50 p-2 rounded-lg border border-zinc-200 flex flex-col gap-1">
+              <div className="flex items-center justify-between font-sans">
+                <span className="text-[10px] font-black text-zinc-600 flex items-center gap-1">
+                  <Compass className="w-3 h-3 text-zinc-800" />
+                  도착 예정 (EST. ARRIVAL)
+                </span>
+                <span className="text-[9px] font-mono text-blue-700 bg-blue-100 px-1 rounded font-bold">ETA</span>
+              </div>
+              <div className="w-full font-mono text-sm font-black text-blue-700 bg-blue-50 border border-blue-200 rounded px-2 py-0.5 text-center">
+                {etaString}
               </div>
             </div>
           </div>
         </div>
 
-        {/* Action CTA Button */}
-        <button
-          onClick={async () => {
-            if (!departureTimeInput) {
-              handleDepartNow();
-            }
-            await AdMobBridge.showInterstitial('route_save');
-            onStartTracking();
-          }}
-          className="w-full py-3.5 bg-blue-600 hover:bg-blue-700 text-white font-black text-sm border-2 border-blue-900 flex items-center justify-center gap-2 cursor-pointer shadow-lg active:scale-[0.98] transition-all"
-        >
-          <Navigation className="w-4 h-4 fill-current shrink-0" />
-          <span className="break-keep">노선 및 시간 설정 완료 ➔ 레이더 지도 탐지 시작</span>
-          <ArrowRight className="w-4 h-4 shrink-0" />
-        </button>
+        {/* Perforated Tear Line with Notches */}
+        <div className="relative bg-zinc-100 py-0.5">
+          <div className="border-t border-dashed border-zinc-300 mx-3" />
+          <div className="absolute -left-3 -top-3 w-6 h-6 rounded-full bg-[#070D1B] border border-zinc-300 z-10" />
+          <div className="absolute -right-3 -top-3 w-6 h-6 rounded-full bg-[#070D1B] border border-zinc-300 z-10" />
+        </div>
 
-        {/* Airport Picker Modal */}
-        <AirportPicker
-          isOpen={isAirportPickerOpen}
-          onClose={() => setIsAirportPickerOpen(false)}
-          onSelectRoute={handleSelectRouteFromPicker}
-          currentOrigin={currentSchedule.origin}
-          currentDestination={currentSchedule.destination}
+        {/* Bottom Barcode & ETKT Line */}
+        <div className="bg-white px-4 py-2.5 flex flex-col items-center justify-center gap-1">
+          <div className="flex items-end gap-[2px] h-6 opacity-80">
+            <div className="w-[2px] h-full bg-black" />
+            <div className="w-[1px] h-full bg-black" />
+            <div className="w-[3px] h-full bg-black" />
+            <div className="w-[2px] h-full bg-black" />
+            <div className="w-[1px] h-full bg-black" />
+            <div className="w-[4px] h-full bg-black" />
+            <div className="w-[1px] h-full bg-black" />
+            <div className="w-[2px] h-full bg-black" />
+            <div className="w-[3px] h-full bg-black" />
+            <div className="w-[1px] h-full bg-black" />
+            <div className="w-[4px] h-full bg-black" />
+            <div className="w-[2px] h-full bg-black" />
+            <div className="w-[1px] h-full bg-black" />
+            <div className="w-[3px] h-full bg-black" />
+            <div className="w-[2px] h-full bg-black" />
+            <div className="w-[4px] h-full bg-black" />
+            <div className="w-[1px] h-full bg-black" />
+            <div className="w-[2px] h-full bg-black" />
+          </div>
+          <span className="text-[9px] font-mono font-bold text-zinc-500 tracking-widest uppercase">
+            ETKT 180-829104829 • {flightNumberInput} • {currentSchedule.origin.iata} ➔ {currentSchedule.destination.iata}
+          </span>
+        </div>
+      </div>
+
+      {/* 2. AIRCRAFT MODEL SHOWCASE (검은색 / 흰색 모노크롬) */}
+      <div className="bg-black border-2 border-zinc-800 rounded-3xl p-4 sm:p-6 text-white shadow-xl space-y-3">
+        <div className="flex items-center justify-between">
+          <div>
+            <span className="text-[10px] font-bold text-zinc-400 uppercase tracking-wider block">
+              SELECTED AIRCRAFT
+            </span>
+            <h2 className="text-base sm:text-xl font-extrabold text-white">
+              {activeAircraft.name}
+            </h2>
+          </div>
+
+          <button
+            type="button"
+            onClick={() => setIsAircraftListExpanded(!isAircraftListExpanded)}
+            className="px-3 py-1.5 bg-zinc-900 hover:bg-zinc-800 active:scale-95 text-white rounded-xl text-xs font-bold flex items-center gap-1.5 transition-all cursor-pointer border border-zinc-700 shrink-0"
+          >
+            <SlidersHorizontal className="w-3.5 h-3.5 text-zinc-300" />
+            <span>{isAircraftListExpanded ? '목록 접기 ▲' : '기종 변경 ▼'}</span>
+            {isAircraftListExpanded ? (
+              <ChevronUp className="w-3.5 h-3.5 text-zinc-400" />
+            ) : (
+              <ChevronDown className="w-3.5 h-3.5 text-zinc-400" />
+            )}
+          </button>
+        </div>
+
+        {/* Big Aircraft Image */}
+        <div className="bg-zinc-950 border border-zinc-800/90 rounded-2xl p-4 sm:p-6 flex flex-col items-center justify-center relative overflow-hidden">
+          <img
+            src={activeAircraft.image}
+            alt={activeAircraft.name}
+            className="h-32 sm:h-52 md:h-60 object-contain filter drop-shadow-[0_12px_24px_rgba(0,0,0,0.9)] my-1 transition-transform duration-300 hover:scale-105"
+          />
+
+          <div className="w-full flex items-center justify-between text-xs font-mono text-zinc-400 pt-2.5 border-t border-zinc-800">
+            <span>{activeAircraft.manufacturer}</span>
+            <span className="px-2.5 py-0.5 rounded-full bg-white text-black font-extrabold text-[11px]">
+              {activeAircraft.code}
+            </span>
+            <span>{activeAircraft.type}</span>
+          </div>
+        </div>
+
+        {/* Collapsible Aircraft Selection List */}
+        {isAircraftListExpanded && (
+          <div className="space-y-3 pt-3 border-t border-zinc-800 animate-fadeIn">
+            <div className="flex items-center justify-between gap-2 overflow-x-auto no-scrollbar pb-1">
+              <span className="text-xs font-semibold text-zinc-400 shrink-0 flex items-center gap-1.5">
+                <Filter className="w-3.5 h-3.5 text-zinc-300" />
+                기종 목록 필터:
+              </span>
+
+              <div className="flex items-center gap-1 bg-zinc-950 p-1 rounded-xl border border-zinc-800 shrink-0">
+                {(['ALL', 'Boeing', 'Airbus'] as const).map((tab) => (
+                  <button
+                    key={tab}
+                    type="button"
+                    onClick={() => setManufacturerFilter(tab)}
+                    className={`px-3 py-1 rounded-lg text-xs font-semibold transition-all cursor-pointer ${
+                      manufacturerFilter === tab
+                        ? 'bg-white text-black font-bold'
+                        : 'text-zinc-400 hover:text-white'
+                    }`}
+                  >
+                    {tab === 'ALL' ? '전체' : tab}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* List Rows */}
+            <div className="space-y-2 max-h-[360px] overflow-y-auto pr-1 custom-scrollbar">
+              {filteredAircraftModels.map((model) => {
+                const isSelected = selectedAircraftId === model.id;
+                return (
+                  <div
+                    key={model.id}
+                    onClick={() => handleAircraftChange(model.id)}
+                    className={`p-2.5 rounded-2xl border transition-all cursor-pointer flex items-center justify-between gap-2.5 group active:scale-[0.99] ${
+                      isSelected
+                        ? 'bg-zinc-900 border-white ring-1 ring-white/40'
+                        : 'bg-zinc-950 border-zinc-800/90 hover:border-zinc-700'
+                    }`}
+                  >
+                    {/* Thumbnail */}
+                    <div className="w-16 h-11 sm:w-20 sm:h-13 bg-zinc-900 border border-zinc-800 rounded-xl p-1 shrink-0 flex items-center justify-center">
+                      <img
+                        src={model.image}
+                        alt={model.name}
+                        className="max-h-full max-w-full object-contain"
+                      />
+                    </div>
+
+                    {/* Model Info */}
+                    <div className="min-w-0 flex-1 space-y-0.5">
+                      <div className="text-xs sm:text-sm font-bold text-white truncate">
+                        {model.name}
+                      </div>
+
+                      <div className="flex items-center gap-1 flex-wrap">
+                        <span className="text-[9px] font-mono px-1.5 py-0.2 rounded bg-zinc-800 text-zinc-200 border border-zinc-700 font-semibold">
+                          {model.code}
+                        </span>
+                        <span className="text-[9px] text-zinc-400 bg-zinc-900 px-1.5 py-0.2 rounded font-medium border border-zinc-800">
+                          {model.manufacturer}
+                        </span>
+                      </div>
+                    </div>
+
+                    {/* Check Button */}
+                    <div className="shrink-0">
+                      {isSelected ? (
+                        <div className="px-2.5 py-1 bg-white text-black font-bold rounded-xl text-[11px] flex items-center gap-1 shadow-md">
+                          <Check className="w-3.5 h-3.5 stroke-[3]" />
+                          <span>선택됨</span>
+                        </div>
+                      ) : (
+                        <button
+                          type="button"
+                          className="px-2.5 py-1 bg-zinc-800 hover:bg-zinc-700 text-zinc-300 hover:text-white rounded-xl text-[11px] font-semibold transition-all"
+                        >
+                          선택
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
+      </div>
+
+      {/* 3. POPULAR PRESET ROUTES (검은색 / 흰색 모노크롬) */}
+      <div className="bg-black border-2 border-zinc-800 rounded-3xl p-4 sm:p-5 text-white space-y-3 shadow-xl">
+        <div className="flex items-center justify-between">
+          <span className="text-xs font-semibold text-zinc-400">
+            인기 추천 노선
+          </span>
+          <span className="text-[10px] font-mono text-zinc-500">
+            {currentSchedule.origin.iata} → {currentSchedule.destination.iata}
+          </span>
+        </div>
+
+        <RoutePresetList
+          onSelectPresetRoute={handleSelectPresetRoute}
+          activeOriginIata={currentSchedule.origin.iata}
+          activeDestIata={currentSchedule.destination.iata}
         />
       </div>
+
+      {/* 4. LAUNCH TRACKING BUTTON (관제 시작 버튼) */}
+      <button
+        type="button"
+        onClick={async () => {
+          if (!departureTimeInput) {
+            handleDepartNow();
+          }
+          await AdMobBridge.showInterstitial('route_save');
+          onStartTracking();
+        }}
+        className="w-full py-4 bg-blue-600 hover:bg-blue-500 active:scale-[0.99] text-white font-extrabold text-base sm:text-lg rounded-2xl flex items-center justify-center gap-2 cursor-pointer shadow-xl shadow-blue-600/30 transition-all border border-blue-500"
+      >
+        <span>실시간 비행 관제 시작</span>
+        <ArrowRight className="w-5 h-5 shrink-0" />
+      </button>
+
+      {/* Airport Picker Modal */}
+      <AirportPicker
+        isOpen={isAirportPickerOpen}
+        onClose={() => setIsAirportPickerOpen(false)}
+        onSelectRoute={handleSelectRouteFromPicker}
+        currentOrigin={currentSchedule.origin}
+        currentDestination={currentSchedule.destination}
+      />
     </div>
   );
 };

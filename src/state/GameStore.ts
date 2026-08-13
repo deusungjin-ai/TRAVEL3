@@ -42,7 +42,7 @@ export function useGameStore() {
   const [selectedNightTarget, setSelectedNightTarget] = useState<string | null>(null);
   const [selectedVoteTarget, setSelectedVoteTarget] = useState<string | null>(null);
   const [policeScanResult, setPoliceScanResult] = useState<{ targetId: string; isMafia: boolean } | null>(null);
-  const [logs, setLogs] = useState<string[]>(['[안내] SkyMode 항공 관제 시스템이 활성화되었습니다.']);
+  const [logs, setLogs] = useState<string[]>(['[안내] 하늘벗 항공 관제 시스템이 활성화되었습니다.']);
 
   // Local Storage Save
   useEffect(() => {
@@ -126,7 +126,7 @@ export function useGameStore() {
       added++;
     }
     if (added > 0) {
-      addLog(`[인원 추가] AI 승객 ${added}명이 추가되었습니다.`);
+      addLog(`[인원 추가] 가상 연습 승객 ${added}명이 추가되었습니다.`);
     }
   }, [engine, addLog]);
 

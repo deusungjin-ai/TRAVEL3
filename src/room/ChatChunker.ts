@@ -131,7 +131,7 @@ export class ChatChunker {
    * Clear all pending timeouts and buffers
    */
   public clear(): void {
-    this.pendingReassemblies.forEach((pending) => clearTimeout(pending.timer));
+    this.pendingReassemblies?.forEach((pending) => clearTimeout(pending.timer));
     this.pendingReassemblies.clear();
   }
 }

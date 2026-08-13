@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Volume2, VolumeX, Play, Pause, SkipForward, SkipBack, ShieldCheck, Clock, CheckCircle2, RefreshCw, FileText, Activity } from 'lucide-react';
 import { useOfflineTTS } from '../tts/useOfflineTTS';
+import { Strands } from '../../components/Strands';
 
 export interface StretchExercise {
   id: string;
@@ -90,16 +91,16 @@ export const StretchCard: React.FC<StretchCardProps> = ({
   };
 
   return (
-    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-5 space-y-4 text-slate-100 relative overflow-hidden shadow-xl">
+    <div className="relative overflow-hidden bg-black/90 backdrop-blur-2xl border border-zinc-800/80 rounded-2xl p-5 space-y-4 text-zinc-100 shadow-xl">
       {/* Top Badge & Controls */}
-      <div className="flex items-center justify-between border-b border-slate-800 pb-3">
+      <div className="flex items-center justify-between border-b border-zinc-800 pb-3 relative z-10">
         <div className="flex items-center gap-2">
-          <span className="bg-slate-800 text-slate-200 font-semibold text-xs px-2.5 py-1 rounded-md flex items-center gap-1.5 border border-slate-700">
+          <span className="bg-zinc-900 text-zinc-200 font-semibold text-xs px-2.5 py-1 rounded-md flex items-center gap-1.5 border border-zinc-800">
             <FileText className="w-3.5 h-3.5 text-sky-400" />
             <span>{getCategoryLabel(exercise.category)}</span>
           </span>
           {isDiscreteMode && (
-            <span className="bg-amber-950/60 text-amber-300 border border-amber-800/80 text-xs font-medium px-2 py-0.5 rounded-md flex items-center gap-1">
+            <span className="bg-amber-950/60 text-amber-300 border border-amber-800/60 text-xs font-medium px-2 py-0.5 rounded-md flex items-center gap-1">
               <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
               <span>좁은 공간 모드</span>
             </span>
@@ -113,8 +114,8 @@ export const StretchCard: React.FC<StretchCardProps> = ({
             title="좁은 좌석 제한 모드"
             className={`p-2 rounded-lg border text-xs transition-all cursor-pointer ${
               isDiscreteMode
-                ? 'bg-amber-900/40 text-amber-300 border-amber-700'
-                : 'bg-slate-800 text-slate-400 border-slate-700 hover:text-slate-200'
+                ? 'bg-amber-950/60 text-amber-300 border-amber-700'
+                : 'bg-zinc-900 text-zinc-400 border-zinc-800 hover:text-zinc-200'
             }`}
           >
             <ShieldCheck className="w-4 h-4" />
@@ -125,8 +126,8 @@ export const StretchCard: React.FC<StretchCardProps> = ({
             title={isMuted ? '음성 안내 켜기' : '음성 안내 끄기'}
             className={`p-2 rounded-lg border transition-all cursor-pointer ${
               isMuted
-                ? 'bg-slate-800 text-slate-500 border-slate-700'
-                : 'bg-sky-950/60 text-sky-300 border-sky-800'
+                ? 'bg-zinc-900 text-zinc-600 border-zinc-800'
+                : 'bg-zinc-800 text-sky-400 border-zinc-700'
             }`}
           >
             {isMuted ? <VolumeX className="w-4 h-4" /> : <Volume2 className={`w-4 h-4 ${isSpeaking ? 'animate-pulse' : ''}`} />}
@@ -135,64 +136,77 @@ export const StretchCard: React.FC<StretchCardProps> = ({
       </div>
 
       {/* Exercise Title & Instructions */}
-      <div className="space-y-1.5 text-center">
-        <h2 className="text-lg font-bold text-slate-100 flex items-center justify-center gap-2">
+      <div className="space-y-1.5 text-center relative z-10">
+        <h2 className="text-lg font-bold text-white flex items-center justify-center gap-2">
           <Activity className="w-5 h-5 text-sky-400" />
           <span>{exercise.name}</span>
         </h2>
-        <p className="text-xs text-slate-300 leading-relaxed max-w-md mx-auto bg-slate-800/60 p-2.5 rounded-xl border border-slate-800">
+        <p className="text-xs text-zinc-300 leading-relaxed max-w-md mx-auto bg-zinc-950 p-3 rounded-xl border border-zinc-800/80">
           {exercise.instructionText}
         </p>
       </div>
 
-      {/* Circular Timer Visual */}
-      <div className="relative w-40 h-40 mx-auto flex items-center justify-center my-2">
-        <svg className="w-full h-full transform -rotate-90">
-          <circle
-            cx="80"
-            cy="80"
-            r="68"
-            className="stroke-slate-800"
-            strokeWidth="8"
-            fill="transparent"
-          />
-          <circle
-            cx="80"
-            cy="80"
-            r="68"
-            className="stroke-sky-500 transition-all duration-300"
-            strokeWidth="8"
-            strokeDasharray={2 * Math.PI * 68}
-            strokeDashoffset={2 * Math.PI * 68 * (1 - progressPercent / 100)}
-            strokeLinecap="round"
-            fill="transparent"
-          />
-        </svg>
+      {/* Glass Display Box: Strands & Timer Display */}
+      <div className="bg-black/80 border border-zinc-800/80 rounded-2xl p-3.5 space-y-3 relative overflow-hidden">
+        {/* Top Header: Status & Timer Count */}
+        <div className="flex items-center justify-between font-mono relative z-10 px-1">
+          <div className="flex items-center gap-2">
+            <span className="text-xs font-bold text-zinc-300 flex items-center gap-1.5">
+              <Clock className="w-3.5 h-3.5 text-sky-400" />
+              <span>타이머</span>
+            </span>
+            <span className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full border ${
+              isDone
+                ? 'bg-emerald-950/60 text-emerald-400 border-emerald-800'
+                : isActive
+                ? 'bg-zinc-800 text-sky-400 border-zinc-700'
+                : 'bg-zinc-900 text-zinc-500 border-zinc-800'
+            }`}>
+              {isDone ? '완료' : isActive ? '진행 중' : '대기'}
+            </span>
+          </div>
 
-        <div className="absolute inset-0 flex flex-col items-center justify-center text-center space-y-0.5">
-          {isDone ? (
-            <CheckCircle2 className="w-10 h-10 text-emerald-400" />
-          ) : (
-            <>
-              <span className="text-2xl font-mono font-bold text-slate-100">{timeLeft}초</span>
-              <span className="text-[10px] font-mono text-slate-400 uppercase tracking-wider flex items-center gap-1">
-                <Clock className="w-3 h-3 text-sky-400" />
-                <span>{isActive ? '진행 중' : '대기'}</span>
-              </span>
-            </>
-          )}
+          <div className="flex items-baseline gap-1">
+            <span className="text-3xl font-black font-mono text-white tracking-tight">{timeLeft}</span>
+            <span className="text-xs font-bold text-zinc-500">/ {exercise.durationSec}초</span>
+          </div>
+        </div>
+
+        {/* Progress Bar */}
+        <div className="w-full bg-zinc-900 h-2 rounded-full overflow-hidden border border-zinc-800 relative z-10">
+          <div
+            className="bg-sky-400 h-full transition-all duration-300 rounded-full"
+            style={{ width: `${progressPercent}%` }}
+          />
+        </div>
+
+        {/* WebGL Strands Center Display Box */}
+        <div className="relative w-full h-44 sm:h-52 rounded-xl bg-black border border-zinc-800/80 overflow-hidden flex items-center justify-center shadow-inner">
+          <Strands
+            colors={['#38BDF8', '#818CF8', '#C084FC', '#06B6D4']}
+            count={3}
+            speed={isActive ? 0.5 : 0.15}
+            amplitude={isActive ? 0.9 : 0.4}
+            waviness={0.8}
+            thickness={isActive ? 0.8 : 0.6}
+            glow={isActive ? 2.8 : 1.8}
+            opacity={isActive ? 0.95 : 0.6}
+            scale={1.2}
+            spread={1.2}
+            className="w-full h-full"
+          />
         </div>
       </div>
 
-      {/* Step Checklist */}
-      <div className="bg-slate-800/50 rounded-xl p-3.5 border border-slate-800 space-y-2">
-        <p className="text-[11px] font-mono text-slate-400 font-semibold tracking-wider uppercase">
+      {/* Step Checklist Card */}
+      <div className="bg-zinc-950 rounded-xl p-3.5 border border-zinc-800/80 space-y-2 relative z-10">
+        <p className="text-[11px] font-mono text-zinc-500 font-semibold tracking-wider uppercase">
           동작 순서
         </p>
-        <ul className="space-y-1.5 text-xs text-slate-300">
-          {exercise.steps.map((step, idx) => (
+        <ul className="space-y-1.5 text-xs text-zinc-300">
+          {(exercise?.steps || []).map((step, idx) => (
             <li key={idx} className="flex items-start gap-2 leading-relaxed">
-              <span className="w-4 h-4 rounded bg-slate-700 text-slate-300 text-[10px] font-mono font-bold flex items-center justify-center shrink-0 mt-0.5">
+              <span className="w-4 h-4 rounded bg-zinc-900 text-sky-400 text-[10px] font-mono font-bold flex items-center justify-center shrink-0 mt-0.5 border border-zinc-800">
                 {idx + 1}
               </span>
               <span>{step}</span>
@@ -202,10 +216,10 @@ export const StretchCard: React.FC<StretchCardProps> = ({
       </div>
 
       {/* Action Buttons Bar */}
-      <div className="grid grid-cols-4 gap-2 pt-1">
+      <div className="grid grid-cols-4 gap-2 pt-1 relative z-10">
         <button
           onClick={onPrev}
-          className="bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-xl py-2.5 flex items-center justify-center transition-all cursor-pointer border border-slate-700"
+          className="bg-zinc-900 hover:bg-zinc-800 text-zinc-300 rounded-xl py-2.5 flex items-center justify-center transition-all cursor-pointer border border-zinc-800"
           title="이전"
         >
           <SkipBack className="w-4 h-4" />
@@ -213,8 +227,10 @@ export const StretchCard: React.FC<StretchCardProps> = ({
 
         <button
           onClick={handleTogglePlay}
-          className={`col-span-2 rounded-xl py-2.5 font-semibold text-xs flex items-center justify-center gap-2 shadow-md transition-all cursor-pointer ${
-            isActive ? 'bg-amber-600 text-white' : 'bg-sky-600 text-white hover:bg-sky-500'
+          className={`col-span-2 rounded-xl py-2.5 font-semibold text-xs flex items-center justify-center gap-2 transition-all cursor-pointer border ${
+            isActive
+              ? 'bg-amber-950/80 text-amber-200 border-amber-700'
+              : 'bg-zinc-800 text-white hover:bg-zinc-700 border-zinc-700'
           }`}
         >
           {isActive ? (
@@ -232,7 +248,7 @@ export const StretchCard: React.FC<StretchCardProps> = ({
 
         <button
           onClick={onNext}
-          className="bg-slate-800 hover:bg-slate-700 text-slate-300 rounded-xl py-2.5 flex items-center justify-center transition-all cursor-pointer border border-slate-700"
+          className="bg-zinc-900 hover:bg-zinc-800 text-zinc-300 rounded-xl py-2.5 flex items-center justify-center transition-all cursor-pointer border border-zinc-800"
           title="다음"
         >
           <SkipForward className="w-4 h-4" />
@@ -240,10 +256,10 @@ export const StretchCard: React.FC<StretchCardProps> = ({
       </div>
 
       {/* Reset Link */}
-      <div className="text-center">
+      <div className="text-center relative z-10">
         <button
           onClick={handleReset}
-          className="text-[11px] text-slate-400 hover:text-slate-200 inline-flex items-center gap-1 transition-colors cursor-pointer"
+          className="text-[11px] text-zinc-500 hover:text-zinc-300 inline-flex items-center gap-1 transition-colors cursor-pointer"
         >
           <RefreshCw className="w-3 h-3" />
           <span>타이머 리셋</span>

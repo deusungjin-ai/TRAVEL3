@@ -11,6 +11,9 @@ export const DEFAULT_GAME_CONFIG: GameConfig = {
 };
 
 export const ROLE_TABLE: Record<number, RoleDistribution> = {
+  1: { [Role.MAFIA]: 0, [Role.DOCTOR]: 0, [Role.POLICE]: 0 },
+  2: { [Role.MAFIA]: 1, [Role.DOCTOR]: 0, [Role.POLICE]: 0 },
+  3: { [Role.MAFIA]: 1, [Role.DOCTOR]: 0, [Role.POLICE]: 0 },
   4: { [Role.MAFIA]: 1, [Role.DOCTOR]: 0, [Role.POLICE]: 0 },
   5: { [Role.MAFIA]: 1, [Role.DOCTOR]: 1, [Role.POLICE]: 0 },
   6: { [Role.MAFIA]: 2, [Role.DOCTOR]: 1, [Role.POLICE]: 0 },
@@ -18,6 +21,11 @@ export const ROLE_TABLE: Record<number, RoleDistribution> = {
   8: { [Role.MAFIA]: 2, [Role.DOCTOR]: 1, [Role.POLICE]: 1 },
   9: { [Role.MAFIA]: 3, [Role.DOCTOR]: 1, [Role.POLICE]: 1 },
   10: { [Role.MAFIA]: 3, [Role.DOCTOR]: 1, [Role.POLICE]: 1 },
+};
+
+export const getRoleDistribution = (count: number): RoleDistribution => {
+  const safeCount = Math.max(1, Math.min(count, 10));
+  return ROLE_TABLE[safeCount] || { [Role.MAFIA]: 0, [Role.DOCTOR]: 0, [Role.POLICE]: 0 };
 };
 
 export const PHASE_CYCLE: GamePhase[] = [
@@ -91,12 +99,12 @@ export const ROLE_DISPLAY: Record<Role, {
 };
 
 export const DEFAULT_BOT_NAMES = [
-  '캡틴 찰스 (Bot)',
-  '부기장 이단 (Bot)',
-  '관제사 소피아 (Bot)',
-  '정비사 루카스 (Bot)',
-  '승무원 클로이 (Bot)',
-  '승객 노아 (Bot)',
-  '승객 엠마 (Bot)',
-  '승객 올리버 (Bot)',
+  '캡틴 찰스 (가상승객)',
+  '부기장 이단 (가상승객)',
+  '관제사 소피아 (가상승객)',
+  '정비사 루카스 (가상승객)',
+  '승무원 클로이 (가상승객)',
+  '승객 노아 (가상승객)',
+  '승객 엠마 (가상승객)',
+  '승객 올리버 (가상승객)',
 ];

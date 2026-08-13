@@ -84,7 +84,7 @@ class SoundMixer {
 
   private updateAllVolumes() {
     const mult = this.getAutoVolumeMultiplier();
-    this.activeTracks.forEach((vol, trackId) => {
+    this.activeTracks?.forEach((vol, trackId) => {
       noiseGenerator.setTrackVolume(trackId, vol * this.masterVolume * mult);
     });
   }

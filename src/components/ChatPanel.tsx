@@ -102,6 +102,31 @@ export const ChatPanel: React.FC<ChatPanelProps> = ({
         )}
       </div>
 
+      {/* Cabin Macro Quick Message Chips */}
+      {!isLocked && (
+        <div className="bg-black/90 px-3 py-1.5 border-t border-zinc-800 flex items-center gap-1.5 overflow-x-auto scrollbar-none shrink-0">
+          {[
+            '01A 승객 수상함 🚨',
+            '본인 에어마샬(경찰)임 🛡️',
+            '의무관 보호 요청 💉',
+            '시간 연장 요청 ⏱️',
+            '하이재커 지목 ⚡',
+            '기장 승인 완료 ✈️',
+          ].map((macro, idx) => (
+            <button
+              key={idx}
+              type="button"
+              onClick={() => {
+                onInputChange(macro);
+              }}
+              className="px-2.5 py-1 rounded-lg bg-zinc-900 hover:bg-zinc-800 border border-zinc-800 text-[10px] font-bold text-zinc-300 whitespace-nowrap transition-colors shrink-0 cursor-pointer active:scale-95"
+            >
+              {macro}
+            </button>
+          ))}
+        </div>
+      )}
+
       {/* Input */}
       <div className="p-2.5 bg-black border-t border-zinc-800 shrink-0">
         {isLocked ? (

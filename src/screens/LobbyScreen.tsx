@@ -6,7 +6,7 @@
 import React from 'react';
 import { Plane, Users, Bot, Play, ShieldCheck, Search, LogOut, Radio, Armchair } from 'lucide-react';
 import { Player } from '../game/types';
-import { ROLE_TABLE } from '../game/constants';
+import { ROLE_TABLE, getRoleDistribution } from '../game/constants';
 import { ParticipantRow } from '../components/ParticipantRow';
 import { RoomCodeDisplay } from '../components/RoomCodeDisplay';
 import { ChatPanel } from '../components/ChatPanel';
@@ -19,7 +19,6 @@ interface LobbyScreenProps {
   myPlayerId: string;
   isHost: boolean;
   roomSession?: BleRoomSession | null;
-  onAddBots: (count?: number) => void;
   onRemovePlayer: (playerId: string) => void;
   onStartGame: () => void;
   onCloseRoom?: () => void;
@@ -33,7 +32,6 @@ export const LobbyScreen: React.FC<LobbyScreenProps> = ({
   myPlayerId,
   isHost,
   roomSession,
-  onAddBots,
   onRemovePlayer,
   onStartGame,
   onCloseRoom,
@@ -45,8 +43,11 @@ export const LobbyScreen: React.FC<LobbyScreenProps> = ({
   const maxPlayers = roomSession?.maxPlayers || 8;
   const canStart = playerCount >= 4 && playerCount <= maxPlayers;
 
-  const roleConfig = ROLE_TABLE[Math.min(playerCount, 10)] || { MAFIA: 1, DOCTOR: 1, POLICE: 0 };
-  const citizenCount = Math.max(0, playerCount - (roleConfig.MAFIA + roleConfig.DOCTOR + roleConfig.POLICE));
+  const roleConfig = getRoleDistribution(playerCount);
+  const mafiaCount = roleConfig.MAFIA || 0;
+  const doctorCount = roleConfig.DOCTOR || 0;
+  const policeCount = roleConfig.POLICE || 0;
+  const citizenCount = Math.max(0, playerCount - (mafiaCount + doctorCount + policeCount));
 
   const handleSend = () => {
     if (!inputDraft.trim()) return;
@@ -57,7 +58,7 @@ export const LobbyScreen: React.FC<LobbyScreenProps> = ({
   };
 
   return (
-    <div className="max-w-lg mx-auto space-y-4 font-sans text-white">
+    <div className="w-full max-w-xl md:max-w-2xl lg:max-w-4xl mx-auto space-y-4 font-sans text-white min-w-0">
       {/* 1. ROOM STATUS & HOST CONTROLS */}
       <div className="bg-zinc-900 border border-zinc-800 p-5 rounded-2xl space-y-4 shadow-2xl">
         <div className="flex items-center justify-between gap-3">
@@ -68,12 +69,12 @@ export const LobbyScreen: React.FC<LobbyScreenProps> = ({
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-[10px] font-mono text-zinc-400 uppercase font-bold">
-                  채널 #{sessionCode}
+                  방 코드 #{sessionCode}
                 </span>
                 <span className="w-2 h-2 rounded-full bg-white animate-ping inline-block" />
               </div>
               <h2 className="text-base font-extrabold text-white tracking-tight">
-                {roomSession?.roomName || '기내 마피아 대기실'}
+                {roomSession?.roomName || '마피아 게임 대기실'}
               </h2>
             </div>
           </div>
@@ -86,16 +87,6 @@ export const LobbyScreen: React.FC<LobbyScreenProps> = ({
         {/* Start Game Action */}
         {isHost ? (
           <div className="space-y-2 pt-2 border-t border-zinc-800">
-            {playerCount < 4 && (
-              <button
-                onClick={() => onAddBots(4 - playerCount)}
-                className="w-full py-2 px-3 rounded-xl bg-black hover:bg-zinc-800 border border-zinc-800 text-white text-xs font-bold flex items-center justify-center gap-2 transition-all cursor-pointer"
-              >
-                <Bot className="w-4 h-4 text-zinc-300" />
-                <span>AI 봇 승객 추가 (+{4 - playerCount}명)</span>
-              </button>
-            )}
-
             <div className="flex gap-2">
               <button
                 onClick={onStartGame}
@@ -149,21 +140,13 @@ export const LobbyScreen: React.FC<LobbyScreenProps> = ({
       {/* 3. PASSENGER LIST */}
       <div className="bg-zinc-900 border border-zinc-800 p-4 rounded-2xl space-y-3 shadow-2xl">
         <div className="flex items-center justify-between pb-2 border-b border-zinc-800">
+          {/* Passenger List Header */}
           <div className="flex items-center gap-2">
             <Armchair className="w-4 h-4 text-white" />
             <h3 className="text-xs font-bold text-white">
-              탑승 승객 목록 ({playerCount}/{maxPlayers})
+              참여 플레이어 목록 ({playerCount}/{maxPlayers})
             </h3>
           </div>
-          {isHost && playerCount < maxPlayers && (
-            <button
-              onClick={() => onAddBots(1)}
-              className="px-2.5 py-1 rounded-lg bg-black hover:bg-zinc-800 text-white border border-zinc-800 text-xs font-bold flex items-center gap-1 transition-colors cursor-pointer"
-            >
-              <Bot className="w-3.5 h-3.5 text-zinc-300" />
-              <span>AI 봇 +1</span>
-            </button>
-          )}
         </div>
 
         <div className="space-y-2">
@@ -193,17 +176,17 @@ export const LobbyScreen: React.FC<LobbyScreenProps> = ({
         <div className="grid grid-cols-4 gap-2">
           <div className="p-2 rounded-xl bg-black border border-zinc-800 text-zinc-300 font-medium space-y-0.5 text-center">
             <span className="text-[10px] text-zinc-400 block font-semibold">하이재커</span>
-            <span className="font-mono text-xs text-white font-bold">{roleConfig.MAFIA}명</span>
+            <span className="font-mono text-xs text-white font-bold">{mafiaCount}명</span>
           </div>
 
           <div className="p-2 rounded-xl bg-black border border-zinc-800 text-zinc-300 font-medium space-y-0.5 text-center">
             <span className="text-[10px] text-zinc-400 block font-semibold">의무관</span>
-            <span className="font-mono text-xs text-white font-bold">{roleConfig.DOCTOR}명</span>
+            <span className="font-mono text-xs text-white font-bold">{doctorCount}명</span>
           </div>
 
           <div className="p-2 rounded-xl bg-black border border-zinc-800 text-zinc-300 font-medium space-y-0.5 text-center">
             <span className="text-[10px] text-zinc-400 block font-semibold">에어마샬</span>
-            <span className="font-mono text-xs text-white font-bold">{roleConfig.POLICE}명</span>
+            <span className="font-mono text-xs text-white font-bold">{policeCount}명</span>
           </div>
 
           <div className="p-2 rounded-xl bg-black border border-zinc-800 text-zinc-300 font-medium space-y-0.5 text-center">

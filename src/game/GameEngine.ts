@@ -120,7 +120,7 @@ export class GameEngine extends EventEmitter {
     
     this.state.phase = GamePhase.ROLE_ASSIGN;
     this.state.players = RoleAssigner.assignRoles(this.state.players, this.config.roleDistribution);
-    this.state.players.forEach(p => {
+    (this.state.players || []).forEach(p => {
       if (p.role) this.emitEvent({ type: 'ROLE_ASSIGNED', playerId: p.id, role: p.role });
     });
     
@@ -185,7 +185,7 @@ export class GameEngine extends EventEmitter {
       eliminatedPlayerId: null,
     };
 
-    const actions = this.state.nightActions;
+    const actions = this.state.nightActions || [];
     const mafiaKills = actions.filter(a => a.type === NightActionType.MAFIA_KILL);
     const doctorSaves = actions.filter(a => a.type === NightActionType.DOCTOR_SAVE);
     const policeChecks = actions.filter(a => a.type === NightActionType.POLICE_CHECK);
@@ -198,7 +198,7 @@ export class GameEngine extends EventEmitter {
       this.killPlayer(result.eliminatedPlayerId);
     }
 
-    policeChecks.forEach(check => {
+    (policeChecks || []).forEach(check => {
       const target = this.state.players.find(p => p.id === check.targetId);
       if (target) {
         this.emitEvent({

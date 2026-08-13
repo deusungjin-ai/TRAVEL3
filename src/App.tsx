@@ -58,16 +58,19 @@ export function App() {
 
     const origin = airports[0]; // ICN
     const destination = airports[2]; // NRT
+    const aircraftModel = 'b787';
     const totalDurationMs = estimateFlightDurationMs(
       origin.lat,
       origin.lng,
       destination.lat,
-      destination.lng
+      destination.lng,
+      aircraftModel
     );
 
     return {
       id: 'default-flight',
       flightNumber: 'KE703',
+      aircraftModel,
       origin,
       destination,
       departureUtcMs: Date.now(),
@@ -346,14 +349,6 @@ export function App() {
     }));
   };
 
-  const handleQuickStartBotGame = () => {
-    clearMessages();
-    createSession(myPlayerName || '기장 파이럿');
-    addBotPlayers(5);
-    startGame();
-    setActiveTab('game');
-  };
-
   const renderGameScreen = () => {
     switch (gameState.phase) {
       case GamePhase.LOBBY:
@@ -366,7 +361,6 @@ export function App() {
               bleClient={bleClientRef.current}
               onCreateRoom={handleHostCreateRoom}
               onJoinRoom={handleClientJoinRoom}
-              onQuickStartBotGame={handleQuickStartBotGame}
               joinErrorReason={joinErrorReason}
               clearJoinError={() => setJoinErrorReason(null)}
             />
@@ -380,7 +374,6 @@ export function App() {
             myPlayerId={myPlayerId}
             isHost={isHost}
             roomSession={activeRoomSession}
-            onAddBots={addBotPlayers}
             onRemovePlayer={handleRemovePlayer}
             onStartGame={handleStartGame}
             onCloseRoom={handleCloseRoom}
@@ -479,7 +472,7 @@ export function App() {
       <InstallAppBanner />
 
       {/* 3. Main Container (Responsive Frame: Mobile, Tablet, Desktop) */}
-      <main className="relative z-10 max-w-md md:max-w-3xl lg:max-w-5xl xl:max-w-6xl mx-auto px-3 sm:px-6 pt-3 pb-24 md:pb-28 space-y-4 md:min-h-[calc(100vh-110px)] flex flex-col justify-start">
+      <main className="relative z-10 w-full max-w-xl md:max-w-3xl lg:max-w-5xl xl:max-w-6xl mx-auto px-2.5 sm:px-6 pt-3 pb-24 md:pb-28 space-y-4 md:min-h-[calc(100vh-110px)] flex flex-col justify-start min-w-0 overflow-x-hidden">
         {/* View Switcher */}
         {activeTab === 'home' && (
           <HomeScreen
@@ -490,7 +483,6 @@ export function App() {
             onOpenWellness={() => setActiveTab('wellness')}
             onOpenSetup={() => setActiveTab('setup')}
             onOpenGame={() => setActiveTab('game')}
-            onQuickStartBotGame={handleQuickStartBotGame}
             onOpenMultiplayerLobby={() => setActiveTab('game')}
             bleClient={bleClientRef.current}
             myPlayerId={myPlayerId}
@@ -527,8 +519,8 @@ export function App() {
       </main>
 
       {/* 4. Fixed Mobile & Tablet Bottom Quick Control Bar */}
-      <nav className="fixed bottom-0 left-0 right-0 z-40 bg-[#070D1B]/95 backdrop-blur-xl border-t border-slate-800/80 px-3 py-2 shadow-2xl">
-        <div className="max-w-md md:max-w-2xl lg:max-w-4xl xl:max-w-5xl mx-auto flex items-center justify-around gap-1 text-xs font-extrabold">
+      <nav className="fixed bottom-0 left-0 right-0 z-40 bg-[#070D1B]/95 backdrop-blur-xl border-t border-slate-800/80 px-2 sm:px-4 py-2 shadow-2xl">
+        <div className="w-full max-w-xl md:max-w-3xl lg:max-w-5xl xl:max-w-6xl mx-auto flex items-center justify-around gap-1 text-xs font-extrabold">
           <button
             onClick={() => setActiveTab('home')}
             className={`flex flex-col items-center gap-0.5 transition-all cursor-pointer active:scale-95 whitespace-nowrap ${

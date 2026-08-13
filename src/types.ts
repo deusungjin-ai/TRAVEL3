@@ -54,6 +54,7 @@ export interface Airport {
 export interface FlightSchedule {
   id: string;
   flightNumber: string;
+  aircraftModel?: string; // e.g., 'b787', 'a350', 'b777', etc.
   origin: Airport;
   destination: Airport;
   departureUtcMs?: number; // UTC Epoch timestamp for departure

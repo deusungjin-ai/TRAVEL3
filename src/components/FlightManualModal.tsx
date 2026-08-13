@@ -73,7 +73,7 @@ export const FlightManualModal: React.FC<FlightManualModalProps> = ({ isOpen, on
                 <span className="text-[10px] text-zinc-500 font-mono">FL-8820 / EYES ONLY</span>
               </div>
               <h2 className="text-sm sm:text-base font-extrabold text-zinc-900 tracking-tight mt-0.5 leading-tight">
-                SkyMode 기내 보안 매뉴얼
+                하늘벗 기내 보안 매뉴얼
               </h2>
             </div>
           </div>

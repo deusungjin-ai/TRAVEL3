@@ -16,7 +16,6 @@ interface HomeScreenProps {
   onOpenWellness?: () => void;
   onOpenSetup: () => void;
   onOpenGame: () => void;
-  onQuickStartBotGame: () => void;
   onOpenMultiplayerLobby: () => void;
   bleClient: BleClient | null;
   myPlayerId: string;
@@ -40,7 +39,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
   onOpenWellness,
   onOpenSetup,
   onOpenGame,
-  onQuickStartBotGame,
   onOpenMultiplayerLobby,
   bleClient,
   myPlayerId,
@@ -240,10 +238,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             </div>
             <div className="space-y-0.5 min-w-0">
               <h3 className="text-base font-black text-white truncate break-keep">
-                BLE 무전 방 개설 · 참가
+                오프라인 방 만들기 · 참가
               </h3>
               <p className="text-xs text-slate-400 font-medium leading-snug break-keep">
-                오프라인 BLE 탐색 및 개설
+                블루투스 주변 방 검색 및 방 생성
               </p>
             </div>
           </div>

@@ -1,8 +1,9 @@
-import React from 'react';
-import { Moon, Search, FastForward, Zap, HeartPulse, User, Target } from 'lucide-react';
+import React, { useState } from 'react';
+import { Moon, Search, FastForward, Zap, HeartPulse, User, Target, Activity, CheckCircle2, RefreshCw } from 'lucide-react';
 import { Player, Role, NightActionType } from '../game/types';
 import { ROLE_DISPLAY } from '../game/constants';
 import { PlayerList } from '../components/PlayerList';
+import { SeatMap } from '../components/SeatMap';
 
 interface NightScreenProps {
   myPlayer?: Player;
@@ -25,6 +26,7 @@ export const NightScreen: React.FC<NightScreenProps> = ({
   onSkipPhase,
   isHost,
 }) => {
+  const [miniGameProgress, setMiniGameProgress] = useState(0);
   const isAlive = myPlayer?.status === 'ALIVE';
   const role = myPlayer?.role || Role.CITIZEN;
   const roleInfo = ROLE_DISPLAY[role];
@@ -65,7 +67,7 @@ export const NightScreen: React.FC<NightScreenProps> = ({
               NIGHT PHASE
             </span>
             <h2 className="text-base font-extrabold text-white tracking-tight">
-              야간 능력을 사용할 타겟을 선택하세요
+              {role === Role.CITIZEN ? '야간 소음 및 정숙 대기중' : '야간 능력을 사용할 타겟 선택'}
             </h2>
           </div>
         </div>
@@ -106,7 +108,7 @@ export const NightScreen: React.FC<NightScreenProps> = ({
                 ? '보호할 승객을 지목하세요.'
                 : role === Role.POLICE
                 ? '신원을 정찰 조사할 승객을 지목하세요.'
-                : '기내 밤이 시작되었습니다. 휴식을 취하세요.'}
+                : '기내 밤이 시작되었습니다. 산소마스크 점검 및 정숙 대기하세요.'}
             </p>
           </div>
         </div>
@@ -134,7 +136,59 @@ export const NightScreen: React.FC<NightScreenProps> = ({
         )}
       </div>
 
+      {/* Citizen Night Safety Activity Mini-Game */}
+      {role === Role.CITIZEN && (
+        <div className="bg-zinc-900 border border-zinc-800 rounded-2xl p-4 space-y-3 shadow-xl">
+          <div className="flex items-center justify-between pb-2 border-b border-zinc-800">
+            <div className="flex items-center gap-2">
+              <Activity className="w-4 h-4 text-sky-400" />
+              <h3 className="text-xs font-bold text-white">야간 비상 기압/산소 밸런싱 미니게임</h3>
+            </div>
+            <span className="text-[10px] font-mono font-bold text-zinc-400">{miniGameProgress} / 5 달성</span>
+          </div>
+
+          <div className="space-y-2 text-center">
+            <p className="text-xs text-zinc-300 font-medium">
+              버튼을 5회 연타하여 산소마스크 압력을 밸런싱하세요!
+            </p>
+
+            <div className="w-full bg-black rounded-full h-2 overflow-hidden border border-zinc-800">
+              <div
+                className="bg-sky-400 h-full transition-all duration-300"
+                style={{ width: `${(miniGameProgress / 5) * 100}%` }}
+              />
+            </div>
+
+            {miniGameProgress >= 5 ? (
+              <div className="p-3 rounded-xl bg-black border border-zinc-800 text-xs font-bold text-sky-300 flex items-center justify-center gap-1.5">
+                <CheckCircle2 className="w-4 h-4 text-sky-400" />
+                <span>기내 야간 기압 점검 완료! 안심하고 대기하세요.</span>
+              </div>
+            ) : (
+              <button
+                onClick={() => setMiniGameProgress(prev => Math.min(5, prev + 1))}
+                className="w-full py-2.5 rounded-xl bg-white hover:bg-zinc-200 text-black font-extrabold text-xs flex items-center justify-center gap-2 cursor-pointer transition-all shadow"
+              >
+                <RefreshCw className="w-4 h-4 text-black" />
+                <span>산소 기압 펌핑 ({miniGameProgress + 1}/5)</span>
+              </button>
+            )}
+          </div>
+        </div>
+      )}
+
       {/* Target Select Player Grid */}
+      {role !== Role.CITIZEN && (
+        <SeatMap
+          players={players}
+          myPlayerId={myPlayerId}
+          selectedPlayerId={selectedNightTarget}
+          onSelectPlayer={isAlive && currentActionType ? handleSelect : undefined}
+          title="야간 지목 좌석배치도"
+          subtitle="능력을 적용할 대상 승객의 좌석을 터치하세요"
+        />
+      )}
+
       <div className="space-y-3">
         <PlayerList
           players={players}

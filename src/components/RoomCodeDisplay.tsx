@@ -1,6 +1,6 @@
 /**
  * SkyMode Room Code Display Component
- * Displays 4-digit private room code in large prominent typography with a copy button.
+ * Displays 4-digit private room code in pure Black & White theme.
  */
 
 import React, { useState } from 'react';
@@ -25,37 +25,37 @@ export const RoomCodeDisplay: React.FC<RoomCodeDisplayProps> = ({ code, classNam
   };
 
   return (
-    <div className={`bg-slate-900/90 border-2 border-amber-500/40 p-3.5 sm:p-4 rounded-2xl flex items-center justify-between shadow-xl ${className}`}>
+    <div className={`bg-zinc-900 border border-zinc-800 p-3.5 sm:p-4 rounded-2xl flex items-center justify-between shadow-2xl ${className}`}>
       <div className="flex items-center gap-3">
-        <div className="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
-          <Key className="w-5 h-5" />
+        <div className="w-10 h-10 rounded-xl bg-black border border-zinc-800 flex items-center justify-center text-white shrink-0 font-bold">
+          <Key className="w-5 h-5 text-white" />
         </div>
         <div>
-          <div className="flex items-center gap-1.5 text-[10px] font-mono font-black text-amber-400 uppercase tracking-widest">
-            <Lock className="w-3 h-3" />
+          <div className="flex items-center gap-1.5 text-[10px] font-mono font-bold text-zinc-400 uppercase tracking-widest">
+            <Lock className="w-3 h-3 text-white" />
             <span>비공개 입장 코드 (PRIVATE CODE)</span>
           </div>
-          <p className="text-[11px] text-slate-400 font-bold">주변 참가자에게 구두로 전달하세요</p>
+          <p className="text-[11px] text-zinc-400 font-bold">주변 참가자에게 구두로 전달하세요</p>
         </div>
       </div>
 
       <div className="flex items-center gap-2.5">
-        <div className="bg-slate-950 border border-amber-500/50 px-3.5 py-1.5 rounded-xl font-mono text-xl sm:text-2xl font-black text-amber-300 tracking-[0.25em] shadow-inner">
+        <div className="bg-black border border-zinc-800 px-3.5 py-1.5 rounded-xl font-mono text-xl sm:text-2xl font-black text-white tracking-[0.25em] shadow-inner">
           {code}
         </div>
         <button
           onClick={handleCopy}
-          className="px-3 py-2 bg-amber-500 hover:bg-amber-400 active:scale-95 text-slate-950 text-xs font-black rounded-xl flex items-center gap-1.5 transition-all cursor-pointer shadow-md"
+          className="px-3 py-2 bg-white hover:bg-zinc-200 active:scale-95 text-black text-xs font-extrabold rounded-xl flex items-center gap-1.5 transition-all cursor-pointer shadow-md"
           title="코드 복사"
         >
           {copied ? (
             <>
-              <Check className="w-4 h-4 text-slate-950 stroke-[3]" />
+              <Check className="w-4 h-4 text-black stroke-[3]" />
               <span className="hidden sm:inline">복사됨</span>
             </>
           ) : (
             <>
-              <Copy className="w-4 h-4 stroke-[2.5]" />
+              <Copy className="w-4 h-4 text-black stroke-[2.5]" />
               <span className="hidden sm:inline">코드 복사</span>
             </>
           )}
